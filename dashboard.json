@@ -10,11 +10,13 @@
     ],
     "message": "前一交易日比較待正式歷史資料介接。"
   },
-  "intel_updated_at": "2026-11-29T17:20:04+08:00",
+  "intel_updated_at": "2026-11-30T01:58:54+08:00",
   "intel_status": {
-    "state": "ok",
+    "state": "partial",
     "collected": 12,
-    "source_failures": []
+    "source_failures": [
+      "CoolIT Systems: HTTPError"
+    ]
   },
   "ceo_summary": {
     "stance": "公開資料監控",
@@ -188,10 +190,10 @@
   "competitors": [
     {
       "company": "Schneider Electric／Motivair",
-      "product": "資料中心",
-      "move": "Schneider Electric S.E. (SBGSY) Stock: Accelerates AI Data Center Growth With European Expansion - Blockonomi",
-      "implication": "公開情報更新於 2026-11-27T04:38:29+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzB4SDRRUG5rcHF3dmtpNlRCMGZYdzdSVWtHYkJ2Sl9fX3FQNG5fZXI3a1RwaWFxYnNtSzhOQVZwTk8tXy05QUEwcHp4RGJOUkRWdjlHSmpDRGM2VW8tRmtXRklUQVdQVjNBREhFcHAyaGNhWjktOC1valEySXpQdnFsNDZBdnFtTmFNRFE2elZsS1FYMmo2N0FtdkpaQndRaHBoU1d1eWpyOVJuaVYwRXp4OHF2dXM?oc=5"
+      "product": "液冷散熱",
+      "move": "Schneider Electric Liquid Cooling in Italy: Coolant Units to Double, Chillers Up 50% by Year-End - Tech Times",
+      "implication": "公開情報更新於 2026-11-27T18:19:39+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaEtKbW92enZRZGZTc0pIN29kN21fd0ZWV2EwVU52aVJnTXFiNEVFSTU4aVNLMTdXUzFZRU96aFlxR2l4TmVaNUZEWWZ5UUwtR2NnSUViaklDalhfaEVoTkVBMUo4R2xyd0dqeUxtVkd6eWFEZkRzRlI4cktBWEQ3Zy1xUlcwd3dPUDlHYzJHR2pBclRveUJ1bXFySk1hcEFtR245M28zc1cybFUzVF9scnVNX2JXQTF5ay1Qd28tTUFjelNrMW83SDdFS0dqX0FHWXc?oc=5"
     },
     {
       "company": "CoolIT Systems",
@@ -246,6 +248,16 @@
   "news": [
     {
       "category": "資料中心",
+      "headline": "GS Group Strengthens AI Data Centers with Startups, POSCO - 조선일보",
+      "summary": "GS Group Strengthens AI Data Centers with Startups, POSCO 조선일보",
+      "source": "조선일보",
+      "published_at": "2026-11-29T23:33:44+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONEczQ0tTYjVTZXFDMGxrUGZvYVh0WWd3VVFtU1hlYzlfYWNLaHFYX2VmdzJjY1Z3RERGX3R0V1JZS1c0RmE5bTNxZGV5RG55NGJaNU80RUtvTnRrNEpjZlJ2U0wzdlpIbkkxNW5XUEJoa01TanozZkFXdXhVNk16U0hlMDBuUi03?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "Why Delta Electronics Stock Is A Key AI Data Center Play Outside China - Yahoo Finance",
       "summary": "Why Delta Electronics Stock Is A Key AI Data Center Play Outside China Yahoo Finance",
       "source": "Yahoo Finance",
@@ -276,21 +288,21 @@
     },
     {
       "category": "液冷散熱",
+      "headline": "Schneider Electric Liquid Cooling in Italy: Coolant Units to Double, Chillers Up 50% by Year-End - Tech Times",
+      "summary": "Schneider Electric Liquid Cooling in Italy: Coolant Units to Double, Chillers Up 50% by Year-End Tech Times",
+      "source": "Tech Times",
+      "published_at": "2026-11-27T18:19:39+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaEtKbW92enZRZGZTc0pIN29kN21fd0ZWV2EwVU52aVJnTXFiNEVFSTU4aVNLMTdXUzFZRU96aFlxR2l4TmVaNUZEWWZ5UUwtR2NnSUViaklDalhfaEVoTkVBMUo4R2xyd0dqeUxtVkd6eWFEZkRzRlI4cktBWEQ3Zy1xUlcwd3dPUDlHYzJHR2pBclRveUJ1bXFySk1hcEFtR245M28zc1cybFUzVF9scnVNX2JXQTF5ay1Qd28tTUFjelNrMW83SDdFS0dqX0FHWXc?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
       "headline": "Nidec expands liquid cooling push as AI demand rises - DataCenterNews Asia Pacific",
       "summary": "Nidec expands liquid cooling push as AI demand rises DataCenterNews Asia Pacific",
       "source": "DataCenterNews Asia Pacific",
       "published_at": "2026-11-27T07:05:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnhYWngzQ0U0aGduQVQ4c3NUdFlQcVBhVnJYTGl2RnZiNnlXWTFJMnVBRlBDMjJQT2ppQ2d3dHgwNWIzd0lzSm1DcE5VLUptSUZhM2pReFJCdDZYQjNXanFhY1JkdW9jSU01WTZmQ1JXQzloeVc2NGNlLU9NbEwyQTktV29HT2pJSmRFM1ZtNA?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Schneider Electric S.E. (SBGSY) Stock: Accelerates AI Data Center Growth With European Expansion - Blockonomi",
-      "summary": "Schneider Electric S.E. (SBGSY) Stock: Accelerates AI Data Center Growth With European Expansion Blockonomi",
-      "source": "Blockonomi",
-      "published_at": "2026-11-27T04:38:29+08:00",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzB4SDRRUG5rcHF3dmtpNlRCMGZYdzdSVWtHYkJ2Sl9fX3FQNG5fZXI3a1RwaWFxYnNtSzhOQVZwTk8tXy05QUEwcHp4RGJOUkRWdjlHSmpDRGM2VW8tRmtXRklUQVdQVjNBREhFcHAyaGNhWjktOC1valEySXpQdnFsNDZBdnFtTmFNRFE2elZsS1FYMmo2N0FtdkpaQndRaHBoU1d1eWpyOVJuaVYwRXp4OHF2dXM?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -331,16 +343,6 @@
       "source": "MLQ.ai",
       "published_at": "2026-11-27T00:39:14+08:00",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVFIcEU2S0IwQW80ZEphLWRTMFB3Ty0tV1NDRFpReE9vTXJHOFFySEVvRE5zUnVRQ2Qwd0NEQUwyVHJJMVA0OGlOLTUxQUFOSnBxVmw5VmdzS2Y3dnlHOXlRNkxjZjZBUGZ3UmM1UG9zeDEtZ1FncFBWU3FRcVphQlpfdjdHSUc4bFR1RUx0aWJ3QVB2MW42bjJ3?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand - The Globe and Mail",
-      "summary": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand The Globe and Mail",
-      "source": "The Globe and Mail",
-      "published_at": "2026-11-27T00:08:42+08:00",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaGZBYk1FRWtraEs1WkhFX3k3eHBlNXk4ZktaMFhMV3Qtd1RKcG85TTRheGRqSmwyZUJ3clk5bWNTQkhUVFZCVlFEME42Q0tvQ1FqdGxXN05XV2RLcVpDcnVrWWRwblhnb1ZfT3FYbWRkdXprQlJpaU90THVfMG0wandUU0hoelN3X1JXbFhkamdSazFEU3hTZHc0Z01UUGxsSTVqTUIwemhHNXZBTTY4aEU4M00xU3g4NUpDb2pISmpnZTYxYjhPS3FWLUt0VUdoYVNjUVc3V2pyaWN6U2FKRWRiMnhKMHl4ck5CeUxPTENyZUZWeS1qSEJkRENJQ3czOW5CWnFWNk5VMDY2cE1GQ3hPWTI0T3FkNkR1VUp3MXFyZkgzNUpn?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
