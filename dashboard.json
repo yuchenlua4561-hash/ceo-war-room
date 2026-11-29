@@ -10,7 +10,7 @@
     ],
     "message": "前一交易日比較待正式歷史資料介接。"
   },
-  "intel_updated_at": "2026-11-29T09:23:31+08:00",
+  "intel_updated_at": "2026-11-29T17:20:04+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -275,16 +275,6 @@
       "data_label": "公開情報"
     },
     {
-      "category": "資料中心",
-      "headline": "Data Center Water Treatment and Recycling - Market Share, Trends, and Growth Forecasts, 2027-2032 | AI Cooling and Water Scarcity Propel a USD 7.09 Billion Market by 2032 - Supply Chain Digital",
-      "summary": "Data Center Water Treatment and Recycling - Market Share, Trends, and Growth Forecasts, 2027-2032 | AI Cooling and Water Scarcity Propel a USD 7.09 Billion Market by 2032 Supply Chain Digital",
-      "source": "Supply Chain Digital",
-      "published_at": "2026-11-28T00:30:44+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xbV8wLVpYeGpIS19xSTFacTlZTzNMUVJEVVh1cWUwbXFpa2ZaMVNrd1JrSmdTVnNTRTFhMEJCQ0JwYXNsWXAzdDhiaVhyYWlGS1BJaHVFbmFRaHBqaFR2SWZB?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
       "category": "液冷散熱",
       "headline": "Nidec expands liquid cooling push as AI demand rises - DataCenterNews Asia Pacific",
       "summary": "Nidec expands liquid cooling push as AI demand rises DataCenterNews Asia Pacific",
@@ -361,6 +351,16 @@
       "source": "GlobeNewswire",
       "published_at": "2026-11-26T23:51:48+08:00",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRjFQeW5jQ1ViR3BMMzJvdzBRNnZKYVhoVm8zVk9SdDB5ak5JVE5XSlhyak5uWHBSUzBfby0ybGxyc1RYOVRkM3FmYVpHMi1LSzgyOW1aRVBzTDdyOEZqcmw1WGFBZ21OUlFpZHgweWNzOEZXVzI4bUlIU3hUa3ZhYWtJUDVsaHZITEEzLUZlN1ZiSTZOYVFaa0d6aVEyZDhqaVpjYjl5emZyZGladGM0M1RGNGhReHNZeWRpNzlEWUdpTmNWT252VWo2VjFlRjlJYWJvYnNDZlN3N3VKbnVKSFNjYlVlakIxb0FhYnJRZDB2V0drYnFrRnVFLTZ5QXE2a0ZDN0Q0ZTZDXzNaRUlxU1pCaWQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Vertiv expands 800VDC power portfolio for AI data center market - Data Center Dynamics",
+      "summary": "Vertiv expands 800VDC power portfolio for AI data center market Data Center Dynamics",
+      "source": "Data Center Dynamics",
+      "published_at": "2026-11-26T20:34:05+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVVpOc3prakU1X2lzbmhCX2FRbENmU3QwbTM3SmZyMEd2eUt3cFFpS0ZkN1dYV3hxRFlvcjFUY0lpMDk3OW14MEM5OHBRbktUYjB4UF91Y3VtWmNXNUFSRExZbDE2UHBJbDBUY2gtbGFQWFlJNHJNdWJKZlUza05qUUJoVkRubmlJZ3NPcFd0d0xnczlDNzh3a1VENGdSRU1HdFd5VW9abzJPbDg?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
