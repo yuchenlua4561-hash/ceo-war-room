@@ -10,13 +10,11 @@
     ],
     "message": "前一交易日比較待正式歷史資料介接。"
   },
-  "intel_updated_at": "2026-11-30T01:58:54+08:00",
+  "intel_updated_at": "2026-11-30T07:57:56+08:00",
   "intel_status": {
-    "state": "partial",
+    "state": "ok",
     "collected": 12,
-    "source_failures": [
-      "CoolIT Systems: HTTPError"
-    ]
+    "source_failures": []
   },
   "ceo_summary": {
     "stance": "公開資料監控",
@@ -191,9 +189,9 @@
     {
       "company": "Schneider Electric／Motivair",
       "product": "液冷散熱",
-      "move": "Schneider Electric Liquid Cooling in Italy: Coolant Units to Double, Chillers Up 50% by Year-End - Tech Times",
-      "implication": "公開情報更新於 2026-11-27T18:19:39+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaEtKbW92enZRZGZTc0pIN29kN21fd0ZWV2EwVU52aVJnTXFiNEVFSTU4aVNLMTdXUzFZRU96aFlxR2l4TmVaNUZEWWZ5UUwtR2NnSUViaklDalhfaEVoTkVBMUo4R2xyd0dqeUxtVkd6eWFEZkRzRlI4cktBWEQ3Zy1xUlcwd3dPUDlHYzJHR2pBclRveUJ1bXFySk1hcEFtR245M28zc1cybFUzVF9scnVNX2JXQTF5ay1Qd28tTUFjelNrMW83SDdFS0dqX0FHWXc?oc=5"
+      "move": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand - markets.businessinsider.com",
+      "implication": "公開情報更新於 2026-11-27T01:20:16+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR0liM2lPYXlsal9GRWZWMEI0ZEs3dzNMNDc0Z21TcjJCbzdrQ2IzUS04Z0l5VFFsUS1xZDc0RDEyMm1Ud25RYmRtcThTSzNUbzYzc3ZZVTdScUFzaVFGVmo4T0h0TUY5LUF2V2ZuV2RFN3dFbkhwWWZYWjhHLXVaMG9oOGdLMTZCSHBxbHZiNG9XdXA4d3ZIWk4yZFJNakxLOEtoOTVuNUt0eUNtVFJrSEFIS2ZPXzBZTkVvbWtxVDZGWWhOcXZqbzhFT0FvbmR1TmQ1d0xpeVRuTDVZTnRfeTI5UEo2dGpGa01KR3loNzNTVVZNclFTNGN5b2tJdGZ6aHhB?oc=5"
     },
     {
       "company": "CoolIT Systems",
@@ -247,6 +245,16 @@
   ],
   "news": [
     {
+      "category": "液冷散熱",
+      "headline": "Naver Cloud Goes All-In on Direct Liquid Cooling Ahead of Nvidia's Vera Rubin, Targets 1GW AI Factory by 2030 - BigGo Finance",
+      "summary": "Naver Cloud Goes All-In on Direct Liquid Cooling Ahead of Nvidia's Vera Rubin, Targets 1GW AI Factory by 2030 BigGo Finance",
+      "source": "BigGo Finance",
+      "published_at": "2026-11-30T07:35:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsa0k0RFEzQldFYkZMdjUzNjhXVkdNeDJvUS03VU5UeWlJRmgtRzB0OE9uX1U5aGFvejUwQ0ZOcjZGUF9zbUNyLWZCc2o1aWd2b2hwQkRKd05odnllX2c5dlVBZnRjbVRZVEFzaHEwVXFBYzBHTkE?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "資料中心",
       "headline": "GS Group Strengthens AI Data Centers with Startups, POSCO - 조선일보",
       "summary": "GS Group Strengthens AI Data Centers with Startups, POSCO 조선일보",
@@ -283,16 +291,6 @@
       "source": "explainx.ai",
       "published_at": "2026-11-28T08:00:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkZJcC1jQW5IT2M2Yk4yblhBbWRxeXRVbkt2d0ZTajZ2S1RGQXFtamVZSmdaTG91T0F1TFZtMm5iTG5oTzlDREVueFVBQ1JuZ3RzT2JOVTF4d3ZudmhkallJY05WMjdyeDdUdFRaTUVBakZ1cXhiVDhieXczSVZqT2tQRDFvTHBYYThuQ1RmS2g2ejIyWVpv?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Schneider Electric Liquid Cooling in Italy: Coolant Units to Double, Chillers Up 50% by Year-End - Tech Times",
-      "summary": "Schneider Electric Liquid Cooling in Italy: Coolant Units to Double, Chillers Up 50% by Year-End Tech Times",
-      "source": "Tech Times",
-      "published_at": "2026-11-27T18:19:39+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaEtKbW92enZRZGZTc0pIN29kN21fd0ZWV2EwVU52aVJnTXFiNEVFSTU4aVNLMTdXUzFZRU96aFlxR2l4TmVaNUZEWWZ5UUwtR2NnSUViaklDalhfaEVoTkVBMUo4R2xyd0dqeUxtVkd6eWFEZkRzRlI4cktBWEQ3Zy1xUlcwd3dPUDlHYzJHR2pBclRveUJ1bXFySk1hcEFtR245M28zc1cybFUzVF9scnVNX2JXQTF5ay1Qd28tTUFjelNrMW83SDdFS0dqX0FHWXc?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -357,12 +355,12 @@
       "data_label": "公開情報"
     },
     {
-      "category": "資料中心",
-      "headline": "Vertiv expands 800VDC power portfolio for AI data center market - Data Center Dynamics",
-      "summary": "Vertiv expands 800VDC power portfolio for AI data center market Data Center Dynamics",
-      "source": "Data Center Dynamics",
-      "published_at": "2026-11-26T20:34:05+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVVpOc3prakU1X2lzbmhCX2FRbENmU3QwbTM3SmZyMEd2eUt3cFFpS0ZkN1dYV3hxRFlvcjFUY0lpMDk3OW14MEM5OHBRbktUYjB4UF91Y3VtWmNXNUFSRExZbDE2UHBJbDBUY2gtbGFQWFlJNHJNdWJKZlUza05qUUJoVkRubmlJZ3NPcFd0d0xnczlDNzh3a1VENGdSRU1HdFd5VW9abzJPbDg?oc=5",
+      "category": "液冷散熱",
+      "headline": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand - NTB Kommunikasjon",
+      "summary": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand NTB Kommunikasjon",
+      "source": "NTB Kommunikasjon",
+      "published_at": "2026-11-26T23:51:48+08:00",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSVBEUENFSGhBWGkxcVczcnd5dTNrcGJWbWkzYms2cTEzeG43YVVwNTlsYWZKSEJsV2FFN2JmdkdnZWZZLXBvVXhjRkRLeHFNc0JWVXMtVk1jZG81QjVvMGo5eTRMYXpvTnBRUC1PS0R6OW5OaVAtZ09NekxQWWdLdDZJcndaMk1WWHZ6UjRkQjFlRWhJZElOOURyUFNoVl9LczlDdDNoRHRnOGR2QTVBWEtGOUliUXl2UUYzSnkxQV9ucDlEWmNFLXRWWERNNlpyUlRXRzBielotYkxJNGI2ZGlfNjZRZWMtdWZ4YTNSQ2xndTJOTmVTQjJ5ak5ZVXA0MDJPN19SWFRtNGhRRGpVQUtDR1Z3Ym8zSlhIWjg5aTkybGI1?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
