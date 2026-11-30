@@ -10,11 +10,13 @@
     ],
     "message": "前一交易日比較待正式歷史資料介接。"
   },
-  "intel_updated_at": "2026-11-30T07:57:56+08:00",
+  "intel_updated_at": "2026-11-30T15:55:26+08:00",
   "intel_status": {
-    "state": "ok",
+    "state": "partial",
     "collected": 12,
-    "source_failures": []
+    "source_failures": [
+      "Google News: HTTPError"
+    ]
   },
   "ceo_summary": {
     "stance": "公開資料監控",
@@ -276,21 +278,21 @@
     },
     {
       "category": "資料中心",
-      "headline": "President Lee Attends Groundbreaking of Gangwon AI Data Center: \"Asia's Largest Infrastructure\" - news.sbs.co.kr",
-      "summary": "President Lee Attends Groundbreaking of Gangwon AI Data Center: \"Asia's Largest Infrastructure\" news.sbs.co.kr",
-      "source": "news.sbs.co.kr",
-      "published_at": "2026-11-28T15:04:37+08:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iaTJ6cEJjYjhxYUNhRW5Td0VGWGFfQ2RYai1EXzZLeG5hV2pMMThtdkRuZWNvNUlDWTZIUEN3cUliTEZrd2Q2T1JMM2N4czQ2M0Z2VW4zMVE5Mm1EVkl1cmtLajkxOVNhV1NtdHl3?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
       "headline": "AI Data Centers Squeeze US Defense Supply Chain - explainx.ai",
       "summary": "AI Data Centers Squeeze US Defense Supply Chain explainx.ai",
       "source": "explainx.ai",
       "published_at": "2026-11-28T08:00:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkZJcC1jQW5IT2M2Yk4yblhBbWRxeXRVbkt2d0ZTajZ2S1RGQXFtamVZSmdaTG91T0F1TFZtMm5iTG5oTzlDREVueFVBQ1JuZ3RzT2JOVTF4d3ZudmhkallJY05WMjdyeDdUdFRaTUVBakZ1cXhiVDhieXczSVZqT2tQRDFvTHBYYThuQ1RmS2g2ejIyWVpv?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Hyperscalers Moving to Nordic Regions Signals Data Center Risk - Environment+Energy Leader",
+      "summary": "Hyperscalers Moving to Nordic Regions Signals Data Center Risk Environment+Energy Leader",
+      "source": "Environment+Energy Leader",
+      "published_at": "2026-11-27T16:00:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObEk0ZG5nLS13NVFmbm0yeFFBYkYtM041U0pvUmI3cDduODBJY3c0NzIwYURQOE5yNE5yei1VdWh5Ym9jeDExV2dCVDhvc2p0RGhldXZ2Z01LSkRaTHhLN1BpM1MxNGtTX1duUFd6MWx1NjV1WkxpVkl0Vkx5cjVFUVNZT3JIdFZISEpwS0xqdWtIU2E4aFdZRWE4aTVqdjR0YnJ4YVVKSDRIVjMtM1pGM1phQ3dURFk?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -346,21 +348,21 @@
     },
     {
       "category": "液冷散熱",
-      "headline": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand - GlobeNewswire",
-      "summary": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand GlobeNewswire",
-      "source": "GlobeNewswire",
-      "published_at": "2026-11-26T23:51:48+08:00",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRjFQeW5jQ1ViR3BMMzJvdzBRNnZKYVhoVm8zVk9SdDB5ak5JVE5XSlhyak5uWHBSUzBfby0ybGxyc1RYOVRkM3FmYVpHMi1LSzgyOW1aRVBzTDdyOEZqcmw1WGFBZ21OUlFpZHgweWNzOEZXVzI4bUlIU3hUa3ZhYWtJUDVsaHZITEEzLUZlN1ZiSTZOYVFaa0d6aVEyZDhqaVpjYjl5emZyZGladGM0M1RGNGhReHNZeWRpNzlEWUdpTmNWT252VWo2VjFlRjlJYWJvYnNDZlN3N3VKbnVKSFNjYlVlakIxb0FhYnJRZDB2V0drYnFrRnVFLTZ5QXE2a0ZDN0Q0ZTZDXzNaRUlxU1pCaWQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
       "headline": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand - NTB Kommunikasjon",
       "summary": "Schneider Electric industrializes European liquid cooling manufacturing capacity to underpin AI & data center demand NTB Kommunikasjon",
       "source": "NTB Kommunikasjon",
       "published_at": "2026-11-26T23:51:48+08:00",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSVBEUENFSGhBWGkxcVczcnd5dTNrcGJWbWkzYms2cTEzeG43YVVwNTlsYWZKSEJsV2FFN2JmdkdnZWZZLXBvVXhjRkRLeHFNc0JWVXMtVk1jZG81QjVvMGo5eTRMYXpvTnBRUC1PS0R6OW5OaVAtZ09NekxQWWdLdDZJcndaMk1WWHZ6UjRkQjFlRWhJZElOOURyUFNoVl9LczlDdDNoRHRnOGR2QTVBWEtGOUliUXl2UUYzSnkxQV9ucDlEWmNFLXRWWERNNlpyUlRXRzBielotYkxJNGI2ZGlfNjZRZWMtdWZ4YTNSQ2xndTJOTmVTQjJ5ak5ZVXA0MDJPN19SWFRtNGhRRGpVQUtDR1Z3Ym8zSlhIWjg5aTkybGI1?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "LG Electronics' AI Data Center Cooling Orders Top 3 Trillion Won, But Profitability Remains the Challenge - finance.biggo.com",
+      "summary": "LG Electronics' AI Data Center Cooling Orders Top 3 Trillion Won, But Profitability Remains the Challenge finance.biggo.com",
+      "source": "finance.biggo.com",
+      "published_at": "2026-11-26T16:25:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80SzNLVTctaG9McW9BWmt0cEhJMm5OdmtCTnJxbEFlNVhQaXZCTmpQa2RMMWVlQTZ1akRhMGRnVm53bjdFNkpZM1pFR0hqenM3SFV0Y0xia3BMeTVoSWxzdk10SnN2QnlHck5xc0dicEIwNXFTMnc?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
