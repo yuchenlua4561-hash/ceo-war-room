@@ -1,0 +1,36 @@
+name: Probe Hua Nan spot FX
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/hncb-fx-probe.yml'
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verify official spot sell quotes
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from datetime import datetime
+          from decimal import Decimal
+          from urllib.request import urlopen
+          from zoneinfo import ZoneInfo
+
+          with urlopen("https://www.hncb.com.tw/hncb/rest/exRate/all", timeout=20) as response:
+              rows = json.load(response)
+          taipei = ZoneInfo("Asia/Taipei")
+          for code in ("USD", "JPY", "EUR"):
+              matches = [r for r in rows if r.get("TYPE") == "" and r.get("DESC_ENG") == code]
+              if len(matches) != 1:
+                  raise ValueError(f"{code}: expected exactly one spot row")
+              row = matches[0]
+              price = Decimal(row["SELL_AMT_BOARD"])
+              quoted = datetime.fromisoformat(f'{row["DATE"]}T{row["TIME"]}').replace(tzinfo=taipei)
+              if not price.is_finite() or price <= 0 or quoted > datetime.now(taipei):
+                  raise ValueError(f"{code}: invalid quote")
+              print(f"{code}/TWD spot sell: {price} at {quoted.isoformat()}")
+          PY
