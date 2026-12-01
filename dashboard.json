@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-01T09:27:52+08:00",
+  "intel_updated_at": "2026-12-01T17:58:11+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -189,9 +189,9 @@
     {
       "company": "Schneider Electric／Motivair",
       "product": "液冷散熱",
-      "move": "Schneider Electric Liquid Cooling in Italy: Coolant Units to Double, Chillers Up 50% by Year-End - Tech Times",
-      "implication": "公開情報更新於 2026-11-27T18:19:39+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaEtKbW92enZRZGZTc0pIN29kN21fd0ZWV2EwVU52aVJnTXFiNEVFSTU4aVNLMTdXUzFZRU96aFlxR2l4TmVaNUZEWWZ5UUwtR2NnSUViaklDalhfaEVoTkVBMUo4R2xyd0dqeUxtVkd6eWFEZkRzRlI4cktBWEQ3Zy1xUlcwd3dPUDlHYzJHR2pBclRveUJ1bXFySk1hcEFtR245M28zc1cybFUzVF9scnVNX2JXQTF5ay1Qd28tTUFjelNrMW83SDdFS0dqX0FHWXc?oc=5"
+      "move": "Schneider Electric and Veolia announce partnership to advance lifecycle services for data center liquid cooling - Yahoo Finance",
+      "implication": "公開情報更新於 2026-12-01T17:00:00+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZESlNRakplZ2xpd29JaGJReGpOa3hmSkZYcTBreVdoRmlkYWxJNnMzY3FBbXR0b3RrcTdrbmtKZHVPN0dCeDRxa21mZ3Q2NXFQalFwLXFqSWR6OThaLU5takt0S1c4TlNvZlhNQlFBSkRLMFBRcEJLWTF0dGRQV0ZPbXRMdFphYWwyWmRUZzE1N2JWRHdkb2g1MDhUejE0Z3FGc0dn?oc=5"
     },
     {
       "company": "CoolIT Systems",
@@ -224,9 +224,9 @@
     {
       "company": "STULZ",
       "product": "資料中心",
-      "move": "STULZ offers full-stack cooling for high-density AI data centers - ET Datacenters",
-      "implication": "公開情報更新於 2026-10-22T20:00:51+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaXZoU3VUanJQQlBLYjFsVmRWSDM4blpFcHNNUk5DMlJmdVlqRnR6UnVfZE5SUnpVRXV6YkZjenloMzVONllha2xQS285aHU3d0dmMmhoNFhrREJ0dTU1U0ltTFhnSktJOVZBTVl4WnV6eEN1MUh1VU1rZXNJa1J2b0VhWW10NTVoZ0VkTE1HcDVLb0RzY1hMRlFUbTctRGtLN0xZTFhEQmZwQWpoLTNSWW9mUUgtZGJnXzVIT2FvOHN1bmpqeFNucExIWHlsbUNWc3BVb0p0bjBITTdMZnlUZFhuTjRWQnF1dzEteTJZWWFuZzDSAfMBQVVfeXFMTml2aFN1VGpyUEJQS2IxbFZkVkgzOG5aRXBzTVJOQzJSZnVZakZ0elJ1X2ROUlJ6VUV1emJGY3p5aDM1TjZZYWtsUEtvOWh1N3dHZjJoaDRYa0RCdHU1NVNJbUxYZ0pLSTlWQU1ZeFp1enhDdTFIdVVNa2VzSWtSdm9FYVltdDU1aGdFZExNR3A1S29Ec2NYTEZRVG03LURrSzdMWUxYREJmcEFqaC0zUllvZlFILWRiZ181SE9hbzhzdW5qanhTbnBMSFh5bG1DVnNwVW9KdG4wSE03TGZ5VGRYbk40VkJxdXcxLXkyWVlhbmcw?oc=5"
+      "move": "Siemens, NVIDIA, STULZ collaborate on holistic 100MW blueprint to scale AI data centers - us.acrofan.com",
+      "implication": "公開情報更新於 2026-12-01T17:44:00+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83eHYwbnNRa3plTGU4OGFZV2dJSjUzcXRxRHNQSGx4TW9fM25peTdub0l4cUJwVDh1NDJHdEppYWROTTNheGlxNlc2SUhMVEk5VEFIOTYxS01GbmNV?oc=5"
     },
     {
       "company": "nVent",
@@ -244,6 +244,96 @@
     }
   ],
   "news": [
+    {
+      "category": "資料中心",
+      "headline": "Siemens, NVIDIA, STULZ collaborate on holistic 100MW blueprint to scale AI data centers - us.acrofan.com",
+      "summary": "Siemens, NVIDIA, STULZ collaborate on holistic 100MW blueprint to scale AI data centers us.acrofan.com",
+      "source": "us.acrofan.com",
+      "published_at": "2026-12-01T17:44:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83eHYwbnNRa3plTGU4OGFZV2dJSjUzcXRxRHNQSGx4TW9fM25peTdub0l4cUJwVDh1NDJHdEppYWROTTNheGlxNlc2SUhMVEk5VEFIOTYxS01GbmNV?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Schneider Electric and Veolia announce partnership to advance lifecycle services for data center liquid cooling - Yahoo Finance",
+      "summary": "Schneider Electric and Veolia announce partnership to advance lifecycle services for data center liquid cooling Yahoo Finance",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-01T17:00:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQnZESlNRakplZ2xpd29JaGJReGpOa3hmSkZYcTBreVdoRmlkYWxJNnMzY3FBbXR0b3RrcTdrbmtKZHVPN0dCeDRxa21mZ3Q2NXFQalFwLXFqSWR6OThaLU5takt0S1c4TlNvZlhNQlFBSkRLMFBRcEJLWTF0dGRQV0ZPbXRMdFphYWwyWmRUZzE1N2JWRHdkb2g1MDhUejE0Z3FGc0dn?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "LG Electronics AI Data Center Cooling: 1.5 MW Lab - shattered.io",
+      "summary": "LG Electronics AI Data Center Cooling: 1.5 MW Lab shattered.io",
+      "source": "shattered.io",
+      "published_at": "2026-12-01T16:17:06+08:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWEZuQXc3OW9UdjB5cWVtN2RzQXNMcTMtT296NnA3UnF1Q0pZVGNjYk1pbGxZRmRhMmRadDJNWEdGQldjdUhBSzhWUllGNHN2MnlaeUdEa1VQQ1Y5cnhyby1qX2VqbThiQ3lPczk3ZTNuMEwwXzBSQXY3S25VY0MzbExhZG5odnlXc1JwUUZR?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Floating AI Data Centers: A New Frontier for Korean Shipbuilders - Korea IT Times",
+      "summary": "Floating AI Data Centers: A New Frontier for Korean Shipbuilders Korea IT Times",
+      "source": "Korea IT Times",
+      "published_at": "2026-12-01T15:52:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwT0p3cFYyMFd0Zk5Day1qWm5OZ014ZEVWVmlGdjV0dFlvb1lIVHNuMElpTXpRaktjX2lWUUxPSUVpR29KY1ZXal81VGhNcGdtRk10ZUVuVzU3V1hzdTNDVzdRWjVZc0N5QVlqSUs4YjE?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "AI Data Center Liquid Cooling Market to Reach USD 12.85 Billion - openPR.com",
+      "summary": "AI Data Center Liquid Cooling Market to Reach USD 12.85 Billion openPR.com",
+      "source": "openPR.com",
+      "published_at": "2026-12-01T15:50:54+08:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGpaRU9Fckk1UGpsNVlLdGF4X1daS2I5TzZ1SDREMUlYS3hmN1VXckYxcW82clh1aERnV0FCWXc2MTFadkxmSVZ5d3N1ZEpQZUNEb3NMSG9OWG5jYlAyc3pwNjVibnp4eUY1Q01XenFBSnBjMnNuVEFUZzhROFoyc1RaUndKd0dqOWQxU0VVZy1sZHJjT09PR3h3elI1NE5k?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "South Korea's LG Electronics, GS Neotek Target AI Data Centers With Nvidia-Approved Liquid Cooling - BigGo Finance",
+      "summary": "South Korea's LG Electronics, GS Neotek Target AI Data Centers With Nvidia-Approved Liquid Cooling BigGo Finance",
+      "source": "BigGo Finance",
+      "published_at": "2026-12-01T14:26:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UUTN5SVRIT3BPcXQtUFJfSnlLUGV0UndHMmNUZVVfZlM0d2thMXpRSlZUTEttaV9fQVduT2lnMzJWa0xtZGZtVEdvek5NTFJtWmJHM055V0JKX19MTkNLMFNxNk9Ic01FWENXZjkyTGQ1d2dQV2c?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "LG Electronics, GS Neotek Team Up on AI Data Center Liquid Cooling - Seoul Economic Daily",
+      "summary": "LG Electronics, GS Neotek Team Up on AI Data Center Liquid Cooling Seoul Economic Daily",
+      "source": "Seoul Economic Daily",
+      "published_at": "2026-12-01T13:58:44+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQalMwaVc2bXloZ1BnclRKVHBoQ1NBaktrQ2h4QXgtSWk5UmE3OUVDeGpsUEp5VUJ6WWRKMDRtamgyTVJhMFQzYW5GUXhmUHlDM0t2OXUxMEZEYWJqMHFDdzZLNjZrSm9WVjIwMmM5WUU0a1JNWDdUTTFkbnliZGFiaVZ2T25WSmVxY0Q3SlMxRWt4VzQ1YXBnZ2x0NTlLZlZ4MVE?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "GS Neotek, LG Electronics Partner on AI Data Center Liquid Cooling - 매일경제",
+      "summary": "GS Neotek, LG Electronics Partner on AI Data Center Liquid Cooling 매일경제",
+      "source": "매일경제",
+      "published_at": "2026-12-01T13:09:36+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wdklGZlNPb2xfakdQSXkzdmdCWEpYRHZ0YkhIeFJNSjd1QVFhSmRfV1ZzQ0pTMVcwYjFiaUtLTHpxU3JUQTVOZUhTTQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "GS Neotek, LG Electronics to cooperate on AI data center liquid cooling business - 디지털투데이",
+      "summary": "GS Neotek, LG Electronics to cooperate on AI data center liquid cooling business 디지털투데이",
+      "source": "디지털투데이",
+      "published_at": "2026-12-01T12:02:34+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHlEdFZrMlhVTVdzUzd5T1lsa0puV2l4RmRIcEh6ZG1vdFRhSFEtam5GU0s3cmM0blAyRGZfSHlvWnhCQnYxc0ZNMlZJNXVibmhWaTVXOFRuQzhTUk1qYkpuRnZKNHE1cEFaalRBN2UyZ3ZTSTk3MnJscU1kRmY1MDRHa3g3NDJiaXZpQnBwandGbVVCRW5FRDFSNWVXZF9TeW0wNHVMb2hpZVZmTm92MGxCQjh4dDBSR1RR?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
     {
       "category": "資料中心",
       "headline": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
@@ -271,96 +361,6 @@
       "source": "openPR.com",
       "published_at": "2026-11-30T18:31:24+08:00",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUJycjlucWIzZFlza0FPeW43Z0pPM3p5d0ZxUmlCcHBTY3R0dERTQmhKZ29CM1gtYW5CYXhIRW1YdW11U3ZxdlVUYjlIWkYyV3k3X29PVXpUT0dvRWN3MEFJT0YzMTBJeG84Y0dsTm1NczVLcS11azlQRXZCYlBDTWhOclhLbFoxOTRhUGtQUG5XMkhqZ1lKTGpuM3NMdEV5?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "JLD Ships 27 Tons of Multi-Grade Fluorinated Fluids for AI Data Center Localization - StreetInsider",
-      "summary": "JLD Ships 27 Tons of Multi-Grade Fluorinated Fluids for AI Data Center Localization StreetInsider",
-      "source": "StreetInsider",
-      "published_at": "2026-11-30T17:14:36+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNXR5d096d1FyZ0RuZy1PbHQtbkQyX2RoRmc1N0I3YWplZG1XS3RRMnlKSk5meVhDTmlwbHBBRUU1MFhabzl4Mml2d2tZa0ZBWXY1WGJEcnpYUzk2M2Y3eGFvVWFGZWJVNUt1dzdSWWJwZFl2T09raVpoRmJpdGRHT2p6c2tVQmNBQXdlYXBYSUNJaEdyVmUzdVgyUVRFTnEwdFB1YVNUb0xFNzBBQ2ZwVHFHTGtseEYtZnY5R3dWWXQ3WG5UejN2a2lHczdkaUsz?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "“Is the Investment Boom Cooling?” Southeast Asian Data Center Stocks Plunge as U.S. Export Controls and Local Environmental Rules Fuel AI Infrastructure Bubble Fears - https://economy.ac/",
-      "summary": "“Is the Investment Boom Cooling?” Southeast Asian Data Center Stocks Plunge as U.S. Export Controls and Local Environmental Rules Fuel AI Infrastructure Bubble Fears https://economy.ac/",
-      "source": "https://economy.ac/",
-      "published_at": "2026-11-30T15:45:27+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MQzlacnZsT3JvcXpsXzZjQnBqUXpaNHEwTWNBcTlQbWhZMWxKcUF6YkNkSk56dkM0aWdQV3FkMXlpQmdFdmM5SXhWdERnV2ZXRjRrdHJWYw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Naver Cloud Goes All-In on Direct Liquid Cooling Ahead of Nvidia's Vera Rubin, Targets 1GW AI Factory by 2030 - BigGo Finance",
-      "summary": "Naver Cloud Goes All-In on Direct Liquid Cooling Ahead of Nvidia's Vera Rubin, Targets 1GW AI Factory by 2030 BigGo Finance",
-      "source": "BigGo Finance",
-      "published_at": "2026-11-30T07:35:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsa0k0RFEzQldFYkZMdjUzNjhXVkdNeDJvUS03VU5UeWlJRmgtRzB0OE9uX1U5aGFvejUwQ0ZOcjZGUF9zbUNyLWZCc2o1aWd2b2hwQkRKd05odnllX2c5dlVBZnRjbVRZVEFzaHEwVXFBYzBHTkE?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "GS Group Strengthens AI Data Centers with Startups, POSCO - 조선일보",
-      "summary": "GS Group Strengthens AI Data Centers with Startups, POSCO 조선일보",
-      "source": "조선일보",
-      "published_at": "2026-11-29T23:33:44+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONEczQ0tTYjVTZXFDMGxrUGZvYVh0WWd3VVFtU1hlYzlfYWNLaHFYX2VmdzJjY1Z3RERGX3R0V1JZS1c0RmE5bTNxZGV5RG55NGJaNU80RUtvTnRrNEpjZlJ2U0wzdlpIbkkxNW5XUEJoa01TanozZkFXdXhVNk16U0hlMDBuUi03?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Why Delta Electronics Stock Is A Key AI Data Center Play Outside China - Yahoo Finance",
-      "summary": "Why Delta Electronics Stock Is A Key AI Data Center Play Outside China Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published_at": "2026-11-28T15:11:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUE9jblFWXzRoc25kZTlrQkxtcEc1UXVPd3g1VEVkejJuZU5Lam1VRnpveUNzWHpDcC1QSXBMa1VSUmJPV0wzNTRkTF9BZjd1bU9jUzB0WE9LaEVwXzdhaHhzNDBrVnJNY2ZnUk5LX3U4UU9lVk82cG5ELVBwamdBdjdyMFZJcmdKc2RVZHNNS2dON1hCbThfT3VBNA?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "President Lee Attends Groundbreaking of Gangwon AI Data Center: \"Asia's Largest Infrastructure\" - news.sbs.co.kr",
-      "summary": "President Lee Attends Groundbreaking of Gangwon AI Data Center: \"Asia's Largest Infrastructure\" news.sbs.co.kr",
-      "source": "news.sbs.co.kr",
-      "published_at": "2026-11-28T15:04:37+08:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iaTJ6cEJjYjhxYUNhRW5Td0VGWGFfQ2RYai1EXzZLeG5hV2pMMThtdkRuZWNvNUlDWTZIUEN3cUliTEZrd2Q2T1JMM2N4czQ2M0Z2VW4zMVE5Mm1EVkl1cmtLajkxOVNhV1NtdHl3?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "AI Data Centers Squeeze US Defense Supply Chain - explainx.ai",
-      "summary": "AI Data Centers Squeeze US Defense Supply Chain explainx.ai",
-      "source": "explainx.ai",
-      "published_at": "2026-11-28T08:00:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkZJcC1jQW5IT2M2Yk4yblhBbWRxeXRVbkt2d0ZTajZ2S1RGQXFtamVZSmdaTG91T0F1TFZtMm5iTG5oTzlDREVueFVBQ1JuZ3RzT2JOVTF4d3ZudmhkallJY05WMjdyeDdUdFRaTUVBakZ1cXhiVDhieXczSVZqT2tQRDFvTHBYYThuQ1RmS2g2ejIyWVpv?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "JPMorgan AI Data Center Research Report: 2028 Installed Capacity Raised to 303GW, Liquid Cooling Market CAGR at 128% - 深潮TechFlow",
-      "summary": "JPMorgan AI Data Center Research Report: 2028 Installed Capacity Raised to 303GW, Liquid Cooling Market CAGR at 128% 深潮TechFlow",
-      "source": "深潮TechFlow",
-      "published_at": "2026-11-27T16:52:26+08:00",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13dlFMc2ZGdHliYlRodHRRZnUtMmJEQTN2STRaV0tzZEpwNU0wVnk5c21STl90VUhpcl9wMThkVjBsQkFfUFJnOHUzUEFQSEdFdGdFU3ZQQWtRYnlhREJ5Vzh5Qi1Va3I3Wlh5YkZsQ0dIc0tZ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Nidec expands liquid cooling push as AI demand rises - DataCenterNews Asia Pacific",
-      "summary": "Nidec expands liquid cooling push as AI demand rises DataCenterNews Asia Pacific",
-      "source": "DataCenterNews Asia Pacific",
-      "published_at": "2026-11-27T07:05:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcnhYWngzQ0U0aGduQVQ4c3NUdFlQcVBhVnJYTGl2RnZiNnlXWTFJMnVBRlBDMjJQT2ppQ2d3dHgwNWIzd0lzSm1DcE5VLUptSUZhM2pReFJCdDZYQjNXanFhY1JkdW9jSU01WTZmQ1JXQzloeVc2NGNlLU9NbEwyQTktV29HT2pJSmRFM1ZtNA?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
