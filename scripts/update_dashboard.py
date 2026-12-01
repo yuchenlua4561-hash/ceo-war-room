@@ -1,14 +1,12 @@
-"""Refresh the public AI Cooling intelligence feed.
+"""Refresh public market quotes and the AI Cooling intelligence feed.
 
-Market quotes remain unchanged until licensed market providers are configured.
-News collection uses public RSS feeds, keeps source links and publication times,
-and preserves the previous feed when every source is unavailable.
+Market cards use the latest published values from their named public sources.
+News collection keeps source links and preserves the prior feed on total failure.
 """
 from __future__ import annotations
 
 import html
 import json
-import os
 import re
 import xml.etree.ElementTree as ET
 from copy import deepcopy
@@ -16,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import quote_plus, urlparse
+from urllib.parse import quote_plus, urlencode, urlparse
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -73,6 +71,12 @@ GOOGLE_QUERIES = (
 
 BOT_FX_URL = "https://rate.bot.com.tw/xrt?Lang=zh-TW"
 BOT_GOLD_URL = "https://rate.bot.com.tw/gold?Lang=zh-TW"
+TRMSA_METAL_URLS = {
+    "copper_3m": "https://www.trmsa.org.tw/front/metal?qryMetal=co",
+    "aluminium_3m": "https://www.trmsa.org.tw/front/metal?qryMetal=al",
+}
+MOEAEA_BRENT_URL = "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price"
+MOEAEA_BRENT_API = "https://www2.moeaea.gov.tw/oil111/CrudeOil/CrudeOil/load"
 
 
 class TableRows(HTMLParser):
@@ -115,6 +119,100 @@ def fetch_html(url: str) -> str:
 
 def numeric_values(text: str) -> list[float]:
     return [float(value.replace(",", "")) for value in re.findall(r"(?<![\w/])\d[\d,]*(?:\.\d+)?", text)]
+
+
+def change_values(current: float, previous: float | None) -> tuple[float | None, float | None]:
+    if previous in (None, 0):
+        return None, None
+    change = current - previous
+    return round(change, 4), round(change / previous * 100, 4)
+
+
+def collect_public_commodities(data: dict) -> tuple[int, list[str]]:
+    """Collect the latest published daily Brent and LME 3M high prices."""
+    updated = 0
+    failures: list[str] = []
+
+    for key, url in TRMSA_METAL_URLS.items():
+        try:
+            page = fetch_html(url)
+            match = re.search(r"var\s+mainJsonString\s*=\s*(\[.*?\]);", page, re.DOTALL)
+            if not match:
+                raise ValueError("embedded metal data not found")
+            rows = json.loads(match.group(1))
+            valid = sorted(
+                (
+                    row for row in rows
+                    if row.get("date") and float(row.get("futureSpotHigh") or 0) > 0
+                ),
+                key=lambda row: datetime.strptime(row["date"], "%Y-%m-%d"),
+                reverse=True,
+            )
+            if not valid:
+                raise ValueError("3-month future spot high not found")
+            latest = valid[0]
+            previous = valid[1] if len(valid) > 1 else None
+            value = float(latest["futureSpotHigh"])
+            previous_value = float(previous["futureSpotHigh"]) if previous else None
+            change, change_pct = change_values(value, previous_value)
+            data["markets"][key].update({
+                "value": value,
+                "previous": previous_value,
+                "change": change,
+                "change_pct": change_pct,
+                "as_of": latest["date"],
+                "price_type": "close",
+                "price_label": "3M現貨最高",
+                "source": "台灣區金屬品冶製工業同業公會",
+                "source_url": url,
+            })
+            updated += 1
+        except Exception as error:
+            failures.append(f"TRMSA {key}: {type(error).__name__}: {error}")
+
+    try:
+        request = Request(
+            MOEAEA_BRENT_API,
+            data=urlencode({"unit": "day"}).encode("ascii"),
+            headers={
+                "User-Agent": "Mozilla/5.0 CEO-War-Room/1.0",
+                "Accept": "application/json",
+                "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+                "Referer": MOEAEA_BRENT_URL,
+            },
+            method="POST",
+        )
+        with urlopen(request, timeout=30) as response:
+            payload = json.loads(response.read().decode("utf-8-sig"))
+        rows = payload.get("data", {}).get("crudeoil", [])
+        valid = [row for row in rows if row.get("SurDate") and row.get("Burant") is not None]
+        valid.sort(
+            key=lambda row: datetime.strptime(row["SurDate"], "%Y/%m/%d"),
+            reverse=True,
+        )
+        if not valid:
+            raise ValueError("Brent daily price not found")
+        latest = valid[0]
+        previous = valid[1] if len(valid) > 1 else None
+        value = float(latest["Burant"])
+        previous_value = float(previous["Burant"]) if previous else None
+        change, change_pct = change_values(value, previous_value)
+        data["markets"]["brent"].update({
+            "value": value,
+            "previous": previous_value,
+            "change": change,
+            "change_pct": change_pct,
+            "as_of": latest["SurDate"].replace("/", "-"),
+            "price_type": "close",
+            "price_label": "最近日價",
+            "source": "經濟部能源署油價資訊管理與分析系統",
+            "source_url": MOEAEA_BRENT_URL,
+        })
+        updated += 1
+    except Exception as error:
+        failures.append(f"MOEAEA Brent: {type(error).__name__}: {error}")
+
+    return updated, failures
 
 
 def collect_bot_market(data: dict) -> tuple[bool, list[str]]:
@@ -361,13 +459,21 @@ def validate(data: dict) -> None:
 
 def collect(previous: dict) -> dict:
     data = deepcopy(previous)
-    collect_bot_market(data)
+    _, bot_failures = collect_bot_market(data)
+    commodity_updates, commodity_failures = collect_public_commodities(data)
+    all_failures = bot_failures + commodity_failures
+    data["market_status"].update({
+        "state": "ok" if not all_failures else "partial",
+        "updated_sources": data["market_status"].get("updated_sources", 0) + commodity_updates,
+        "source_failures": all_failures,
+        "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。",
+    })
     market_date = datetime.fromisoformat(data["updated_at"]).astimezone(TAIPEI)
     data["ceo_summary"] = {
         "stance": "公開資料監控",
         "headline": (
             f"台銀匯率與黃金已更新至 {market_date:%Y/%m/%d %H:%M}；"
-            "Brent 與 LME 3M 在正式授權來源完成前暫停顯示。"
+            "Brent 與 LME 3M 已接入公開日價來源。"
         ),
         "action": (
             "AI Cooling 情報與台銀牌告採分流更新；"
@@ -392,11 +498,6 @@ def collect(previous: dict) -> dict:
             "message": "所有情報來源暫時無法使用；保留前次已驗證內容。",
         }
 
-    if not os.getenv("MARKET_API_KEY"):
-        print(
-            "::warning title=Market data not refreshed::"
-            "Market API is not configured; verified market quotes were preserved."
-        )
     return data
 
 
