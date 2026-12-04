@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-03T17:28:22+08:00",
+  "intel_updated_at": "2026-12-04T14:59:35+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -107,46 +107,46 @@
     },
     "brent": {
       "name": "Brent 近月",
-      "value": 102.24,
-      "previous": 96.82,
-      "change": 5.42,
-      "change_pct": 5.598,
+      "value": 99.55,
+      "previous": 102.24,
+      "change": -2.69,
+      "change_pct": -2.6311,
       "decimals": 2,
       "currency": "USD",
       "unit": "每桶",
       "source": "經濟部能源署油價資訊管理與分析系統",
       "source_url": "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "price_type": "close",
       "price_label": "最近日價"
     },
     "copper_3m": {
       "name": "LME Copper 3M",
-      "value": 12330.0,
-      "previous": 12310.0,
-      "change": 20.0,
-      "change_pct": 0.1625,
+      "value": 12322.0,
+      "previous": 12330.0,
+      "change": -8.0,
+      "change_pct": -0.0649,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=co",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "price_type": "close",
       "price_label": "3M現貨最高"
     },
     "aluminium_3m": {
       "name": "LME Aluminium 3M",
-      "value": 2845.0,
-      "previous": 2818.0,
-      "change": 27.0,
-      "change_pct": 0.9581,
+      "value": 2807.5,
+      "previous": 2845.0,
+      "change": -37.5,
+      "change_pct": -1.3181,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=al",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "price_type": "close",
       "price_label": "3M現貨最高"
     }
@@ -190,7 +190,7 @@
       "company": "Schneider Electric／Motivair",
       "product": "液冷散熱",
       "move": "Schneider Electric and Veolia Target Liquid Cooling Challenges in AI Data Centers - Contractor Magazine",
-      "implication": "公開情報更新於 2026-12-03T08:03:49+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "implication": "公開情報更新於 2026-12-03T17:29:54+08:00；請由來源頁確認產品規格、客戶與量產時程。",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPczN5dGFpU011OHZzNnJRdmFSWlFNM2czMURMTG9ENTJBLVhWeVQ4SG4zSi1tLVBsMXBtdlQ3bWxtZ0tWUlZCSF9JbW8xVUE2WUtpQk1BMWFCWDd4dElNWW5RLWh5SUVMLXFnSGE1Q28zRjl2ZVZrUWxiMkNSZjMtREhZVXZsQVlVYUtIZllQbElsU3NncE9aNHMzTU55aE9nWDY0SDhxYmpIb19uRkxkSGRmQVd4T2I4c3h1bUNfTU9IaFdkZHVsaWNmRFpkMmJwTHc?oc=5"
     },
     {
@@ -202,17 +202,17 @@
     },
     {
       "company": "Vertiv",
-      "product": "液冷散熱",
-      "move": "Vertiv, Schneider Electric, nVent, CoolIT Systems and Boyd Lead the Data Center Liquid Cooling Market as It Heads to USD 25.80 Billion by 2035 - Yahoo Finance",
-      "implication": "公開情報更新於 2026-12-03T00:00:00+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY2p2MFZVbmVOeU5vbzhVUmFoTE9pRG1sc09rTWM3eHp5VFBMekdjdkpXSTFhdy1hc0pzQXVqOE9XYURtOVVmemVUd2k5TUt2NUFHS2hwWm5qek5ESkF3cWNpLUxpZGNabk9PRHVNanJEb1QzNFdfUVVaWTh2S3FoYkw0UVI5aGljdXRnLUUzcjFzeUVqcWVIU2RxQndicTlx?oc=5"
+      "product": "資料中心",
+      "move": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers - ET Datacenters",
+      "implication": "公開情報更新於 2026-12-04T00:20:19+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYnpTY1g0TkxIRFRNS00zVnpvUXdqVE55YlhweHAtYWdSV2cyTGtfYU96elR6Q29qVFJQTnBCclY4Z2VqbnJqVnFPNmtjZW8tbVFnY054VG5KZ1otcHI1Wk1odjNwdGJQQnA0akZTNkUxc2doaXNRYTktUElsTFpqYkZGSzlMWEVDVm10OEJqT3pwUnZJTXQzQS16LTFUY0QwNUVvcWZLYTU5aENnSkxGZVdpOVpmQmZuc0tOZ1Voa1pBVE1aZlB0MllQTnhaMDV2NmRVUUx3ZzRiVGttdnFYRWVVckpueUx0X3FPcEY1NU1EUi1OSmVnYzlvNDRsTnpERzFzdDdyWdIBjAJBVV95cUxOU3hzXy1MNFpYMW5ONFlfUk5PRkdEMHBMMmFoX3ZzOGg1ZERLR0dPODZZTkZ1WTRTRjhUSGpfZWF3V05Uc2NUNVBCYUpFWkM3UG9MWXlKU3NRT21oVFVNalk2WHVfRU1YbDBxdzBsMlhJb045N3B4eEpFVHR0N2kyVkRtNElJV214ZExLRHp3Q0Z5bkplSmFXRGRCTXFKRXJsUG9NUWlCRDdNZVhpVDczUGVCVl95OEdFLVRYcWpGdWZtbW5aZHFhNTk4WS1uNGZLOHJ3NWlpRVJER2pnc0pHc3lGZDlsZmVfMW1za3pUNU9kb1dYT1ZLdDFQTXRNYm1fNTNnYUJJVndwbE1x?oc=5"
     },
     {
       "company": "Boyd",
-      "product": "液冷散熱",
-      "move": "Vertiv, Schneider Electric, nVent, CoolIT Systems and Boyd Lead the Data Center Liquid Cooling Market as It Heads to USD 25.80 Billion by 2035 - Yahoo Finance",
-      "implication": "公開情報更新於 2026-12-03T00:00:00+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY2p2MFZVbmVOeU5vbzhVUmFoTE9pRG1sc09rTWM3eHp5VFBMekdjdkpXSTFhdy1hc0pzQXVqOE9XYURtOVVmemVUd2k5TUt2NUFHS2hwWm5qek5ESkF3cWNpLUxpZGNabk9PRHVNanJEb1QzNFdfUVVaWTh2S3FoYkw0UVI5aGljdXRnLUUzcjFzeUVqcWVIU2RxQndicTlx?oc=5"
+      "product": "資料中心",
+      "move": "Eaton Pays $9.5B for Boyd: Data Center, EV Cooling Bet - shattered.io",
+      "implication": "公開情報更新於 2026-12-03T21:18:34+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcXZaY2syZF9FZk9zRXR2ZTJZSUVFb3pBOEZVMDlPWUxXdldnZ2NLZTQ3T3UyNWVsMGk3a1hWWHo0cXhrVlVUWEp3WU00Z3JWUzIxaTQtYlJnUm1PaEFBRnNrdGQ5RUJ0cXJNTUROTnlGWnE4YkFzMFUwV2pPRXlfd2FBbXhya0k0bWI0OFdlSnpoWjMtdVJHOVk5OWkxWC16ODNZbTB0b3IxZw?oc=5"
     },
     {
       "company": "Delta Electronics",
@@ -223,10 +223,10 @@
     },
     {
       "company": "STULZ",
-      "product": "資料中心",
-      "move": "Siemens Announces 100MW AI Data Center Blueprint With NVIDIA, STULZ - Unite.AI",
-      "implication": "公開情報更新於 2026-12-02T02:17:06+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDZjMXVnLTBKZkY0akNUVlh6SF83VmRUaml1eDNZdm82UFJpRVFPeWktSXFuenhndlE4ZmliUl9nWm1FTGZ2YVRkRUQ3S1ExOXQwY1l3bURna28zWDlKRk1XZk9XWURpSHJmVDI1andZXzlFM1R5elpBRlpUVTlsb01iMzFtSy1vOWsySnZJUFl3QQ?oc=5"
+      "product": "液冷散熱",
+      "move": "STULZ launches CyberCool CDU for AI data center liquid cooling - Refindustry",
+      "implication": "公開情報更新於 2026-12-04T07:30:00+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdTFvTk5RYklJOEJCLUozMTVjZDZIMTA4MjZ2NlBKanZCUUc2LXYwNjBrVmJpLV9LYlQ3RFJKM21jNVFmejQ2UjdpQjZEdWsxZnoya19XcnlIM2p5Qk1pMno4YV81SnNnc3BCZ3VhdzNUOXpXazYtNjdUM2F5TjAtQndPUXExLTNTQlNGOWJQWmVHTzhXR0dz?oc=5"
     },
     {
       "company": "nVent",
@@ -246,11 +246,71 @@
   "news": [
     {
       "category": "資料中心",
-      "headline": "Data Center Piping Market to Reach US$13.18 Billion by 2035 as AI - openPR.com",
-      "summary": "Data Center Piping Market to Reach US$13.18 Billion by 2035 as AI openPR.com",
-      "source": "openPR.com",
-      "published_at": "2026-12-03T15:44:47+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFdRNUFQVWU2aERDWTg4cUZ5WnEyYmMxQ0diSVBwaWlxMnlpNGRQS3k4TU41Yk1la1puRU9ja255NGJXX3VMUklPaE9POTh1aWhBcm8wTmtpRjRHZHRmZXJLQjRkQ29SUmZWN3poSFp6RkhBeTkwNE1mMU00NWtCT291V1VHTk5jekNBNFQ0QUxBaXBCZWRVU1Bxbnd4aTQ3bDJN?oc=5",
+      "headline": "How Johor is rethinking data center cooling - W.Media",
+      "summary": "How Johor is rethinking data center cooling W.Media",
+      "source": "W.Media",
+      "published_at": "2026-12-04T09:00:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5ZE80c0p6V2xidk1yQy01Mi1YSjhfN1ZyU2JwVmJpR0xVMjVDcllsT0FnTmVVZzRiOFJ3Wk14VHBIbW5CUlR0dkxUNEJnTTBYMklMcmtNd0FNZlI1VWtVOHJoaFpwX3hsOEZyMQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is u",
+      "source": "NVIDIA Blog",
+      "published_at": "2026-12-04T07:41:53+08:00",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "STULZ launches CyberCool CDU for AI data center liquid cooling - Refindustry",
+      "summary": "STULZ launches CyberCool CDU for AI data center liquid cooling Refindustry",
+      "source": "Refindustry",
+      "published_at": "2026-12-04T07:30:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdTFvTk5RYklJOEJCLUozMTVjZDZIMTA4MjZ2NlBKanZCUUc2LXYwNjBrVmJpLV9LYlQ3RFJKM21jNVFmejQ2UjdpQjZEdWsxZnoya19XcnlIM2p5Qk1pMno4YV81SnNnc3BCZ3VhdzNUOXpXazYtNjdUM2F5TjAtQndPUXExLTNTQlNGOWJQWmVHTzhXR0dz?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers - ET Datacenters",
+      "summary": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers ET Datacenters",
+      "source": "ET Datacenters",
+      "published_at": "2026-12-04T00:20:19+08:00",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYnpTY1g0TkxIRFRNS00zVnpvUXdqVE55YlhweHAtYWdSV2cyTGtfYU96elR6Q29qVFJQTnBCclY4Z2VqbnJqVnFPNmtjZW8tbVFnY054VG5KZ1otcHI1Wk1odjNwdGJQQnA0akZTNkUxc2doaXNRYTktUElsTFpqYkZGSzlMWEVDVm10OEJqT3pwUnZJTXQzQS16LTFUY0QwNUVvcWZLYTU5aENnSkxGZVdpOVpmQmZuc0tOZ1Voa1pBVE1aZlB0MllQTnhaMDV2NmRVUUx3ZzRiVGttdnFYRWVVckpueUx0X3FPcEY1NU1EUi1OSmVnYzlvNDRsTnpERzFzdDdyWdIBjAJBVV95cUxOU3hzXy1MNFpYMW5ONFlfUk5PRkdEMHBMMmFoX3ZzOGg1ZERLR0dPODZZTkZ1WTRTRjhUSGpfZWF3V05Uc2NUNVBCYUpFWkM3UG9MWXlKU3NRT21oVFVNalk2WHVfRU1YbDBxdzBsMlhJb045N3B4eEpFVHR0N2kyVkRtNElJV214ZExLRHp3Q0Z5bkplSmFXRGRCTXFKRXJsUG9NUWlCRDdNZVhpVDczUGVCVl95OEdFLVRYcWpGdWZtbW5aZHFhNTk4WS1uNGZLOHJ3NWlpRVJER2pnc0pHc3lGZDlsZmVfMW1za3pUNU9kb1dYT1ZLdDFQTXRNYm1fNTNnYUJJVndwbE1x?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Siemens, NVIDIA and STULZ unveil AI data center blueprint - Engineering.com",
+      "summary": "Siemens, NVIDIA and STULZ unveil AI data center blueprint Engineering.com",
+      "source": "Engineering.com",
+      "published_at": "2026-12-03T23:32:12+08:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNENOeXJYcUJmUEtwODA3TlpzNUl6UFNmVXJyN01DelRicnlJMUtJOC1CTDBoV0hGbkVodUVoX05TbU9ld3UwU1RwSkxpWnNWNThLMFpMZ05qY3N2d1hyS3lNQldzRWxBYUZZQjRqbExISVhzcXZxeU5QM1FXX0VLNDFGYmRRbVhWVzRMd1RB?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Eaton Pays $9.5B for Boyd: Data Center, EV Cooling Bet - shattered.io",
+      "summary": "Eaton Pays $9.5B for Boyd: Data Center, EV Cooling Bet shattered.io",
+      "source": "shattered.io",
+      "published_at": "2026-12-03T21:18:34+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcXZaY2syZF9FZk9zRXR2ZTJZSUVFb3pBOEZVMDlPWUxXdldnZ2NLZTQ3T3UyNWVsMGk3a1hWWHo0cXhrVlVUWEp3WU00Z3JWUzIxaTQtYlJnUm1PaEFBRnNrdGQ5RUJ0cXJNTUROTnlGWnE4YkFzMFUwV2pPRXlfd2FBbXhya0k0bWI0OFdlSnpoWjMtdVJHOVk5OWkxWC16ODNZbTB0b3IxZw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Schneider Electric and Veolia Target Liquid Cooling Challenges in AI Data Centers - Contractor Magazine",
+      "summary": "Schneider Electric and Veolia Target Liquid Cooling Challenges in AI Data Centers Contractor Magazine",
+      "source": "Contractor Magazine",
+      "published_at": "2026-12-03T17:29:54+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPczN5dGFpU011OHZzNnJRdmFSWlFNM2czMURMTG9ENTJBLVhWeVQ4SG4zSi1tLVBsMXBtdlQ3bWxtZ0tWUlZCSF9JbW8xVUE2WUtpQk1BMWFCWDd4dElNWW5RLWh5SUVMLXFnSGE1Q28zRjl2ZVZrUWxiMkNSZjMtREhZVXZsQVlVYUtIZllQbElsU3NncE9aNHMzTU55aE9nWDY0SDhxYmpIb19uRkxkSGRmQVd4T2I4c3h1bUNfTU9IaFdkZHVsaWNmRFpkMmJwTHc?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -265,12 +325,12 @@
       "data_label": "公開情報"
     },
     {
-      "category": "液冷散熱",
-      "headline": "Schneider Electric and Veolia Target Liquid Cooling Challenges in AI Data Centers - Contractor Magazine",
-      "summary": "Schneider Electric and Veolia Target Liquid Cooling Challenges in AI Data Centers Contractor Magazine",
-      "source": "Contractor Magazine",
-      "published_at": "2026-12-03T08:03:49+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPczN5dGFpU011OHZzNnJRdmFSWlFNM2czMURMTG9ENTJBLVhWeVQ4SG4zSi1tLVBsMXBtdlQ3bWxtZ0tWUlZCSF9JbW8xVUE2WUtpQk1BMWFCWDd4dElNWW5RLWh5SUVMLXFnSGE1Q28zRjl2ZVZrUWxiMkNSZjMtREhZVXZsQVlVYUtIZllQbElsU3NncE9aNHMzTU55aE9nWDY0SDhxYmpIb19uRkxkSGRmQVd4T2I4c3h1bUNfTU9IaFdkZHVsaWNmRFpkMmJwTHc?oc=5",
+      "category": "資料中心",
+      "headline": "New U.S. Export Rules Choke Off Overseas Computing Power; Jefferies Warns Nvidia's 2027 Data Center Revenue at Risk of Up to $62 Billion - BigGo Finance",
+      "summary": "New U.S. Export Rules Choke Off Overseas Computing Power; Jefferies Warns Nvidia's 2027 Data Center Revenue at Risk of Up to $62 Billion BigGo Finance",
+      "source": "BigGo Finance",
+      "published_at": "2026-12-03T12:06:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaMUcwT3F3bkdISjR2RXYxYTgwQ01TYlM1b3FOb0l1V2VOdHRVbEs0eEIzZV9rUGJKR01rX3VMMEp6THgydkFaaExHd1Y5d01LVDZlWUpzSEdPbXRnQmhTY0FQdkl1a1l1cWlhSTFzUURJTjBQQ2c?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -296,71 +356,11 @@
     },
     {
       "category": "液冷散熱",
-      "headline": "Data center liquid cooling is forecast to grow ... - Pluang",
-      "summary": "Data center liquid cooling is forecast to grow ... Pluang",
-      "source": "Pluang",
-      "published_at": "2026-12-03T00:14:49+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWEF6LXNJaDRTb2FkNjNFTUNVNHRVNVU5czN3N0pTUTkyMzQ5YXFKdkt0NkpPNFBHMkpfenRlV0xYQzFMcDliR3BFc3EyQXhkc0txRFV1c1RpSFE4X0JEMEFjWkxLQld0a0poTGp0ckhwNEFVT0d5aWI1T0FvRm5pZklFZlR0eFU1bUE?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Schneider Electric Q&A: How AI and liquid cooling are reshaping data centre design - Data Centre Solutions",
-      "summary": "Schneider Electric Q&A: How AI and liquid cooling are reshaping data centre design Data Centre Solutions",
-      "source": "Data Centre Solutions",
-      "published_at": "2026-12-03T00:12:41+08:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTnpjMjYwOThOekVvUlJzTF95WkMyTUtMTF8yRG1fMmxjNEdRaWw3Q0pGZHEtVmF1SmxvOXhHbFdjeEtUSjYwRXZJaVBhRFUwamtvaVcyNFp3dUJocmhXQmZQZU0zaTBUVkdEZWptMFE2alJQd2pNcDR6TUdObGZHUm9xRGxHU25nVzVNUTFmckhCNFZRck1aSlo4MXp4RzF4STBUMTQtdUJoUjVYWkxaREtNdlhsb2tSQXVBNW13?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Vertiv, Schneider Electric, nVent, CoolIT Systems and Boyd Lead the Data Center Liquid Cooling Market as It Heads to USD 25.80 Billion by 2035 - Yahoo Finance",
-      "summary": "Vertiv, Schneider Electric, nVent, CoolIT Systems and Boyd Lead the Data Center Liquid Cooling Market as It Heads to USD 25.80 Billion by 2035 Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-03T00:00:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY2p2MFZVbmVOeU5vbzhVUmFoTE9pRG1sc09rTWM3eHp5VFBMekdjdkpXSTFhdy1hc0pzQXVqOE9XYURtOVVmemVUd2k5TUt2NUFHS2hwWm5qek5ESkF3cWNpLUxpZGNabk9PRHVNanJEb1QzNFdfUVVaWTh2S3FoYkw0UVI5aGljdXRnLUUzcjFzeUVqcWVIU2RxQndicTlx?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "MEA Data Center Water Treatment & Recycling Market Analysis and Strategy Outlook 2027-2032 Featuring Veolia Environnement, Ecolab, SUEZ, Xylem, Alfa Laval, Solenis, ENGIE, Trane Technologies and More - Supply Chain Digital",
-      "summary": "MEA Data Center Water Treatment & Recycling Market Analysis and Strategy Outlook 2027-2032 Featuring Veolia Environnement, Ecolab, SUEZ, Xylem, Alfa Laval, Solenis, ENGIE, Trane Technologies and More Supply Chain Digital",
-      "source": "Supply Chain Digital",
-      "published_at": "2026-12-02T23:35:41+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MaE5iWkhfSkRWWlFOcnVORkRhRFZBWjBoOHRnNmtlLVRKNDREY1N0TTNBdS1kWDBPZGlPQ2t3eE5yT1I1TG1JOWw4QXhBLVZsdjhWRW9ONFBpcHhQcUhEclR3?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Automotive Thermal Management Companies, Head to Data Centers for \"Side Business\" - Gasgoo",
-      "summary": "Automotive Thermal Management Companies, Head to Data Centers for \"Side Business\" Gasgoo",
-      "source": "Gasgoo",
-      "published_at": "2026-12-02T20:27:15+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOXzU4ZEdvSGJKQXVmR25tZ29sNEtZdHh1M0dnVFZ3UFN3U3RtMzBMcExRWHZQOHhieXh0TWdUVGJ2YkJwZFgwd2lQUVJaQThaRlR4SHktTk5QdU9sdDVJZ0gzWmVLcmR1RXBYQzNtS3pwY1VWN1QtbzVPdHFaVEFHMWQwWXYxT2ZyOG1kdndZa1ZyV2pHOVdFY2R4WWRUbjU1dGNzTmpIZlpvc1pDRm5sUk0xV0FFcVNlV1V5RF9fVXlfcW5lYnRmSmtrRm93MFZ2UUhzUlJTcw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Cooling Distribution Unit Market to Reach USD 6.08 Billion - openPR.com",
-      "summary": "Cooling Distribution Unit Market to Reach USD 6.08 Billion openPR.com",
-      "source": "openPR.com",
-      "published_at": "2026-12-02T19:05:25+08:00",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWVJaUi1ySHVHejZXc09vOVNhdEg4N2VnMzFUWThWSmdpZDctOWdzN0tNbFRXY1ZLNURhY3NtaGVFZkszcXVWMlFfWVhqV1JjcmNEeHZoTV9DLUxSODRhQkNIUGRNRFJDYjJsQTFkOV90WWV4MUluRS1CMUpRZUpwcjBXYVRxMktFeDVoZGtJN0lCYVJ6UDVqYnF3?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Data Center Cooling Market Size to Reach USD 54.4 Billion by 2034, Growing at 12.6% CAGR Driven by AI Infrastructure Expansion and Rising Demand for Energy-Efficient Cooling | Fortune Business Insights™ - PR Newswire UK",
-      "summary": "Data Center Cooling Market Size to Reach USD 54.4 Billion by 2034, Growing at 12.6% CAGR Driven by AI Infrastructure Expansion and Rising Demand for Energy-Efficient Cooling | Fortune Business Insights™ PR Newswire UK",
-      "source": "PR Newswire UK",
-      "published_at": "2026-12-02T18:30:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPajhxclhYWUdZZGRnbTRQNWk5eFlGd3dsTVB0QzZ1ZEwzRjRNUHlzbHQwLTRCTlBZb0xMM0NLTzVqdTZXSFpWdHV1eUpocWxpVWo4Q2lLX1pOTHROdnRLTWdfcVdncjJQeTUtUWRiWnhHTklXUUN0Sm5JSGxkUmNaYjZnNUItWmVPbFZnWmQzVlpKUXZZTGVwcHljR3dMRzlVeXNRbFJlQlNyMDFKN3ZQeUtJZ3hJM1VnVG53eDhnNzNVWnVncEJFcHpGNl9rRlJlaHBia3NLeURqV3U0cWtIZk5Kem80Mmx3aUh4VDVmZG9kYUcyNjE0ZXJjT0dOTm9XaVN0eG5nVW5KUmZtczJ0TXRHdzJ4MDFYdnZIXzUyZHNwdTNJZldGRFdNSkdlMnZsZGM1czJDdjhBamRaZUJGMkM5SDBLd1hveWY2RUVhVEFodUx4cTVkdnZ5d2xjTmUxQTg2R19xUk4yOHhnd3lsYjVPdw?oc=5",
+      "headline": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push - scanx.trade",
+      "summary": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push scanx.trade",
+      "source": "scanx.trade",
+      "published_at": "2026-12-03T03:05:24+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2hqR3N0OVMzMDU0N25vZ01GTVRSakNiMlA2TXZPMG5oTm5JNWFwYVBSWEFWc1dseU96QmRQNEVCM2FBR216SmlzNDBhSFMzazNFeWFGTE5GRzN0TlNHOTJrQ0hsMWFHcDZfYzk3VzZRcVY0ckM2QThMM3I2M0pkRHE1TGw2RWwwLXBybmtSd2NOSEVGeE1NQ2dCWnhhNkFDT3hmRkhHMDdPaEoxX055M01xdmlXUVM2ckJjOFRPbEk2UQ?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
