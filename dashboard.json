@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-04T14:59:35+08:00",
+  "intel_updated_at": "2026-12-04T23:49:32+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -211,7 +211,7 @@
       "company": "Boyd",
       "product": "資料中心",
       "move": "Eaton Pays $9.5B for Boyd: Data Center, EV Cooling Bet - shattered.io",
-      "implication": "公開情報更新於 2026-12-03T21:18:34+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "implication": "公開情報更新於 2026-12-03T22:26:15+08:00；請由來源頁確認產品規格、客戶與量產時程。",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcXZaY2syZF9FZk9zRXR2ZTJZSUVFb3pBOEZVMDlPWUxXdldnZ2NLZTQ3T3UyNWVsMGk3a1hWWHo0cXhrVlVUWEp3WU00Z3JWUzIxaTQtYlJnUm1PaEFBRnNrdGQ5RUJ0cXJNTUROTnlGWnE4YkFzMFUwV2pPRXlfd2FBbXhya0k0bWI0OFdlSnpoWjMtdVJHOVk5OWkxWC16ODNZbTB0b3IxZw?oc=5"
     },
     {
@@ -246,6 +246,36 @@
   "news": [
     {
       "category": "資料中心",
+      "headline": "Running the AI Data Center: A CIO Playbook - Electronic Design",
+      "summary": "Running the AI Data Center: A CIO Playbook Electronic Design",
+      "source": "Electronic Design",
+      "published_at": "2026-12-04T23:33:57+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT0dpSE16bXIzUVVZWXNBVVdiT2ZsVmxYY21YaUFqM2YzWHJtazFNVkduZnliekxPN0JyVE52aFFIUThua2hyUkdBTGU0LUNzd0RtbWV6TUtLaVA2MV9MYWhoV3V1NkpFOTgyZzhKVC1LcGRmUlB0WWhDMU44eVJmTnZOOUUyZThjZnNhUWJjM0xhREdFaEpjZWU3MlhJUmJtdlgzcF9jeU55MG9JeHdFc2t4S1RScG9fVjZYZnBNZVczNnhGRHVvdDNqSHh5V3Y3Qkh5SzREcUU?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "US Data Center Power Modules Market: Modular Power Infrastructure Gains Importance as AI Computing Expands - openPR.com",
+      "summary": "US Data Center Power Modules Market: Modular Power Infrastructure Gains Importance as AI Computing Expands openPR.com",
+      "source": "openPR.com",
+      "published_at": "2026-12-04T20:58:50+08:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXhPSFFjMjYtTUhuMm9zSlg3YzZYUFhuRzgwdExJdENqQUxMWjBEOWVpRV9wMDdRbU9lcVlXMDRMMWt3YXNkVHFMYkRqNzlxOXJOMm5hbDhVSWNUYS1rLU0tVFR5VUJOd0thQmJIZGtrREdUS1BOcDFxX3NTZEpOVXBZSG1PWjdHdGpOdTNR?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "US AI Server Rack Market: High-Density Computing and Liquid Cooling Transform Data Center Infrastructure - openPR.com",
+      "summary": "US AI Server Rack Market: High-Density Computing and Liquid Cooling Transform Data Center Infrastructure openPR.com",
+      "source": "openPR.com",
+      "published_at": "2026-12-04T20:55:55+08:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGZsV0lqY0FMb25yUndkbFhfTHJDNkZ6Z0JaRDJmQ1hVR2dHbGNrZWphbzVkX2x3dmo5Q0l5SlYwdWlObUxjUzBxZmxhdk1xUlIxTzVfdXZsMFA1eTNwRTlnUzlLdXRZcnB6cUV6VDVncDVzY2l0NGlPRDVpSkx3Rk5Qc1F4UGxRclBQcnV4OHpqVnVCejJReVRB?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "How Johor is rethinking data center cooling - W.Media",
       "summary": "How Johor is rethinking data center cooling W.Media",
       "source": "W.Media",
@@ -276,6 +306,16 @@
     },
     {
       "category": "資料中心",
+      "headline": "Containerized Data Center Market Size, Share & Forecast 2036 - Fact.MR",
+      "summary": "Containerized Data Center Market Size, Share & Forecast 2036 Fact.MR",
+      "source": "Fact.MR",
+      "published_at": "2026-12-04T02:30:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qa1M2d29tWVd0aXZjNTViTmdoUTBVdllzZGpBR0MxRzZoZ0cwWkZPZEZILW1Cak5xWXJzdmRaSWxvLTRxZktSZzllZnp4TjExanNUYzY2c1BPUGpRbkhfRzdFbE9ZaXp0UU54UXJmYw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers - ET Datacenters",
       "summary": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers ET Datacenters",
       "source": "ET Datacenters",
@@ -299,7 +339,7 @@
       "headline": "Eaton Pays $9.5B for Boyd: Data Center, EV Cooling Bet - shattered.io",
       "summary": "Eaton Pays $9.5B for Boyd: Data Center, EV Cooling Bet shattered.io",
       "source": "shattered.io",
-      "published_at": "2026-12-03T21:18:34+08:00",
+      "published_at": "2026-12-03T22:26:15+08:00",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcXZaY2syZF9FZk9zRXR2ZTJZSUVFb3pBOEZVMDlPWUxXdldnZ2NLZTQ3T3UyNWVsMGk3a1hWWHo0cXhrVlVUWEp3WU00Z3JWUzIxaTQtYlJnUm1PaEFBRnNrdGQ5RUJ0cXJNTUROTnlGWnE4YkFzMFUwV2pPRXlfd2FBbXhya0k0bWI0OFdlSnpoWjMtdVJHOVk5OWkxWC16ODNZbTB0b3IxZw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
@@ -315,52 +355,12 @@
       "data_label": "公開情報"
     },
     {
-      "category": "液冷散熱",
-      "headline": "Server Liquid Cooling Pump Market Development Strategy Report 2026: Expanding Reach and Impact - openPR.com",
-      "summary": "Server Liquid Cooling Pump Market Development Strategy Report 2026: Expanding Reach and Impact openPR.com",
+      "category": "資料中心",
+      "headline": "Data Center Piping Market to Reach US$13.18 Billion by 2035 as AI - openPR.com",
+      "summary": "Data Center Piping Market to Reach US$13.18 Billion by 2035 as AI openPR.com",
       "source": "openPR.com",
-      "published_at": "2026-12-03T13:42:18+08:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRWtUYzlQcVd6NmNzMDlrZndWdWdxcDg0Y1I1eTliZ0NJUXBiU2Y4d3FMT1VnWktraEhyNnBXVS1rOUswd3A0NkpvVVNyczZ4alpOeHNqNkF1Ml9uYXAxcExCcVBkMl9sV0c2aXd6UnVwZmFnbVJ2d1ZxZ2VlMU5GelNZODZLMFdhb1dzTk1yQTNHel82T1RWYnlKaERnQQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "New U.S. Export Rules Choke Off Overseas Computing Power; Jefferies Warns Nvidia's 2027 Data Center Revenue at Risk of Up to $62 Billion - BigGo Finance",
-      "summary": "New U.S. Export Rules Choke Off Overseas Computing Power; Jefferies Warns Nvidia's 2027 Data Center Revenue at Risk of Up to $62 Billion BigGo Finance",
-      "source": "BigGo Finance",
-      "published_at": "2026-12-03T12:06:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaMUcwT3F3bkdISjR2RXYxYTgwQ01TYlM1b3FOb0l1V2VOdHRVbEs0eEIzZV9rUGJKR01rX3VMMEp6THgydkFaaExHd1Y5d01LVDZlWUpzSEdPbXRnQmhTY0FQdkl1a1l1cWlhSTFzUURJTjBQQ2c?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Mitsubishi Chemical backs ZutaCore's Series C for AI data center cooling - Dealroom",
-      "summary": "Mitsubishi Chemical backs ZutaCore's Series C for AI data center cooling Dealroom",
-      "source": "Dealroom",
-      "published_at": "2026-12-03T07:29:28+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmhuOHFVQnU4SWQ3MjVFTXJFU0Jid0tLVjNHWVV3Q3NHYmNmMW8yZ21yY01uYzNuV1Bwdl8tMlFrZGRkc0FxMklyU1RhaHhSU2tPQjFOeElVeE9tMmpVbWp0T3k5ODJETXo3N05xTzRHVEFfbkdnNkt4YU1rdmFhRXppQ3hqMG8zN1VxWlBoakdIN0dzaHlDaXN6VFV0alJFZDlQcENDb1R6UQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president",
-      "source": "NVIDIA Blog",
-      "published_at": "2026-12-03T05:58:18+08:00",
-      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push - scanx.trade",
-      "summary": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push scanx.trade",
-      "source": "scanx.trade",
-      "published_at": "2026-12-03T03:05:24+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2hqR3N0OVMzMDU0N25vZ01GTVRSakNiMlA2TXZPMG5oTm5JNWFwYVBSWEFWc1dseU96QmRQNEVCM2FBR216SmlzNDBhSFMzazNFeWFGTE5GRzN0TlNHOTJrQ0hsMWFHcDZfYzk3VzZRcVY0ckM2QThMM3I2M0pkRHE1TGw2RWwwLXBybmtSd2NOSEVGeE1NQ2dCWnhhNkFDT3hmRkhHMDdPaEoxX055M01xdmlXUVM2ckJjOFRPbEk2UQ?oc=5",
+      "published_at": "2026-12-03T15:44:47+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFdRNUFQVWU2aERDWTg4cUZ5WnEyYmMxQ0diSVBwaWlxMnlpNGRQS3k4TU41Yk1la1puRU9ja255NGJXX3VMUklPaE9POTh1aWhBcm8wTmtpRjRHZHRmZXJLQjRkQ29SUmZWN3poSFp6RkhBeTkwNE1mMU00NWtCT291V1VHTk5jekNBNFQ0QUxBaXBCZWRVU1Bxbnd4aTQ3bDJN?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
