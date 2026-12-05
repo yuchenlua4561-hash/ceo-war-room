@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-05T06:46:09+08:00",
+  "intel_updated_at": "2026-12-05T11:52:53+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -107,16 +107,16 @@
     },
     "brent": {
       "name": "Brent 近月",
-      "value": 99.55,
-      "previous": 102.24,
-      "change": -2.69,
-      "change_pct": -2.6311,
+      "value": 96.14,
+      "previous": 99.55,
+      "change": -3.41,
+      "change_pct": -3.4254,
       "decimals": 2,
       "currency": "USD",
       "unit": "每桶",
       "source": "經濟部能源署油價資訊管理與分析系統",
       "source_url": "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "price_type": "close",
       "price_label": "最近日價"
     },
@@ -245,6 +245,16 @@
   ],
   "news": [
     {
+      "category": "液冷散熱",
+      "headline": "Cooling the AI Servers... Korean and Chinese Home Appliance Giants Clash Over Liquid Cooling 'CDUs' [Into the Issue] - 머니투데이",
+      "summary": "Cooling the AI Servers... Korean and Chinese Home Appliance Giants Clash Over Liquid Cooling 'CDUs' [Into the Issue] 머니투데이",
+      "source": "머니투데이",
+      "published_at": "2026-12-05T09:00:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XV2tEZDlhZ25XNFFzU1Z2X2RKT2hTUnRNQnZhWjFRT1VyOUFscHFjaEZGRllPSzhMaUEybV9EaE8tYWpGREFkdFNNMjRJcGw1QXFTNXdPVURtenVhRkluYXAtQkp6czBoNHA0c19vTmY?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "資料中心",
       "headline": "Where to build headroom into AI infrastructure­­­—and where not to",
       "summary": "Some data center upgrades fit neatly within a maintenance window. Others arrive on a flatbed, require months of engineering, and affect parts of the facility likely not designed to move. When AI demand changes, that difference can separate a manageable expansi",
@@ -351,16 +361,6 @@
       "source": "finance.biggo.com",
       "published_at": "2026-12-03T16:04:59+08:00",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NOG1ycEplZDRseVpRQ2ZnWmowMlkxai1PaW9YdTNQdUdBc1VpbnJfYXlGMFh3UUdwX1hvR3pKOHdGc0hDZFhvcVY2ZzB1UnJaai1wanZCRUdXcWl4U3A0?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Data Center Piping Market to Reach US$13.18 Billion by 2035 as AI - openPR.com",
-      "summary": "Data Center Piping Market to Reach US$13.18 Billion by 2035 as AI openPR.com",
-      "source": "openPR.com",
-      "published_at": "2026-12-03T15:44:47+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFdRNUFQVWU2aERDWTg4cUZ5WnEyYmMxQ0diSVBwaWlxMnlpNGRQS3k4TU41Yk1la1puRU9ja255NGJXX3VMUklPaE9POTh1aWhBcm8wTmtpRjRHZHRmZXJLQjRkQ29SUmZWN3poSFp6RkhBeTkwNE1mMU00NWtCT291V1VHTk5jekNBNFQ0QUxBaXBCZWRVU1Bxbnd4aTQ3bDJN?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
