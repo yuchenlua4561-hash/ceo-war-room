@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-05T11:52:53+08:00",
+  "intel_updated_at": "2026-12-05T21:11:21+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -256,6 +256,16 @@
     },
     {
       "category": "資料中心",
+      "headline": "How AI Data Centers Are Driving Demand for Water and Waste - VanEck",
+      "summary": "How AI Data Centers Are Driving Demand for Water and Waste VanEck",
+      "source": "VanEck",
+      "published_at": "2026-12-05T05:52:53+08:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaW94Z2JZZUpYRUtfS0VqYzd0cUl3Z1c3R2pXVUVaaDhTMUFwVHNGdlBlM3hMV2tWSTRrUVBGcXF6d1cydHhUckN1Wk5BVlIzeG5yR0pHZzFBV0lQRGpueGE2NWJURjFaQTFqeU55ay1OVm5VSkZwbkQ3dVgwVkQ1Ql9Pck1UcDM0LXJsTFNZMTBvQ2ptbjhEVDBKR0ZMa0kyUWZZZjJ3?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "Where to build headroom into AI infrastructure­­­—and where not to",
       "summary": "Some data center upgrades fit neatly within a maintenance window. Others arrive on a flatbed, require months of engineering, and affect parts of the facility likely not designed to move. When AI demand changes, that difference can separate a manageable expansi",
       "source": "Schneider Electric Blog",
@@ -281,6 +291,16 @@
       "source": "Electronic Design",
       "published_at": "2026-12-04T23:35:04+08:00",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT0dpSE16bXIzUVVZWXNBVVdiT2ZsVmxYY21YaUFqM2YzWHJtazFNVkduZnliekxPN0JyVE52aFFIUThua2hyUkdBTGU0LUNzd0RtbWV6TUtLaVA2MV9MYWhoV3V1NkpFOTgyZzhKVC1LcGRmUlB0WWhDMU44eVJmTnZOOUUyZThjZnNhUWJjM0xhREdFaEpjZWU3MlhJUmJtdlgzcF9jeU55MG9JeHdFc2t4S1RScG9fVjZYZnBNZVczNnhGRHVvdDNqSHh5V3Y3Qkh5SzREcUU?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Next-Generation Data Center Cooling in Europe: Behind the Scenes of Commercializing Liquid Cooling Systems - Panasonic Newsroom Global",
+      "summary": "Next-Generation Data Center Cooling in Europe: Behind the Scenes of Commercializing Liquid Cooling Systems Panasonic Newsroom Global",
+      "source": "Panasonic Newsroom Global",
+      "published_at": "2026-12-04T16:45:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0M003MFBYbVVWdURJaGl0cXotWF9aSVR4VVRQdVNqWVJPSnJBZEJCb1VRZG5SN05ZdHFzQWhDOWtwN2w3ZGt0YXNGRlNUUFBJTU9IMW8yUkpOZms?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -341,26 +361,6 @@
       "source": "shattered.io",
       "published_at": "2026-12-03T22:26:15+08:00",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcXZaY2syZF9FZk9zRXR2ZTJZSUVFb3pBOEZVMDlPWUxXdldnZ2NLZTQ3T3UyNWVsMGk3a1hWWHo0cXhrVlVUWEp3WU00Z3JWUzIxaTQtYlJnUm1PaEFBRnNrdGQ5RUJ0cXJNTUROTnlGWnE4YkFzMFUwV2pPRXlfd2FBbXhya0k0bWI0OFdlSnpoWjMtdVJHOVk5OWkxWC16ODNZbTB0b3IxZw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Schneider Electric and Veolia Target Liquid Cooling Challenges in AI Data Centers - Contractor Magazine",
-      "summary": "Schneider Electric and Veolia Target Liquid Cooling Challenges in AI Data Centers Contractor Magazine",
-      "source": "Contractor Magazine",
-      "published_at": "2026-12-03T17:29:54+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPczN5dGFpU011OHZzNnJRdmFSWlFNM2czMURMTG9ENTJBLVhWeVQ4SG4zSi1tLVBsMXBtdlQ3bWxtZ0tWUlZCSF9JbW8xVUE2WUtpQk1BMWFCWDd4dElNWW5RLWh5SUVMLXFnSGE1Q28zRjl2ZVZrUWxiMkNSZjMtREhZVXZsQVlVYUtIZllQbElsU3NncE9aNHMzTU55aE9nWDY0SDhxYmpIb19uRkxkSGRmQVd4T2I4c3h1bUNfTU9IaFdkZHVsaWNmRFpkMmJwTHc?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "800V DC: Rewiring AI Data Centers From Grid to Chip｜TechSurge: Deep Tech VC Podcast - finance.biggo.com",
-      "summary": "800V DC: Rewiring AI Data Centers From Grid to Chip｜TechSurge: Deep Tech VC Podcast finance.biggo.com",
-      "source": "finance.biggo.com",
-      "published_at": "2026-12-03T16:04:59+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NOG1ycEplZDRseVpRQ2ZnWmowMlkxai1PaW9YdTNQdUdBc1VpbnJfYXlGMFh3UUdwX1hvR3pKOHdGc0hDZFhvcVY2ZzB1UnJaai1wanZCRUdXcWl4U3A0?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
