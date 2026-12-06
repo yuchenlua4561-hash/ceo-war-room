@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-06T10:26:51+08:00",
+  "intel_updated_at": "2026-12-06T18:46:56+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -122,31 +122,31 @@
     },
     "copper_3m": {
       "name": "LME Copper 3M",
-      "value": 12322.0,
-      "previous": 12330.0,
-      "change": -8.0,
-      "change_pct": -0.0649,
+      "value": 12330.0,
+      "previous": 12310.0,
+      "change": 20.0,
+      "change_pct": 0.1625,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=co",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-02",
       "price_type": "close",
       "price_label": "3M現貨最高"
     },
     "aluminium_3m": {
       "name": "LME Aluminium 3M",
-      "value": 2807.5,
-      "previous": 2845.0,
-      "change": -37.5,
-      "change_pct": -1.3181,
+      "value": 2845.0,
+      "previous": 2818.0,
+      "change": 27.0,
+      "change_pct": 0.9581,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=al",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-02",
       "price_type": "close",
       "price_label": "3M現貨最高"
     }
@@ -203,15 +203,15 @@
     {
       "company": "Vertiv",
       "product": "資料中心",
-      "move": "What Is Vertiv Holdings Co (VRT) Signaling With Its AI Data Center Push? - Yahoo Finance",
-      "implication": "公開情報更新於 2026-12-05T22:14:44+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVp6TUZxb19jdUdWRS1Ta1hNTmZCcmZ0NjVVWHlQNmNYdjhZWVhyZVgwcG4tNVhfYkZwNC1MRmQtMHM2aU95M2x6TmV0Z2I3TXVrbVBENEIyRjlCMF81cXFXT2RXam5JbTFBNWdYQVNFNngtVXFUQzBUSGplNVprOU5VSmxEcHkyUnVqY0J0TDM1c0RtLXk4TXFtN3Q?oc=5"
+      "move": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers - ET Datacenters",
+      "implication": "公開情報更新於 2026-12-04T00:20:19+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYnpTY1g0TkxIRFRNS00zVnpvUXdqVE55YlhweHAtYWdSV2cyTGtfYU96elR6Q29qVFJQTnBCclY4Z2VqbnJqVnFPNmtjZW8tbVFnY054VG5KZ1otcHI1Wk1odjNwdGJQQnA0akZTNkUxc2doaXNRYTktUElsTFpqYkZGSzlMWEVDVm10OEJqT3pwUnZJTXQzQS16LTFUY0QwNUVvcWZLYTU5aENnSkxGZVdpOVpmQmZuc0tOZ1Voa1pBVE1aZlB0MllQTnhaMDV2NmRVUUx3ZzRiVGttdnFYRWVVckpueUx0X3FPcEY1NU1EUi1OSmVnYzlvNDRsTnpERzFzdDdyWdIBjAJBVV95cUxOU3hzXy1MNFpYMW5ONFlfUk5PRkdEMHBMMmFoX3ZzOGg1ZERLR0dPODZZTkZ1WTRTRjhUSGpfZWF3V05Uc2NUNVBCYUpFWkM3UG9MWXlKU3NRT21oVFVNalk2WHVfRU1YbDBxdzBsMlhJb045N3B4eEpFVHR0N2kyVkRtNElJV214ZExLRHp3Q0Z5bkplSmFXRGRCTXFKRXJsUG9NUWlCRDdNZVhpVDczUGVCVl95OEdFLVRYcWpGdWZtbW5aZHFhNTk4WS1uNGZLOHJ3NWlpRVJER2pnc0pHc3lGZDlsZmVfMW1za3pUNU9kb1dYT1ZLdDFQTXRNYm1fNTNnYUJJVndwbE1x?oc=5"
     },
     {
       "company": "Boyd",
       "product": "資料中心",
       "move": "Eaton Pays $9.5B for Boyd: Data Center, EV Cooling Bet - shattered.io",
-      "implication": "公開情報更新於 2026-12-03T22:26:15+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "implication": "公開情報更新於 2026-12-03T21:18:34+08:00；請由來源頁確認產品規格、客戶與量產時程。",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcXZaY2syZF9FZk9zRXR2ZTJZSUVFb3pBOEZVMDlPWUxXdldnZ2NLZTQ3T3UyNWVsMGk3a1hWWHo0cXhrVlVUWEp3WU00Z3JWUzIxaTQtYlJnUm1PaEFBRnNrdGQ5RUJ0cXJNTUROTnlGWnE4YkFzMFUwV2pPRXlfd2FBbXhya0k0bWI0OFdlSnpoWjMtdVJHOVk5OWkxWC16ODNZbTB0b3IxZw?oc=5"
     },
     {
@@ -244,16 +244,6 @@
     }
   ],
   "news": [
-    {
-      "category": "資料中心",
-      "headline": "What Is Vertiv Holdings Co (VRT) Signaling With Its AI Data Center Push? - Yahoo Finance",
-      "summary": "What Is Vertiv Holdings Co (VRT) Signaling With Its AI Data Center Push? Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-05T22:14:44+08:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVp6TUZxb19jdUdWRS1Ta1hNTmZCcmZ0NjVVWHlQNmNYdjhZWVhyZVgwcG4tNVhfYkZwNC1MRmQtMHM2aU95M2x6TmV0Z2I3TXVrbVBENEIyRjlCMF81cXFXT2RXam5JbTFBNWdYQVNFNngtVXFUQzBUSGplNVprOU5VSmxEcHkyUnVqY0J0TDM1c0RtLXk4TXFtN3Q?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
     {
       "category": "資料中心",
       "headline": "Where to build headroom into AI infrastructure­­­—and where not to",
@@ -329,8 +319,8 @@
       "headline": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers - ET Datacenters",
       "summary": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers ET Datacenters",
       "source": "ET Datacenters",
-      "published_at": "2026-12-03T23:50:43+08:00",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOU3hzXy1MNFpYMW5ONFlfUk5PRkdEMHBMMmFoX3ZzOGg1ZERLR0dPODZZTkZ1WTRTRjhUSGpfZWF3V05Uc2NUNVBCYUpFWkM3UG9MWXlKU3NRT21oVFVNalk2WHVfRU1YbDBxdzBsMlhJb045N3B4eEpFVHR0N2kyVkRtNElJV214ZExLRHp3Q0Z5bkplSmFXRGRCTXFKRXJsUG9NUWlCRDdNZVhpVDczUGVCVl95OEdFLVRYcWpGdWZtbW5aZHFhNTk4WS1uNGZLOHJ3NWlpRVJER2pnc0pHc3lGZDlsZmVfMW1za3pUNU9kb1dYT1ZLdDFQTXRNYm1fNTNnYUJJVndwbE1x0gGMAkFVX3lxTE5TeHNfLUw0Wlgxbk40WV9STk9GR0QwcEwyYWhfdnM4aDVkREtHR084NllORnVZNFNGOFRIal9lYXdXTlRzY1Q1UEJhSkVaQzdQb0xZeUpTc1FPbWhUVU1qWTZYdV9FTVhsMHF3MGwyWElvTjk3cHh4SkVUdHQ3aTJWRG00SUlXbXhkTEtEendDRnluSmVKYVdEZEJNcUpFcmxQb01RaUJEN01lWGlUNzNQZUJWX3k4R0UtVFhxakZ1Zm1tblpkcWE1OThZLW40Zks4cnc1aWlFUkRHamdzSkdzeUZkOWxmZV8xbXNrelQ1T2RvV1hPVkt0MVBNdE1ibV81M2dhQklWd3BsTXE?oc=5",
+      "published_at": "2026-12-04T00:20:19+08:00",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYnpTY1g0TkxIRFRNS00zVnpvUXdqVE55YlhweHAtYWdSV2cyTGtfYU96elR6Q29qVFJQTnBCclY4Z2VqbnJqVnFPNmtjZW8tbVFnY054VG5KZ1otcHI1Wk1odjNwdGJQQnA0akZTNkUxc2doaXNRYTktUElsTFpqYkZGSzlMWEVDVm10OEJqT3pwUnZJTXQzQS16LTFUY0QwNUVvcWZLYTU5aENnSkxGZVdpOVpmQmZuc0tOZ1Voa1pBVE1aZlB0MllQTnhaMDV2NmRVUUx3ZzRiVGttdnFYRWVVckpueUx0X3FPcEY1NU1EUi1OSmVnYzlvNDRsTnpERzFzdDdyWdIBjAJBVV95cUxOU3hzXy1MNFpYMW5ONFlfUk5PRkdEMHBMMmFoX3ZzOGg1ZERLR0dPODZZTkZ1WTRTRjhUSGpfZWF3V05Uc2NUNVBCYUpFWkM3UG9MWXlKU3NRT21oVFVNalk2WHVfRU1YbDBxdzBsMlhJb045N3B4eEpFVHR0N2kyVkRtNElJV214ZExLRHp3Q0Z5bkplSmFXRGRCTXFKRXJsUG9NUWlCRDdNZVhpVDczUGVCVl95OEdFLVRYcWpGdWZtbW5aZHFhNTk4WS1uNGZLOHJ3NWlpRVJER2pnc0pHc3lGZDlsZmVfMW1za3pUNU9kb1dYT1ZLdDFQTXRNYm1fNTNnYUJJVndwbE1x?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -349,7 +339,7 @@
       "headline": "Eaton Pays $9.5B for Boyd: Data Center, EV Cooling Bet - shattered.io",
       "summary": "Eaton Pays $9.5B for Boyd: Data Center, EV Cooling Bet shattered.io",
       "source": "shattered.io",
-      "published_at": "2026-12-03T22:26:15+08:00",
+      "published_at": "2026-12-03T21:18:34+08:00",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcXZaY2syZF9FZk9zRXR2ZTJZSUVFb3pBOEZVMDlPWUxXdldnZ2NLZTQ3T3UyNWVsMGk3a1hWWHo0cXhrVlVUWEp3WU00Z3JWUzIxaTQtYlJnUm1PaEFBRnNrdGQ5RUJ0cXJNTUROTnlGWnE4YkFzMFUwV2pPRXlfd2FBbXhya0k0bWI0OFdlSnpoWjMtdVJHOVk5OWkxWC16ODNZbTB0b3IxZw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
@@ -361,6 +351,16 @@
       "source": "Contractor Magazine",
       "published_at": "2026-12-03T17:29:54+08:00",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPczN5dGFpU011OHZzNnJRdmFSWlFNM2czMURMTG9ENTJBLVhWeVQ4SG4zSi1tLVBsMXBtdlQ3bWxtZ0tWUlZCSF9JbW8xVUE2WUtpQk1BMWFCWDd4dElNWW5RLWh5SUVMLXFnSGE1Q28zRjl2ZVZrUWxiMkNSZjMtREhZVXZsQVlVYUtIZllQbElsU3NncE9aNHMzTU55aE9nWDY0SDhxYmpIb19uRkxkSGRmQVd4T2I4c3h1bUNfTU9IaFdkZHVsaWNmRFpkMmJwTHc?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "800V DC: Rewiring AI Data Centers From Grid to Chip｜TechSurge: Deep Tech VC Podcast - finance.biggo.com",
+      "summary": "800V DC: Rewiring AI Data Centers From Grid to Chip｜TechSurge: Deep Tech VC Podcast finance.biggo.com",
+      "source": "finance.biggo.com",
+      "published_at": "2026-12-03T16:04:59+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NOG1ycEplZDRseVpRQ2ZnWmowMlkxai1PaW9YdTNQdUdBc1VpbnJfYXlGMFh3UUdwX1hvR3pKOHdGc0hDZFhvcVY2ZzB1UnJaai1wanZCRUdXcWl4U3A0?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
