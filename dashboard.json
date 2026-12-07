@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-07T17:44:50+08:00",
+  "intel_updated_at": "2026-12-08T07:22:08+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -245,12 +245,82 @@
   ],
   "news": [
     {
+      "category": "資料中心",
+      "headline": "Total data center integrity in the AI era - Data Center Dynamics",
+      "summary": "Total data center integrity in the AI era Data Center Dynamics",
+      "source": "Data Center Dynamics",
+      "published_at": "2026-12-08T01:04:39+08:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzYwZzEzSm8xMGVoZmk3OTZWSmw1Wk83QWFBdWIyZk1xQ0o0VnhPNDlYTFJteERPSXF5V2U2TlRlTGk1RVJqejNLSVZEcnZPVmJPRFFxNWVtblQ3a3hndE82U3B4ZU9KSE1PYnVCYmxKNXozQ21fUDZnam9HZUhvcEgwQlNwWnJUc1A4Qy05NGRibjQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? - Logistics Viewpoints",
+      "summary": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? Logistics Viewpoints",
+      "source": "Logistics Viewpoints",
+      "published_at": "2026-12-07T23:29:16+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaG1VTmtLbDc0OGlqbllwdWRpalhYbnJCYnFKNEJjRzJKczg5S3piSDRjRkR5Mll6eVp6allOZ2cxT1dPZGZNRXBYcnBNLWZQaWN0OWUwTEJZd0FWSXVJcldBRWZaWlZBNlNKVXR1UkRESlRyaXNLRlptV044azk0NEN0RERBRHNUV3dZLS1rZDhhMlJSeGJINUlZbnZXWFVJWHBwWTNwSWtVZ1dvcHFaaU55Y3VCSVd6NEtIQnZaTGZTSXc?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "The AI Data Center Boom Has a Supply Chain Problem Nobody Can Afford to Ignore - Logistics Viewpoints",
+      "summary": "The AI Data Center Boom Has a Supply Chain Problem Nobody Can Afford to Ignore Logistics Viewpoints",
+      "source": "Logistics Viewpoints",
+      "published_at": "2026-12-07T20:07:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbkM3LWM4bjhzMjJ3MUw3R3E4S0VFd3VZRUUyaU90M1ozVWxHV3Y0d3Q5SUdOblg5N2hYODZ2eE5nWVI1RmVqMkkyWGkwNUU4bXRTQ2JLem1ycVpQYlVLWGRoMWJZbTFGRXpQZF9yUEplTmRRSDZhOUhWSlhaQ0JPX2hxMW0yZDlRcmlBbXZGcHFQZmtpWDRVOUlRREtCdWNTSGNPbS01ZUVHaXo5RUI3UzVYRGhGbTBqVVhFRHlSMA?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Spray-based cooling targets high-density AI data center workloads - ET Datacenters",
+      "summary": "Spray-based cooling targets high-density AI data center workloads ET Datacenters",
+      "source": "ET Datacenters",
+      "published_at": "2026-12-07T19:44:06+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTkljX0xkS0JrTUpYdEFEU09jcGNKRG8wUEZaMTZnLVFocXo3Wlp0V01tWVJtV3Z1emlVN18wdERMUWJwblJNTEFIeEZ5ckhHX0dZV2g1aTJLb2lWUEJNVGNzdU9xNHZpRnlWSXFjeGMxVGRRcmZtMnBoOGJhbkctLTVWV2tXWFhickJsbmJoeHVDVnE3NE9ITzFiTEpZbUlZZXRwanRPT3JGdWsycEhVS3AxbEhBRjc2Z0M1aU5hREZFNFVoVXZRU0pmZmtJOFhRMXNwTEhvOFEtb1Q2NTc1UkZXN0luNExlYWFZRm0tWG3SAfYBQVVfeXFMTVktblRoNEJnSVZQckhVekpJdXNLSnRublJkX2lvY2tJVHVWajNxeUxfRlVQaS1jZlpxVXBkME1kRW5qN0hFQUhVZlBGd3JkS2FVUERTZ3BuVUphZjUzdFFqM2JLUzEzZWVKVy1RaE1UNkRVQ0xjZVRTclc2ZU9PTXFUUGxhOTRBSV9wc1lDY0pmQ19fRTF5TGlsVFAzcjdzQ25Xa3BQTVBBOWRSUWI0NkU5NHBCb3RhT29OSU9RWWlIaW5hRDFtTVJXRWQ2cDdqRVE4dkZXVUhUNmU1VFpsMHRLZEZfeVBRaWg2cHVjUm5oaGM1dEJB?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Can Spray Cooling Scale for AI Data Center Workloads? - Data Center Knowledge",
+      "summary": "Can Spray Cooling Scale for AI Data Center Workloads? Data Center Knowledge",
+      "source": "Data Center Knowledge",
+      "published_at": "2026-12-07T18:00:29+08:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZS1EckRmNWE5ZUdfeDBmT1AtNUJsU1ViaVQ1aDdFVl9zRmEzTFVPMkdzMmdvTlBveEF5ZGNDdjF6VzBHeGRsS1UtOGFnbzBVMTNQUnlkd2YzWlFtWHpiQTB1U2hSc01vYV9kdDROaHlyOEcyLWJBLXVVVGdCTTNTQ0FCYk1sZ2NLTlJ3d1N4QWV1QjF0NmxDZ2lydXYtdw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Cooling Distribution Manifolds Market To 2035: Data Center Liquid Cooling Spurs Growth - News and Statistics - IndexBox",
+      "summary": "Cooling Distribution Manifolds Market To 2035: Data Center Liquid Cooling Spurs Growth - News and Statistics IndexBox",
+      "source": "IndexBox",
+      "published_at": "2026-12-07T17:46:13+08:00",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkpwb21zVzNzcFZWdnhjOUVxZElsWkpEZzdQMTB0b19Cb1Zobi10WEkyNnpCazZjYnZxWVc4aTBqMEFCdGtudE1pOGNaVEtyamFQZGJxUkRSMmFPYnktRlFDYlEzaHpZRjRRanp3MEJBbGhONnZLX2NSOFJKRzRmcEFZdW1LWC0xbzgtRUNEeGV3VzBRN093VDlNV21TbW9jcGxmMXNlTk8yY3o4V2VaaHd4ei11M3NTODBWTlRpbVlPSkwySGFJLS1VOEJUakE?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "液冷散熱",
       "headline": "South Korea's Nine Labs Pitches Liquid Cooling, Modular Data Center Vision to 15 Institutional Investors - BigGo Finance",
       "summary": "South Korea's Nine Labs Pitches Liquid Cooling, Modular Data Center Vision to 15 Institutional Investors BigGo Finance",
       "source": "BigGo Finance",
       "published_at": "2026-12-07T15:05:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dkk1VEc4WTZHMzV0RnU1aFZGTDVXYl9IUl82M0Z3TWtVUzB1LWxqMTRlT1ltRmVaS1A5V1BUTEhFQTNzTm1WTUUyN1hQSVJjb0tCUGtMMU1GaEtsYnd6UXY4RWtTelZlYll0Vk42bTJNRVZhaVE?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "AI Needs More Compute. Data Centers Need More Power. Now What? - Nasscom",
+      "summary": "AI Needs More Compute. Data Centers Need More Power. Now What? Nasscom",
+      "source": "Nasscom",
+      "published_at": "2026-12-07T14:16:38+08:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElPRDBZZnJJTTZyVFN6X2pyY2dhQUpWQ1ZWMDM0MkZ1WlVGR3FxcGVYLUZqOUM5X1Z1REtoMGlCVWNPdmpWVHF2NjVEMzIwUTFuc2YyX00xNVNxaks5ZFcybkdEY0V1M0gtd1ZZMTk3a2pGcVNpSV9QUUZMQWxDTXlXdWRZa1hRVnJiNHRGRWh3Mzc5eFNoc2Vac1JkZ29TeVNOcjl3?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -291,76 +361,6 @@
       "source": "The Globe and Mail",
       "published_at": "2026-12-07T04:13:19+08:00",
       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPLS1PbG95Vy1tNWdndUhJa29SS0U2YmpmNHZoaFljUmx3dmtiSzlLcGd1VUZEdm00U3d6Sl9JcmlobzhQbU9pSFc1VW1VZ0c3VUViZ2dsU3ZpTFdsVnJUR1hBcXN6MHJxbWxjUjE3U0NOQkJuYk9Udi1Sbk5Fc21kZERXaDAtQUVoaGVjcGNheTE2VENkS2FnZi0zNkk3NHRicWYzd3ZmQk1vSGRsLVJDS0lpZTNUWklRc3MzVjNkUE9Kb3FId1hpTDUtZjdVSV9CdkpNaTRxaWotSjRPN050RkY0ODBobFcyZkNFT3l4UTBZdDBGTzd6aVVRNW1oUTZKbUVRNXNCVXUxMC1iSm1CcHNDV1ZEdTY1OTFsOUFLOA?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "What Is Vertiv Holdings Co (VRT) Signaling With Its AI Data Center Push? - Yahoo Finance",
-      "summary": "What Is Vertiv Holdings Co (VRT) Signaling With Its AI Data Center Push? Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-05T22:14:44+08:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVp6TUZxb19jdUdWRS1Ta1hNTmZCcmZ0NjVVWHlQNmNYdjhZWVhyZVgwcG4tNVhfYkZwNC1MRmQtMHM2aU95M2x6TmV0Z2I3TXVrbVBENEIyRjlCMF81cXFXT2RXam5JbTFBNWdYQVNFNngtVXFUQzBUSGplNVprOU5VSmxEcHkyUnVqY0J0TDM1c0RtLXk4TXFtN3Q?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Where to build headroom into AI infrastructure­­­—and where not to",
-      "summary": "Some data center upgrades fit neatly within a maintenance window. Others arrive on a flatbed, require months of engineering, and affect parts of the facility likely not designed to move. When AI demand changes, that difference can separate a manageable expansi",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-05T03:11:32+08:00",
-      "url": "https://blog.se.com/energy-management-energy-efficiency/2026/12/04/ai-infrastructure-planning-where-to-build-headroom/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Siemens, NVIDIA, STULZ Develop 100MW AI Data Center Blueprint - the Electrical Distributor magazine",
-      "summary": "Siemens, NVIDIA, STULZ Develop 100MW AI Data Center Blueprint the Electrical Distributor magazine",
-      "source": "the Electrical Distributor magazine",
-      "published_at": "2026-12-05T01:49:54+08:00",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEo5Y3p1YVRBWlBobkhiS2lCeHB1ajVfZWFNb1hVSmZNdGlZRGF3dGtfaG9lWjJjbFN2U2ZydjZwNmFLS3FwZV9EV1JDb3Q4QWxsQk1Ya1R4Z25YSndUbjcyZmxmV0JHVmFYdVAwTXd2YzdCUlJmSmNvMUFaMktQRmI2akNGZw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Running the AI Data Center: A CIO Playbook - Electronic Design",
-      "summary": "Running the AI Data Center: A CIO Playbook Electronic Design",
-      "source": "Electronic Design",
-      "published_at": "2026-12-04T23:35:04+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT0dpSE16bXIzUVVZWXNBVVdiT2ZsVmxYY21YaUFqM2YzWHJtazFNVkduZnliekxPN0JyVE52aFFIUThua2hyUkdBTGU0LUNzd0RtbWV6TUtLaVA2MV9MYWhoV3V1NkpFOTgyZzhKVC1LcGRmUlB0WWhDMU44eVJmTnZOOUUyZThjZnNhUWJjM0xhREdFaEpjZWU3MlhJUmJtdlgzcF9jeU55MG9JeHdFc2t4S1RScG9fVjZYZnBNZVczNnhGRHVvdDNqSHh5V3Y3Qkh5SzREcUU?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Next-Generation Data Center Cooling in Europe: Behind the Scenes of Commercializing Liquid Cooling Systems - Panasonic Newsroom Global",
-      "summary": "Next-Generation Data Center Cooling in Europe: Behind the Scenes of Commercializing Liquid Cooling Systems Panasonic Newsroom Global",
-      "source": "Panasonic Newsroom Global",
-      "published_at": "2026-12-04T16:45:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0M003MFBYbVVWdURJaGl0cXotWF9aSVR4VVRQdVNqWVJPSnJBZEJCb1VRZG5SN05ZdHFzQWhDOWtwN2w3ZGt0YXNGRlNUUFBJTU9IMW8yUkpOZms?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "How Johor is rethinking data center cooling - W.Media",
-      "summary": "How Johor is rethinking data center cooling W.Media",
-      "source": "W.Media",
-      "published_at": "2026-12-04T09:00:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5ZE80c0p6V2xidk1yQy01Mi1YSjhfN1ZyU2JwVmJpR0xVMjVDcllsT0FnTmVVZzRiOFJ3Wk14VHBIbW5CUlR0dkxUNEJnTTBYMklMcmtNd0FNZlI1VWtVOHJoaFpwX3hsOEZyMQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is u",
-      "source": "NVIDIA Blog",
-      "published_at": "2026-12-04T07:41:53+08:00",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
       "data_type": "live",
       "data_label": "公開情報"
     }
