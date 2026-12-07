@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-07T02:54:12+08:00",
+  "intel_updated_at": "2026-12-07T09:06:58+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -203,9 +203,9 @@
     {
       "company": "Vertiv",
       "product": "資料中心",
-      "move": "What Is Vertiv Holdings Co (VRT) Signaling With Its AI Data Center Push? - Yahoo Finance",
-      "implication": "公開情報更新於 2026-12-05T22:14:44+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVp6TUZxb19jdUdWRS1Ta1hNTmZCcmZ0NjVVWHlQNmNYdjhZWVhyZVgwcG4tNVhfYkZwNC1MRmQtMHM2aU95M2x6TmV0Z2I3TXVrbVBENEIyRjlCMF81cXFXT2RXam5JbTFBNWdYQVNFNngtVXFUQzBUSGplNVprOU5VSmxEcHkyUnVqY0J0TDM1c0RtLXk4TXFtN3Q?oc=5"
+      "move": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain? - The Globe and Mail",
+      "implication": "公開情報更新於 2026-12-07T04:13:19+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPLS1PbG95Vy1tNWdndUhJa29SS0U2YmpmNHZoaFljUmx3dmtiSzlLcGd1VUZEdm00U3d6Sl9JcmlobzhQbU9pSFc1VW1VZ0c3VUViZ2dsU3ZpTFdsVnJUR1hBcXN6MHJxbWxjUjE3U0NOQkJuYk9Udi1Sbk5Fc21kZERXaDAtQUVoaGVjcGNheTE2VENkS2FnZi0zNkk3NHRicWYzd3ZmQk1vSGRsLVJDS0lpZTNUWklRc3MzVjNkUE9Kb3FId1hpTDUtZjdVSV9CdkpNaTRxaWotSjRPN050RkY0ODBobFcyZkNFT3l4UTBZdDBGTzd6aVVRNW1oUTZKbUVRNXNCVXUxMC1iSm1CcHNDV1ZEdTY1OTFsOUFLOA?oc=5"
     },
     {
       "company": "Boyd",
@@ -244,6 +244,16 @@
     }
   ],
   "news": [
+    {
+      "category": "資料中心",
+      "headline": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain? - The Globe and Mail",
+      "summary": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain? The Globe and Mail",
+      "source": "The Globe and Mail",
+      "published_at": "2026-12-07T04:13:19+08:00",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPLS1PbG95Vy1tNWdndUhJa29SS0U2YmpmNHZoaFljUmx3dmtiSzlLcGd1VUZEdm00U3d6Sl9JcmlobzhQbU9pSFc1VW1VZ0c3VUViZ2dsU3ZpTFdsVnJUR1hBcXN6MHJxbWxjUjE3U0NOQkJuYk9Udi1Sbk5Fc21kZERXaDAtQUVoaGVjcGNheTE2VENkS2FnZi0zNkk3NHRicWYzd3ZmQk1vSGRsLVJDS0lpZTNUWklRc3MzVjNkUE9Kb3FId1hpTDUtZjdVSV9CdkpNaTRxaWotSjRPN050RkY0ODBobFcyZkNFT3l4UTBZdDBGTzd6aVVRNW1oUTZKbUVRNXNCVXUxMC1iSm1CcHNDV1ZEdTY1OTFsOUFLOA?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
     {
       "category": "資料中心",
       "headline": "What Is Vertiv Holdings Co (VRT) Signaling With Its AI Data Center Push? - Yahoo Finance",
@@ -321,16 +331,6 @@
       "source": "Refindustry",
       "published_at": "2026-12-04T07:30:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdTFvTk5RYklJOEJCLUozMTVjZDZIMTA4MjZ2NlBKanZCUUc2LXYwNjBrVmJpLV9LYlQ3RFJKM21jNVFmejQ2UjdpQjZEdWsxZnoya19XcnlIM2p5Qk1pMno4YV81SnNnc3BCZ3VhdzNUOXpXazYtNjdUM2F5TjAtQndPUXExLTNTQlNGOWJQWmVHTzhXR0dz?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers - ET Datacenters",
-      "summary": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers ET Datacenters",
-      "source": "ET Datacenters",
-      "published_at": "2026-12-03T23:50:43+08:00",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOU3hzXy1MNFpYMW5ONFlfUk5PRkdEMHBMMmFoX3ZzOGg1ZERLR0dPODZZTkZ1WTRTRjhUSGpfZWF3V05Uc2NUNVBCYUpFWkM3UG9MWXlKU3NRT21oVFVNalk2WHVfRU1YbDBxdzBsMlhJb045N3B4eEpFVHR0N2kyVkRtNElJV214ZExLRHp3Q0Z5bkplSmFXRGRCTXFKRXJsUG9NUWlCRDdNZVhpVDczUGVCVl95OEdFLVRYcWpGdWZtbW5aZHFhNTk4WS1uNGZLOHJ3NWlpRVJER2pnc0pHc3lGZDlsZmVfMW1za3pUNU9kb1dYT1ZLdDFQTXRNYm1fNTNnYUJJVndwbE1x0gGMAkFVX3lxTE5TeHNfLUw0Wlgxbk40WV9STk9GR0QwcEwyYWhfdnM4aDVkREtHR084NllORnVZNFNGOFRIal9lYXdXTlRzY1Q1UEJhSkVaQzdQb0xZeUpTc1FPbWhUVU1qWTZYdV9FTVhsMHF3MGwyWElvTjk3cHh4SkVUdHQ3aTJWRG00SUlXbXhkTEtEendDRnluSmVKYVdEZEJNcUpFcmxQb01RaUJEN01lWGlUNzNQZUJWX3k4R0UtVFhxakZ1Zm1tblpkcWE1OThZLW40Zks4cnc1aWlFUkRHamdzSkdzeUZkOWxmZV8xbXNrelQ1T2RvV1hPVkt0MVBNdE1ibV81M2dhQklWd3BsTXE?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
