@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-08T07:22:08+08:00",
+  "intel_updated_at": "2026-12-08T16:20:22+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -107,16 +107,16 @@
     },
     "brent": {
       "name": "Brent 近月",
-      "value": 96.14,
-      "previous": 99.55,
-      "change": -3.41,
-      "change_pct": -3.4254,
+      "value": 100.03,
+      "previous": 96.14,
+      "change": 3.89,
+      "change_pct": 4.0462,
       "decimals": 2,
       "currency": "USD",
       "unit": "每桶",
       "source": "經濟部能源署油價資訊管理與分析系統",
       "source_url": "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "price_type": "close",
       "price_label": "最近日價"
     },
@@ -203,9 +203,9 @@
     {
       "company": "Vertiv",
       "product": "資料中心",
-      "move": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain? - The Globe and Mail",
-      "implication": "公開情報更新於 2026-12-07T04:13:19+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPLS1PbG95Vy1tNWdndUhJa29SS0U2YmpmNHZoaFljUmx3dmtiSzlLcGd1VUZEdm00U3d6Sl9JcmlobzhQbU9pSFc1VW1VZ0c3VUViZ2dsU3ZpTFdsVnJUR1hBcXN6MHJxbWxjUjE3U0NOQkJuYk9Udi1Sbk5Fc21kZERXaDAtQUVoaGVjcGNheTE2VENkS2FnZi0zNkk3NHRicWYzd3ZmQk1vSGRsLVJDS0lpZTNUWklRc3MzVjNkUE9Kb3FId1hpTDUtZjdVSV9CdkpNaTRxaWotSjRPN050RkY0ODBobFcyZkNFT3l4UTBZdDBGTzd6aVVRNW1oUTZKbUVRNXNCVXUxMC1iSm1CcHNDV1ZEdTY1OTFsOUFLOA?oc=5"
+      "move": "Vertiv Stock Draws Interest As AI Data Center Demand Supports 2026 Guidance - Simply Wall St",
+      "implication": "公開情報更新於 2026-12-08T08:14:51+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnNYNWhibnV3Y2JmdjMtdVV2VDVJZUdSZkM3UjMtZFdSNUFUVGlsbnV6aVJHbWxjcTRJbkdfTm5GSTFtT1pTY25ZXy13dXk0S2VCdjd4TlhocFhWbWRONHZ1T29CQXVoSEpralBKd3dNRXBUQ0R1TkxDd2xfOHRveUJNWGtTcGcxT21EQWFlSVF2ZHlwLWVoWVI4M0MzLUNXS3dFekZkb2E4TU9uWHE1VGlIdlFsdFFrWGNDT2t3ZUN5Z3c1WlE5cU1wMXNyR0NVRXItZktB0gHbAUFVX3lxTFAwaTBHNTdjZVlSSW15QXBUMzZQRWowX09BRHRSZmRrQTVtUjM4RVhoS2hBM29YX2ZSVFhnMlNoVEhiVHZHcms1MHFuemk5OTRBTnBlS0x1TVdvaFhXZWdXLTQwSmcweEpMWWhJTkNsUVlESi1rT2h0NTdUOEk0WjRfQlJ4ZFVoT0xVZzNvcHhqSTFpWUx6VHRyamN4YXNNcEFlb3lIaTlYVWhBaGo3X0Y5QVpiTTF1V2dPZ1VtMExmTzR0MzFfWmVVU0pONUZ5SlI4TlpjN2ZiYU9HZw?oc=5"
     },
     {
       "company": "Boyd",
@@ -244,6 +244,56 @@
     }
   ],
   "news": [
+    {
+      "category": "資料中心",
+      "headline": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? - ARC Advisory",
+      "summary": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? ARC Advisory",
+      "source": "ARC Advisory",
+      "published_at": "2026-12-08T16:10:29+08:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWpxc0EzSnYweERYOFhKZ2lXeWZTQVlXTjltRFBTek53OXc0Y3lRRFNQVjNrWXdzalVXN1Rzc1Zvd0tKaVM4MG1ESkRRVzFZanVZdkVncHFjNERqUWdpR29YMEhjSmxHenJxTmRIb0E2UnZLNGc3UGRnbnIxNFNhWTk5OWNnTVhJNldJWFRId19GbFNLTmJHYkdEc1UzZlZm?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Data center cybersecurity gaps spill into OT/ICS environments, putting operational and critical infrastructure at risk - Industrial Cyber",
+      "summary": "Data center cybersecurity gaps spill into OT/ICS environments, putting operational and critical infrastructure at risk Industrial Cyber",
+      "source": "Industrial Cyber",
+      "published_at": "2026-12-08T14:51:12+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUlJFYWZ4eHVpUGhnX21kNVRNRkk0aTU0V05sZlgwZHd0QndZdnpRUVZ2SmhmRUlxeXdFdXZYYW5kMjhHVlpfa05uRldQWXRQMThXalBhYWJvbHMxVzhrS0NTcE1YbERXSVNJdWtGWXh3TEdDb1ZZUVhaa0hQcnhRNEJHUDJaWlZLRko0NE1PLUZjcDgtMHVhTmZ0VXYxdmcyYkNEZHN5TjFYenFfV3V1LTJudDlhYTE0T0pLMGo0RWNUZ1RuUVB4SDN3c1NjUXp6ckkzejFCNkVPYUVtUHJ4aGV3?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Vertiv Stock Draws Interest As AI Data Center Demand Supports 2026 Guidance - Simply Wall St",
+      "summary": "Vertiv Stock Draws Interest As AI Data Center Demand Supports 2026 Guidance Simply Wall St",
+      "source": "Simply Wall St",
+      "published_at": "2026-12-08T08:14:51+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnNYNWhibnV3Y2JmdjMtdVV2VDVJZUdSZkM3UjMtZFdSNUFUVGlsbnV6aVJHbWxjcTRJbkdfTm5GSTFtT1pTY25ZXy13dXk0S2VCdjd4TlhocFhWbWRONHZ1T29CQXVoSEpralBKd3dNRXBUQ0R1TkxDd2xfOHRveUJNWGtTcGcxT21EQWFlSVF2ZHlwLWVoWVI4M0MzLUNXS3dFekZkb2E4TU9uWHE1VGlIdlFsdFFrWGNDT2t3ZUN5Z3c1WlE5cU1wMXNyR0NVRXItZktB0gHbAUFVX3lxTFAwaTBHNTdjZVlSSW15QXBUMzZQRWowX09BRHRSZmRrQTVtUjM4RVhoS2hBM29YX2ZSVFhnMlNoVEhiVHZHcms1MHFuemk5OTRBTnBlS0x1TVdvaFhXZWdXLTQwSmcweEpMWWhJTkNsUVlESi1rT2h0NTdUOEk0WjRfQlJ4ZFVoT0xVZzNvcHhqSTFpWUx6VHRyamN4YXNNcEFlb3lIaTlYVWhBaGo3X0Y5QVpiTTF1V2dPZ1VtMExmTzR0MzFfWmVVU0pONUZ5SlI4TlpjN2ZiYU9HZw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "VEIR and the Superconducting Future of AI Data Center Power - Data Center Frontier",
+      "summary": "VEIR and the Superconducting Future of AI Data Center Power Data Center Frontier",
+      "source": "Data Center Frontier",
+      "published_at": "2026-12-08T03:14:19+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOVpSVlZ2Ul84cjlNMWhuOHJERTVfLS0tT3JWZEUwaEdiMW1JMTk0S0JELU5ZWWhHNTRPZ09lbGtPaXhBV0lYNjVKX0pqZUpoWnZEOEpmbWJ0S24taW14dGtLR1djeTd3dW0yUEsxbTNHVWg3T21CbXltYXZBWEMyZWNvV0RHWlplZHlzOXFMQkpOSkRSNXJBazlMQ2hTb0RpVUd1azdFc2NCOTNyV3pjQmptSXlrQXYxU3c?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Super Micro Computer Sees Multiyear AI Demand, but Supply and Data Center Delays Pose Risks - TradingView",
+      "summary": "Super Micro Computer Sees Multiyear AI Demand, but Supply and Data Center Delays Pose Risks TradingView",
+      "source": "TradingView",
+      "published_at": "2026-12-08T02:12:19+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRUN6cG9wS3dQdU16NmIxZ2hFTGFQNlY2MjM0TG1RUzA3aXkxVDY0RXhfOFMxdXhMUXp6Z3liZXRVVS1MRm94eENfQVRrZlJPRG94MnhpLWQ4Y0JhYWQ1VGRkMnVWSlpKUXNEQ0RjeDdRYUxXb2xTalFuQmtGSElUNENOZDBDX3kwZWxZbU80X2pFMVM3VllJQUlFanpGenI2dkJKVXBLaFNDalNSQUxwcTBNbEczT2NKZUZVZkI1M3VUU3RXa0RBRGFsQ2lnX2haY0NDNUZWRURUdUhqUHRGc2Z0RHIxZw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
     {
       "category": "資料中心",
       "headline": "Total data center integrity in the AI era - Data Center Dynamics",
@@ -311,56 +361,6 @@
       "source": "BigGo Finance",
       "published_at": "2026-12-07T15:05:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dkk1VEc4WTZHMzV0RnU1aFZGTDVXYl9IUl82M0Z3TWtVUzB1LWxqMTRlT1ltRmVaS1A5V1BUTEhFQTNzTm1WTUUyN1hQSVJjb0tCUGtMMU1GaEtsYnd6UXY4RWtTelZlYll0Vk42bTJNRVZhaVE?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "AI Needs More Compute. Data Centers Need More Power. Now What? - Nasscom",
-      "summary": "AI Needs More Compute. Data Centers Need More Power. Now What? Nasscom",
-      "source": "Nasscom",
-      "published_at": "2026-12-07T14:16:38+08:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElPRDBZZnJJTTZyVFN6X2pyY2dhQUpWQ1ZWMDM0MkZ1WlVGR3FxcGVYLUZqOUM5X1Z1REtoMGlCVWNPdmpWVHF2NjVEMzIwUTFuc2YyX00xNVNxaks5ZFcybkdEY0V1M0gtd1ZZMTk3a2pGcVNpSV9QUUZMQWxDTXlXdWRZa1hRVnJiNHRGRWh3Mzc5eFNoc2Vac1JkZ29TeVNOcjl3?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Server Rack Cooling Systems Market To 2035: Liquid Cooling Demand Driven by High-Density Racks - News and Statistics - IndexBox",
-      "summary": "Server Rack Cooling Systems Market To 2035: Liquid Cooling Demand Driven by High-Density Racks - News and Statistics IndexBox",
-      "source": "IndexBox",
-      "published_at": "2026-12-07T12:16:05+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbE5rY1RDc2ZxZnVmUXkzckZNZ3JXZG5NemZnbzdWbDNYWjVaVzlZU2ZSTnVac25ndHdveUF4akpyYXphWFVBajB2ZEtBdTFjY0dZZWFVX205Q0M3eXBKbVlWcU9jSDFEY1lWN0x4UF9LNTR2bDhuU2VvZU9xZ09GNmQxbDJLekJYeUsyZkxCRHZWV1R1TG9XbFZiMHhkemtseDQxY3g3c0ZHWGFvbGk2YS13aEJwdkc3bHN0VF9KTmpUUnphaUhZaE9zcHVSSVh1R2E3aWFhcFdlWlNRV0VHbWpVWVBYVHBoMnVv?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Schneider Electric and Veolia Partner on Data Center Liquid Cooling - Refindustry",
-      "summary": "Schneider Electric and Veolia Partner on Data Center Liquid Cooling Refindustry",
-      "source": "Refindustry",
-      "published_at": "2026-12-07T07:10:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWR1RDRGM1owc1AyLXlKWHlHSW5zWURScmNlVUMxbHZQLUFtRlpXT0tMWjBmSlY5ME5TR0h5UTl3d3pGbGZ0YXNPUEVfekI2VmhyWmVVbU5BSXl6N2x5eVZCUzNzYXhwdVg3Y1RkR1hNMm9reldzR09FbTBxLWVzcWh3N3FjT0VNbUczUTM2RXJqeHhRdTRHMEN6M2RrZw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "MHI Details HVACR Performance and Data Center Cooling Strategy in 2026 Reports - Refindustry",
-      "summary": "MHI Details HVACR Performance and Data Center Cooling Strategy in 2026 Reports Refindustry",
-      "source": "Refindustry",
-      "published_at": "2026-12-07T06:11:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb25QRnhYRjlodTIwWkdacm9XR0E4QnVwRV9lWVYxeXk1eXlraHFNMzNLRWExV1RRUEt0cW9mQ0dMeDg3cF92b2s2RUJxM2NQVUY3LUJxd3dpT1hUTGpPZVNlbDZGVVFCbTJLSUIwalZ3RFVKNVdfcHdWUFdHVGlPMEk1NU43NDgzQlRfRFpwZ1R5VDBKVDZ2WkdMQVhRcC1xX1J4R3B5b0toOVUy?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain? - The Globe and Mail",
-      "summary": "Bloom Energy Makes the Power. Vertiv Protects It. Which Part of the AI Data Center Power Stack Has More to Gain? The Globe and Mail",
-      "source": "The Globe and Mail",
-      "published_at": "2026-12-07T04:13:19+08:00",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPLS1PbG95Vy1tNWdndUhJa29SS0U2YmpmNHZoaFljUmx3dmtiSzlLcGd1VUZEdm00U3d6Sl9JcmlobzhQbU9pSFc1VW1VZ0c3VUViZ2dsU3ZpTFdsVnJUR1hBcXN6MHJxbWxjUjE3U0NOQkJuYk9Udi1Sbk5Fc21kZERXaDAtQUVoaGVjcGNheTE2VENkS2FnZi0zNkk3NHRicWYzd3ZmQk1vSGRsLVJDS0lpZTNUWklRc3MzVjNkUE9Kb3FId1hpTDUtZjdVSV9CdkpNaTRxaWotSjRPN050RkY0ODBobFcyZkNFT3l4UTBZdDBGTzd6aVVRNW1oUTZKbUVRNXNCVXUxMC1iSm1CcHNDV1ZEdTY1OTFsOUFLOA?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
