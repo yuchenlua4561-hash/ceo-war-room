@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-08T16:20:22+08:00",
+  "intel_updated_at": "2026-12-09T04:36:36+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -203,9 +203,9 @@
     {
       "company": "Vertiv",
       "product": "資料中心",
-      "move": "Vertiv Stock Draws Interest As AI Data Center Demand Supports 2026 Guidance - Simply Wall St",
-      "implication": "公開情報更新於 2026-12-08T08:14:51+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnNYNWhibnV3Y2JmdjMtdVV2VDVJZUdSZkM3UjMtZFdSNUFUVGlsbnV6aVJHbWxjcTRJbkdfTm5GSTFtT1pTY25ZXy13dXk0S2VCdjd4TlhocFhWbWRONHZ1T29CQXVoSEpralBKd3dNRXBUQ0R1TkxDd2xfOHRveUJNWGtTcGcxT21EQWFlSVF2ZHlwLWVoWVI4M0MzLUNXS3dFekZkb2E4TU9uWHE1VGlIdlFsdFFrWGNDT2t3ZUN5Z3c1WlE5cU1wMXNyR0NVRXItZktB0gHbAUFVX3lxTFAwaTBHNTdjZVlSSW15QXBUMzZQRWowX09BRHRSZmRrQTVtUjM4RVhoS2hBM29YX2ZSVFhnMlNoVEhiVHZHcms1MHFuemk5OTRBTnBlS0x1TVdvaFhXZWdXLTQwSmcweEpMWWhJTkNsUVlESi1rT2h0NTdUOEk0WjRfQlJ4ZFVoT0xVZzNvcHhqSTFpWUx6VHRyamN4YXNNcEFlb3lIaTlYVWhBaGo3X0Y5QVpiTTF1V2dPZ1VtMExmTzR0MzFfWmVVU0pONUZ5SlI4TlpjN2ZiYU9HZw?oc=5"
+      "move": "Samsung Is Reportedly Paying Nearly Double for a Data Center Cooling Maker. Here’s What That Says About Vertiv - TIKR.com",
+      "implication": "公開情報更新於 2026-12-08T22:07:57+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUlNMEV5T2tBRGpMTGNjWUQyU0lFc01MUG9DMU9idXlKb2lfU1NCOHBSN3EtZ2taWElWN2s0dEhLVTMyZnBxMV9RSlExUmdfQ2JfbkJfa0IxMHZ0LVNzNDRpUUlSY0Y2bVpJUWNZbEkxdEd0Q0dQWHFQVzkxSEg5YVAxVEM3QWpXU1pFVkFBSXliaTYwYjZuQXFscFZwX1J2Q01QRlFaaGdPRzlqc1VSa3BoQTBqdDJON2pCR1NGajRsd2oxbnJ4TUhDcTRpNGc?oc=5"
     },
     {
       "company": "Boyd",
@@ -246,11 +246,101 @@
   "news": [
     {
       "category": "資料中心",
+      "headline": "3 Data Center Cooling Stocks to Watch as AI Power Needs Grow in 2027 - The Globe and Mail",
+      "summary": "3 Data Center Cooling Stocks to Watch as AI Power Needs Grow in 2027 The Globe and Mail",
+      "source": "The Globe and Mail",
+      "published_at": "2026-12-09T01:17:01+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSlJRbTJqbllYNEtVQzBBbzBkOGw2dUdZV2wyT3AxTzBCYmJhSFJ2WHRTWFFhSHNrVUl4X2Q4YkpHeHFuZklkbWs2R2JiTW5RNGU1YUJzekk3ckEyQ1BRYl8yZ3hoeTRYalZxMmlMN0gyZWlMMWV4S1hhTWgzbU5LUlNmNUttOWQzaEozekRXb3IyWjhoVi1qSF9xSWJqWjgzYlJaZldRQU5mTGEwVEVJZ3RBeUxBbkdCSDRrZjRicmRQa0V5RjhGOG5vUDhJbkMzbWtRWmtmcGJCeWs4NVg4VXVyNy14Zw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Beyond PUE: Why compute yield will define AI factory economics",
+      "summary": "AI is forcing the data center industry to rethink one of its most fundamental assumptions. For decades, we have focused on how to efficiently operate a data center. Today, as AI drives unprecedented demand for both compute and energy, the question becomes: “Ho",
+      "source": "Schneider Electric Blog",
+      "published_at": "2026-12-09T01:10:29+08:00",
+      "url": "https://blog.se.com/datacenter/2026/12/08/beyond-pue-why-compute-yield-will-define-ai-factory-economics/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Cooling Distribution Unit Market to Reach US$6.08 Billion - openPR.com",
+      "summary": "Cooling Distribution Unit Market to Reach US$6.08 Billion openPR.com",
+      "source": "openPR.com",
+      "published_at": "2026-12-09T00:57:05+08:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbW9obTZrSW5pQkhxLXJpRzYxMVgza21jNU1ZeVdTRnpLR3paYjMtSElxbzlWSUVKYUUyWXQyOVlackszTWtxNGZDekJ0TU1uU1ZaWGF3Ym51cUp2dU1CVEM5ODczNlU5S0NKeHYtazdWRFNsak92Z1RFemw0ZGlFRjkzbkNQV3RaTE5MWWJTcUV2bWpXNVJDag?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Cooling Systems for High-Density Data Centers - Mexico Business News",
+      "summary": "Cooling Systems for High-Density Data Centers Mexico Business News",
+      "source": "Mexico Business News",
+      "published_at": "2026-12-08T22:12:30+08:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYk03NFdfOV82YmN2MGp3MFpPeURxSU9jY3d2a1N1WlBmakpNN3N4XzEwVHliN3JNUzB6Qkp0QjhMcEtRYThudzNMaGU0LUM5bXN3bkVZVkZ1d3J0d2d2NXI0ZFE3UzNMVjVOaGhOX1NZdlJ2N3Z0VndWTlI0STBvM0R1YmlTbDNXRXVWcWdlaEhTenc?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Samsung Is Reportedly Paying Nearly Double for a Data Center Cooling Maker. Here’s What That Says About Vertiv - TIKR.com",
+      "summary": "Samsung Is Reportedly Paying Nearly Double for a Data Center Cooling Maker. Here’s What That Says About Vertiv TIKR.com",
+      "source": "TIKR.com",
+      "published_at": "2026-12-08T22:07:57+08:00",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUlNMEV5T2tBRGpMTGNjWUQyU0lFc01MUG9DMU9idXlKb2lfU1NCOHBSN3EtZ2taWElWN2s0dEhLVTMyZnBxMV9RSlExUmdfQ2JfbkJfa0IxMHZ0LVNzNDRpUUlSY0Y2bVpJUWNZbEkxdEd0Q0dQWHFQVzkxSEg5YVAxVEM3QWpXU1pFVkFBSXliaTYwYjZuQXFscFZwX1J2Q01QRlFaaGdPRzlqc1VSa3BoQTBqdDJON2pCR1NGajRsd2oxbnJ4TUhDcTRpNGc?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Taiwan's EIKEI Group Posts Record NT$315 Million November Revenue, Up 127.59% Year-on-Year, Fueled by AI Liquid Cooling and Automotive Substrates - BigGo Finance",
+      "summary": "Taiwan's EIKEI Group Posts Record NT$315 Million November Revenue, Up 127.59% Year-on-Year, Fueled by AI Liquid Cooling and Automotive Substrates BigGo Finance",
+      "source": "BigGo Finance",
+      "published_at": "2026-12-08T21:55:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jSkt4OTB1SG91TFoxWDB0VjdCWmtBV3pXUHBYc3c0MmhVbmdIX2YtM3hSRmdtZW9HYXg4cDRLLWxFMGtycGhOWXFwOWt0VnRyTThLMWduUkUzdWc3akpDdUx1LUdmMF93aXVZTFZlZkk3WWVjY0E?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Data Center Liquid Cooling Market to Near $30B by 2030 - Dell'Oro Group",
+      "summary": "Data Center Liquid Cooling Market to Near $30B by 2030 Dell'Oro Group",
+      "source": "Dell'Oro Group",
+      "published_at": "2026-12-08T20:30:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzBkV0ZBVHlsUUJEMkJRYzdkT1o2RzM0Rk44dzg5d0lyQ1FwOWxaVmRjVlJVNGFtbm5mVHZjNXF2TWUxV2ZKdDJXa0llQTVTVGNLM0xjMFVhb0JpWFhiMlFtRDJJUjZvN0lOTVFmLWRsY3lLbUtEVDFLb3BpQnhKOGNlcThldld2?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Data Center Liquid Cooling Market to Approach $30 Billion by 2030 as AI Infrastructure Scales, According to Dell'Oro Group - PR Newswire",
+      "summary": "Data Center Liquid Cooling Market to Approach $30 Billion by 2030 as AI Infrastructure Scales, According to Dell'Oro Group PR Newswire",
+      "source": "PR Newswire",
+      "published_at": "2026-12-08T20:30:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRFdkZ0RLT0JoWFc4ZTNScUdZVmxtMktOMEUzbTJNRFNUc1kwRkVmdE4zaDByY0JaT0g1OFIydWVfRGpRRkhOSWVZVE9tSE9MOUJoOElzUmJoMXJ5Q3JGZHhEWlJCZm0tZXVWZEhfNWlhRVhMZjZ4bDJjd1VDblpBb01ueXBmcDdtbzk0OWNHZUZPXzhkaVRBWlBjZzBDREtYVHdoZHpOd2pvN0FLU2RPX3RQaFRqeXMyYWJla2tQRjlsRWc3LUJhQ3RBbjF5Y2FOUVdnLUs5bFg4bjMzZkFMb0NDZlgyZlRRemRaa2hWSGhNOWMweU5rcnpZamZwT0JxZ280S0pn?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? - ARC Advisory",
       "summary": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? ARC Advisory",
       "source": "ARC Advisory",
-      "published_at": "2026-12-08T16:10:29+08:00",
+      "published_at": "2026-12-08T20:00:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWpxc0EzSnYweERYOFhKZ2lXeWZTQVlXTjltRFBTek53OXc0Y3lRRFNQVjNrWXdzalVXN1Rzc1Zvd0tKaVM4MG1ESkRRVzFZanVZdkVncHFjNERqUWdpR29YMEhjSmxHenJxTmRIb0E2UnZLNGc3UGRnbnIxNFNhWTk5OWNnTVhJNldJWFRId19GbFNLTmJHYkdEc1UzZlZm?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Samsung Electronics Says US Data Center Cooling Deal Is Not Final - Unite.AI",
+      "summary": "Samsung Electronics Says US Data Center Cooling Deal Is Not Final Unite.AI",
+      "source": "Unite.AI",
+      "published_at": "2026-12-08T17:06:02+08:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkJGdUk3a0ZxMFNaU21TVkE4dURfdnVhbllTMksyVlo2TXBrZk1MdURUWk9lSm9KTHd1MFEzb2ROM240Z2dIdVJ5Z2g4UDdmR2xBenItSTFHSVhQNmMzU0FLZnZQc1NPTTU3WE41TWlRSWsyWERFeUUyMjZvODdKalNaSmxfR1A2azNCaV9MTS0?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -271,96 +361,6 @@
       "source": "Simply Wall St",
       "published_at": "2026-12-08T08:14:51+08:00",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnNYNWhibnV3Y2JmdjMtdVV2VDVJZUdSZkM3UjMtZFdSNUFUVGlsbnV6aVJHbWxjcTRJbkdfTm5GSTFtT1pTY25ZXy13dXk0S2VCdjd4TlhocFhWbWRONHZ1T29CQXVoSEpralBKd3dNRXBUQ0R1TkxDd2xfOHRveUJNWGtTcGcxT21EQWFlSVF2ZHlwLWVoWVI4M0MzLUNXS3dFekZkb2E4TU9uWHE1VGlIdlFsdFFrWGNDT2t3ZUN5Z3c1WlE5cU1wMXNyR0NVRXItZktB0gHbAUFVX3lxTFAwaTBHNTdjZVlSSW15QXBUMzZQRWowX09BRHRSZmRrQTVtUjM4RVhoS2hBM29YX2ZSVFhnMlNoVEhiVHZHcms1MHFuemk5OTRBTnBlS0x1TVdvaFhXZWdXLTQwSmcweEpMWWhJTkNsUVlESi1rT2h0NTdUOEk0WjRfQlJ4ZFVoT0xVZzNvcHhqSTFpWUx6VHRyamN4YXNNcEFlb3lIaTlYVWhBaGo3X0Y5QVpiTTF1V2dPZ1VtMExmTzR0MzFfWmVVU0pONUZ5SlI4TlpjN2ZiYU9HZw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "VEIR and the Superconducting Future of AI Data Center Power - Data Center Frontier",
-      "summary": "VEIR and the Superconducting Future of AI Data Center Power Data Center Frontier",
-      "source": "Data Center Frontier",
-      "published_at": "2026-12-08T03:14:19+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOVpSVlZ2Ul84cjlNMWhuOHJERTVfLS0tT3JWZEUwaEdiMW1JMTk0S0JELU5ZWWhHNTRPZ09lbGtPaXhBV0lYNjVKX0pqZUpoWnZEOEpmbWJ0S24taW14dGtLR1djeTd3dW0yUEsxbTNHVWg3T21CbXltYXZBWEMyZWNvV0RHWlplZHlzOXFMQkpOSkRSNXJBazlMQ2hTb0RpVUd1azdFc2NCOTNyV3pjQmptSXlrQXYxU3c?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Super Micro Computer Sees Multiyear AI Demand, but Supply and Data Center Delays Pose Risks - TradingView",
-      "summary": "Super Micro Computer Sees Multiyear AI Demand, but Supply and Data Center Delays Pose Risks TradingView",
-      "source": "TradingView",
-      "published_at": "2026-12-08T02:12:19+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRUN6cG9wS3dQdU16NmIxZ2hFTGFQNlY2MjM0TG1RUzA3aXkxVDY0RXhfOFMxdXhMUXp6Z3liZXRVVS1MRm94eENfQVRrZlJPRG94MnhpLWQ4Y0JhYWQ1VGRkMnVWSlpKUXNEQ0RjeDdRYUxXb2xTalFuQmtGSElUNENOZDBDX3kwZWxZbU80X2pFMVM3VllJQUlFanpGenI2dkJKVXBLaFNDalNSQUxwcTBNbEczT2NKZUZVZkI1M3VUU3RXa0RBRGFsQ2lnX2haY0NDNUZWRURUdUhqUHRGc2Z0RHIxZw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Total data center integrity in the AI era - Data Center Dynamics",
-      "summary": "Total data center integrity in the AI era Data Center Dynamics",
-      "source": "Data Center Dynamics",
-      "published_at": "2026-12-08T01:04:39+08:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzYwZzEzSm8xMGVoZmk3OTZWSmw1Wk83QWFBdWIyZk1xQ0o0VnhPNDlYTFJteERPSXF5V2U2TlRlTGk1RVJqejNLSVZEcnZPVmJPRFFxNWVtblQ3a3hndE82U3B4ZU9KSE1PYnVCYmxKNXozQ21fUDZnam9HZUhvcEgwQlNwWnJUc1A4Qy05NGRibjQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? - Logistics Viewpoints",
-      "summary": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? Logistics Viewpoints",
-      "source": "Logistics Viewpoints",
-      "published_at": "2026-12-07T23:29:16+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaG1VTmtLbDc0OGlqbllwdWRpalhYbnJCYnFKNEJjRzJKczg5S3piSDRjRkR5Mll6eVp6allOZ2cxT1dPZGZNRXBYcnBNLWZQaWN0OWUwTEJZd0FWSXVJcldBRWZaWlZBNlNKVXR1UkRESlRyaXNLRlptV044azk0NEN0RERBRHNUV3dZLS1rZDhhMlJSeGJINUlZbnZXWFVJWHBwWTNwSWtVZ1dvcHFaaU55Y3VCSVd6NEtIQnZaTGZTSXc?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "The AI Data Center Boom Has a Supply Chain Problem Nobody Can Afford to Ignore - Logistics Viewpoints",
-      "summary": "The AI Data Center Boom Has a Supply Chain Problem Nobody Can Afford to Ignore Logistics Viewpoints",
-      "source": "Logistics Viewpoints",
-      "published_at": "2026-12-07T20:07:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbkM3LWM4bjhzMjJ3MUw3R3E4S0VFd3VZRUUyaU90M1ozVWxHV3Y0d3Q5SUdOblg5N2hYODZ2eE5nWVI1RmVqMkkyWGkwNUU4bXRTQ2JLem1ycVpQYlVLWGRoMWJZbTFGRXpQZF9yUEplTmRRSDZhOUhWSlhaQ0JPX2hxMW0yZDlRcmlBbXZGcHFQZmtpWDRVOUlRREtCdWNTSGNPbS01ZUVHaXo5RUI3UzVYRGhGbTBqVVhFRHlSMA?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Spray-based cooling targets high-density AI data center workloads - ET Datacenters",
-      "summary": "Spray-based cooling targets high-density AI data center workloads ET Datacenters",
-      "source": "ET Datacenters",
-      "published_at": "2026-12-07T19:44:06+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTkljX0xkS0JrTUpYdEFEU09jcGNKRG8wUEZaMTZnLVFocXo3Wlp0V01tWVJtV3Z1emlVN18wdERMUWJwblJNTEFIeEZ5ckhHX0dZV2g1aTJLb2lWUEJNVGNzdU9xNHZpRnlWSXFjeGMxVGRRcmZtMnBoOGJhbkctLTVWV2tXWFhickJsbmJoeHVDVnE3NE9ITzFiTEpZbUlZZXRwanRPT3JGdWsycEhVS3AxbEhBRjc2Z0M1aU5hREZFNFVoVXZRU0pmZmtJOFhRMXNwTEhvOFEtb1Q2NTc1UkZXN0luNExlYWFZRm0tWG3SAfYBQVVfeXFMTVktblRoNEJnSVZQckhVekpJdXNLSnRublJkX2lvY2tJVHVWajNxeUxfRlVQaS1jZlpxVXBkME1kRW5qN0hFQUhVZlBGd3JkS2FVUERTZ3BuVUphZjUzdFFqM2JLUzEzZWVKVy1RaE1UNkRVQ0xjZVRTclc2ZU9PTXFUUGxhOTRBSV9wc1lDY0pmQ19fRTF5TGlsVFAzcjdzQ25Xa3BQTVBBOWRSUWI0NkU5NHBCb3RhT29OSU9RWWlIaW5hRDFtTVJXRWQ2cDdqRVE4dkZXVUhUNmU1VFpsMHRLZEZfeVBRaWg2cHVjUm5oaGM1dEJB?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Can Spray Cooling Scale for AI Data Center Workloads? - Data Center Knowledge",
-      "summary": "Can Spray Cooling Scale for AI Data Center Workloads? Data Center Knowledge",
-      "source": "Data Center Knowledge",
-      "published_at": "2026-12-07T18:00:29+08:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZS1EckRmNWE5ZUdfeDBmT1AtNUJsU1ViaVQ1aDdFVl9zRmEzTFVPMkdzMmdvTlBveEF5ZGNDdjF6VzBHeGRsS1UtOGFnbzBVMTNQUnlkd2YzWlFtWHpiQTB1U2hSc01vYV9kdDROaHlyOEcyLWJBLXVVVGdCTTNTQ0FCYk1sZ2NLTlJ3d1N4QWV1QjF0NmxDZ2lydXYtdw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Cooling Distribution Manifolds Market To 2035: Data Center Liquid Cooling Spurs Growth - News and Statistics - IndexBox",
-      "summary": "Cooling Distribution Manifolds Market To 2035: Data Center Liquid Cooling Spurs Growth - News and Statistics IndexBox",
-      "source": "IndexBox",
-      "published_at": "2026-12-07T17:46:13+08:00",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkpwb21zVzNzcFZWdnhjOUVxZElsWkpEZzdQMTB0b19Cb1Zobi10WEkyNnpCazZjYnZxWVc4aTBqMEFCdGtudE1pOGNaVEtyamFQZGJxUkRSMmFPYnktRlFDYlEzaHpZRjRRanp3MEJBbGhONnZLX2NSOFJKRzRmcEFZdW1LWC0xbzgtRUNEeGV3VzBRN093VDlNV21TbW9jcGxmMXNlTk8yY3o4V2VaaHd4ei11M3NTODBWTlRpbVlPSkwySGFJLS1VOEJUakE?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "South Korea's Nine Labs Pitches Liquid Cooling, Modular Data Center Vision to 15 Institutional Investors - BigGo Finance",
-      "summary": "South Korea's Nine Labs Pitches Liquid Cooling, Modular Data Center Vision to 15 Institutional Investors BigGo Finance",
-      "source": "BigGo Finance",
-      "published_at": "2026-12-07T15:05:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dkk1VEc4WTZHMzV0RnU1aFZGTDVXYl9IUl82M0Z3TWtVUzB1LWxqMTRlT1ltRmVaS1A5V1BUTEhFQTNzTm1WTUUyN1hQSVJjb0tCUGtMMU1GaEtsYnd6UXY4RWtTelZlYll0Vk42bTJNRVZhaVE?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
