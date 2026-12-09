@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-09T04:36:36+08:00",
+  "intel_updated_at": "2026-12-09T13:00:58+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -107,16 +107,16 @@
     },
     "brent": {
       "name": "Brent 近月",
-      "value": 100.03,
-      "previous": 96.14,
-      "change": 3.89,
-      "change_pct": 4.0462,
+      "value": 96.74,
+      "previous": 100.03,
+      "change": -3.29,
+      "change_pct": -3.289,
       "decimals": 2,
       "currency": "USD",
       "unit": "每桶",
       "source": "經濟部能源署油價資訊管理與分析系統",
       "source_url": "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "price_type": "close",
       "price_label": "最近日價"
     },
@@ -246,11 +246,31 @@
   "news": [
     {
       "category": "資料中心",
-      "headline": "3 Data Center Cooling Stocks to Watch as AI Power Needs Grow in 2027 - The Globe and Mail",
-      "summary": "3 Data Center Cooling Stocks to Watch as AI Power Needs Grow in 2027 The Globe and Mail",
-      "source": "The Globe and Mail",
-      "published_at": "2026-12-09T01:17:01+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSlJRbTJqbllYNEtVQzBBbzBkOGw2dUdZV2wyT3AxTzBCYmJhSFJ2WHRTWFFhSHNrVUl4X2Q4YkpHeHFuZklkbWs2R2JiTW5RNGU1YUJzekk3ckEyQ1BRYl8yZ3hoeTRYalZxMmlMN0gyZWlMMWV4S1hhTWgzbU5LUlNmNUttOWQzaEozekRXb3IyWjhoVi1qSF9xSWJqWjgzYlJaZldRQU5mTGEwVEVJZ3RBeUxBbkdCSDRrZjRicmRQa0V5RjhGOG5vUDhJbkMzbWtRWmtmcGJCeWs4NVg4VXVyNy14Zw?oc=5",
+      "headline": "The Next-Gen Answer: Containerized AI Data Center, a New Option for AI Infrastructure - ACROFAN USA",
+      "summary": "The Next-Gen Answer: Containerized AI Data Center, a New Option for AI Infrastructure ACROFAN USA",
+      "source": "ACROFAN USA",
+      "published_at": "2026-12-09T09:21:09+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wRTQyUERFLWRnTzd3YUlPS1I1VFVfRXVrNTJsOGRGZ0dsOFQwSkd1VFFkZkNZTXp2a09ZVW04LWFPTTBHalBnLU90SVhDQTRwblN2a3RHVlFYbnZG?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Samsung to acquire data center cooling system firm Modexus in largest deal - The Korea Times",
+      "summary": "Samsung to acquire data center cooling system firm Modexus in largest deal The Korea Times",
+      "source": "The Korea Times",
+      "published_at": "2026-12-09T08:42:05+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUtud0xDU0h0OXBTdTdic0xWYnUtbzNEcUFYcmRNV0pJRkFpanJxYlZqMTJ3aDFhUmJtRFJWa2xpZ2lHNklEaFQ4TlFva0tPZWhPY1lhd2ZScTdxa2I5cEg5a19nMGdSdzByVmw3c1pyaFNJSTRSczQ2OW1sME1hUXlJYTFMY1NXOUhhQTJqVjl5RVVuQ3FEUHQ2LWJxOXIzdzBfZ3l6dDhJSGNjTTJQakI4RWR4Z3NQSE1qb0pnLVpJVUwyb0ZZRkppOXVnd2Z60gHQAUFVX3lxTFAtS253TENTSHQ5cFN1N2JzTFZidS1vM0RxQVhyZE1XSklGQWlqcnFiVmoxMndoMWFSYm1EUlZrbGlnaUc2SURoVDhOUW9rS09laE9jWWF3ZlJxN3FrYjlwSDlrX2cwZ1J3MHJWbDdzWnJoU0lJNFJzNDY5bWwwTWFReUlhMUxjU1c5SGFBMmpWOXlFVW5DcURQdDYtYnE5cjN3MF9neXp0OElIY2NNMlBqQjhFZHhnc1BITWpvSmctWklVTDJvRllGSmk5dWd3Zno?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "TrendForce Forecasts AI Chip Shipments to Stay Strong in 2027, Liquid Cooling Penetration Seen Topping 60%, Data Center Energy Storage Batteries to Surge 114% - BigGo Finance",
+      "summary": "TrendForce Forecasts AI Chip Shipments to Stay Strong in 2027, Liquid Cooling Penetration Seen Topping 60%, Data Center Energy Storage Batteries to Surge 114% BigGo Finance",
+      "source": "BigGo Finance",
+      "published_at": "2026-12-09T05:55:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wd3BsOTAwMlVsUnJhZlhoQ0hLZDN1Zi1LR2VFVlV2QldIdnpSVUJmRlRxQVNiVXc4SG43YWstNFRlQ1F3b1dDX1phQXpfcUVfYmZhNGlFSG9tTkFaYjlvQ2IyeEFRbUJyZGl3UThGdVI5eDdGTXc?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -311,26 +331,6 @@
       "source": "Dell'Oro Group",
       "published_at": "2026-12-08T20:30:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzBkV0ZBVHlsUUJEMkJRYzdkT1o2RzM0Rk44dzg5d0lyQ1FwOWxaVmRjVlJVNGFtbm5mVHZjNXF2TWUxV2ZKdDJXa0llQTVTVGNLM0xjMFVhb0JpWFhiMlFtRDJJUjZvN0lOTVFmLWRsY3lLbUtEVDFLb3BpQnhKOGNlcThldld2?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Data Center Liquid Cooling Market to Approach $30 Billion by 2030 as AI Infrastructure Scales, According to Dell'Oro Group - PR Newswire",
-      "summary": "Data Center Liquid Cooling Market to Approach $30 Billion by 2030 as AI Infrastructure Scales, According to Dell'Oro Group PR Newswire",
-      "source": "PR Newswire",
-      "published_at": "2026-12-08T20:30:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRFdkZ0RLT0JoWFc4ZTNScUdZVmxtMktOMEUzbTJNRFNUc1kwRkVmdE4zaDByY0JaT0g1OFIydWVfRGpRRkhOSWVZVE9tSE9MOUJoOElzUmJoMXJ5Q3JGZHhEWlJCZm0tZXVWZEhfNWlhRVhMZjZ4bDJjd1VDblpBb01ueXBmcDdtbzk0OWNHZUZPXzhkaVRBWlBjZzBDREtYVHdoZHpOd2pvN0FLU2RPX3RQaFRqeXMyYWJla2tQRjlsRWc3LUJhQ3RBbjF5Y2FOUVdnLUs5bFg4bjMzZkFMb0NDZlgyZlRRemRaa2hWSGhNOWMweU5rcnpZamZwT0JxZ280S0pn?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? - ARC Advisory",
-      "summary": "SpaceX’s Million-Satellite AI Vision: Is the Next Data Center Supply Chain in Orbit? ARC Advisory",
-      "source": "ARC Advisory",
-      "published_at": "2026-12-08T20:00:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWpxc0EzSnYweERYOFhKZ2lXeWZTQVlXTjltRFBTek53OXc0Y3lRRFNQVjNrWXdzalVXN1Rzc1Zvd0tKaVM4MG1ESkRRVzFZanVZdkVncHFjNERqUWdpR29YMEhjSmxHenJxTmRIb0E2UnZLNGc3UGRnbnIxNFNhWTk5OWNnTVhJNldJWFRId19GbFNLTmJHYkdEc1UzZlZm?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
