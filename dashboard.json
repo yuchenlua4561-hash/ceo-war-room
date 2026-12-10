@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-10T02:48:06+08:00",
+  "intel_updated_at": "2026-12-10T15:56:09+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -107,16 +107,16 @@
     },
     "brent": {
       "name": "Brent 近月",
-      "value": 96.74,
-      "previous": 100.03,
-      "change": -3.29,
-      "change_pct": -3.289,
+      "value": 95.93,
+      "previous": 96.74,
+      "change": -0.81,
+      "change_pct": -0.8373,
       "decimals": 2,
       "currency": "USD",
       "unit": "每桶",
       "source": "經濟部能源署油價資訊管理與分析系統",
       "source_url": "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "price_type": "close",
       "price_label": "最近日價"
     },
@@ -245,6 +245,36 @@
   ],
   "news": [
     {
+      "category": "液冷散熱",
+      "headline": "From tractor radiators to data center cooling! Samsung aims to transform century-old temperature control manufacturer Modine (MOD.US), investing $14.5 billion to bet on AI liquid cooling. - Moomoo",
+      "summary": "From tractor radiators to data center cooling! Samsung aims to transform century-old temperature control manufacturer Modine (MOD.US), investing $14.5 billion to bet on AI liquid cooling. Moomoo",
+      "source": "Moomoo",
+      "published_at": "2026-12-10T15:31:06+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa19Hczhhakg0UXowQ2xWSU9nZjlGbGJvWHp5MEp0WDRCOHNMdkd3YUpSZUtOaGYxRVNzS1QzZHhtS0xtY1JiTmZVQ1lPaUc5eVNkalQ4N0ZuR1lvVUlZX1JETGo0MVhwQ3JpNVZXb2duUllTY2w3dkxLVnEzbC1jclVtcWN1VWtja1paN2FFRjY1RkhxT09vSTM1cnB2ZEpHM2ZkcFhZV2Y?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Maymust Signs MOU with LG Electronics to Collaborate on Integrated Liquid-Cooling Solutions for AI Data Centers - 아시아경제",
+      "summary": "Maymust Signs MOU with LG Electronics to Collaborate on Integrated Liquid-Cooling Solutions for AI Data Centers 아시아경제",
+      "source": "아시아경제",
+      "published_at": "2026-12-10T07:16:15+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZnZXcGkxdnJvVEJqN3ZtZUtZcGhpdEhDNDUteU9YRzNaX0dfSkc1cHFTV0lvNHlVeUFCOXl0NlFneVZBaWh3RlRld3o2QUJOZ255OENnbFBsNWdtWDJqajBSSzQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Samsung and the Industrialization of AI Data Center Cooling - Data Center Frontier",
+      "summary": "Samsung and the Industrialization of AI Data Center Cooling Data Center Frontier",
+      "source": "Data Center Frontier",
+      "published_at": "2026-12-10T05:38:58+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWVYVTEzZDJMZzN6M0piOTJwWkFMbE05elJXSTAwOXlOMnpIOWtsSEp5cWJaVTlkX3hyYTNidkk2d2JqbVFjaEV5VlFwV3JUQVIzUFNvUklpeE9rLTFFVFBOZUlKNDZwbHl5QXZKTmExMWs2SkxJYzIwV0Z3dkdFcWxLYzBheGpBT0J6dUlwVm5zREE2Y2FENDhTV3JENXZudU9Ha0pBZ1J6NTNrdzlOdWJVN1RzcHdwZ1Q4?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "資料中心",
       "headline": "Samsung bets $14.5 billion on AI data center cooling with Modexus acquisition - The American Bazaar",
       "summary": "Samsung bets $14.5 billion on AI data center cooling with Modexus acquisition The American Bazaar",
@@ -326,41 +356,11 @@
     },
     {
       "category": "資料中心",
-      "headline": "Samsung to acquire data center cooling system firm Modexus in largest deal - The Korea Times",
-      "summary": "Samsung to acquire data center cooling system firm Modexus in largest deal The Korea Times",
-      "source": "The Korea Times",
-      "published_at": "2026-12-09T08:42:05+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUtud0xDU0h0OXBTdTdic0xWYnUtbzNEcUFYcmRNV0pJRkFpanJxYlZqMTJ3aDFhUmJtRFJWa2xpZ2lHNklEaFQ4TlFva0tPZWhPY1lhd2ZScTdxa2I5cEg5a19nMGdSdzByVmw3c1pyaFNJSTRSczQ2OW1sME1hUXlJYTFMY1NXOUhhQTJqVjl5RVVuQ3FEUHQ2LWJxOXIzdzBfZ3l6dDhJSGNjTTJQakI4RWR4Z3NQSE1qb0pnLVpJVUwyb0ZZRkppOXVnd2Z60gHQAUFVX3lxTFAtS253TENTSHQ5cFN1N2JzTFZidS1vM0RxQVhyZE1XSklGQWlqcnFiVmoxMndoMWFSYm1EUlZrbGlnaUc2SURoVDhOUW9rS09laE9jWWF3ZlJxN3FrYjlwSDlrX2cwZ1J3MHJWbDdzWnJoU0lJNFJzNDY5bWwwTWFReUlhMUxjU1c5SGFBMmpWOXlFVW5DcURQdDYtYnE5cjN3MF9neXp0OElIY2NNMlBqQjhFZHhnc1BITWpvSmctWklVTDJvRllGSmk5dWd3Zno?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Samsung Bets $14.5 Billion on AI Data Center Cooling Expansion Plans - Asia Business Outlook",
-      "summary": "Samsung Bets $14.5 Billion on AI Data Center Cooling Expansion Plans Asia Business Outlook",
-      "source": "Asia Business Outlook",
-      "published_at": "2026-12-09T08:01:40+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkVuaE56TGNaVFRQM09iREZPUm84NXkwenc3ZktsT09zX2syb25HN0Y0Z19EMG14Skl5bEZJTDFXN1lzeUNocVJhUXRvYS1qYU1qMDVFNEhxMzFOaHVWUUxXRm5lMVdNY09jMUJieTJncnc0bnpyRXI0djRrRmZ6bWpPMnRTOG9SaFVZNGw5Y0xoQW0xa0VHandmb1hMbjZtMzFlVXdwanE5WENTNnEzMVdrOFVmZlVRVjA5UlpQenY?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth - samsung.com",
-      "summary": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth samsung.com",
-      "source": "samsung.com",
-      "published_at": "2026-12-09T07:10:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY1J1RGlqblN4c3dfQUJ2YjhVZ3JTZGlYWkEwclUzcC1KSFJ5R2lrUUFfbDh1bGdBTFRHSElzOU5Gc041TzNGM0dNV0x6N01LdV9BYk1DTnh4N0tva21VWWJoZEFMZHpyNTJXQzE5QXpsd1ZKTjRnZjluSlpFclp5eWRSTEpFVHpWQ0YzWnhYdEgwVEt1d2NkaHF4aTlEV2t2ZVRuQnRkQXlvUDJ1MUFCWEdvY21hMUdRS0xCV0dxUlBYQWgzTkc5RVBWQ1hQck9tM29RbGFJdlg?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "TrendForce Forecasts AI Chip Shipments to Stay Strong in 2027, Liquid Cooling Penetration Seen Topping 60%, Data Center Energy Storage Batteries to Surge 114% - BigGo Finance",
-      "summary": "TrendForce Forecasts AI Chip Shipments to Stay Strong in 2027, Liquid Cooling Penetration Seen Topping 60%, Data Center Energy Storage Batteries to Surge 114% BigGo Finance",
-      "source": "BigGo Finance",
-      "published_at": "2026-12-09T05:58:20+08:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wd3BsOTAwMlVsUnJhZlhoQ0hLZDN1Zi1LR2VFVlV2QldIdnpSVUJmRlRxQVNiVXc4SG43YWstNFRlQ1F3b1dDX1phQXpfcUVfYmZhNGlFSG9tTkFaYjlvQ2IyeEFRbUJyZGl3UThGdVI5eDdGTXc?oc=5",
+      "headline": "The Next-Gen Answer: Containerized AI Data Center, a New Option for AI Infrastructure - ACROFAN USA",
+      "summary": "The Next-Gen Answer: Containerized AI Data Center, a New Option for AI Infrastructure ACROFAN USA",
+      "source": "ACROFAN USA",
+      "published_at": "2026-12-09T09:21:09+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wRTQyUERFLWRnTzd3YUlPS1I1VFVfRXVrNTJsOGRGZ0dsOFQwSkd1VFFkZkNZTXp2a09ZVW04LWFPTTBHalBnLU90SVhDQTRwblN2a3RHVlFYbnZG?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
