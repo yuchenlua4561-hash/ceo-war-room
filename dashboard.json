@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-11T09:25:19+08:00",
+  "intel_updated_at": "2026-12-12T01:03:47+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -122,31 +122,31 @@
     },
     "copper_3m": {
       "name": "LME Copper 3M",
-      "value": 12265.0,
-      "previous": 12160.0,
-      "change": 105.0,
-      "change_pct": 0.8635,
+      "value": 12291.0,
+      "previous": 12265.0,
+      "change": 26.0,
+      "change_pct": 0.212,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=co",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "price_type": "close",
       "price_label": "3M現貨最高"
     },
     "aluminium_3m": {
       "name": "LME Aluminium 3M",
-      "value": 2811.0,
-      "previous": 2814.0,
-      "change": -3.0,
-      "change_pct": -0.1066,
+      "value": 2812.0,
+      "previous": 2811.0,
+      "change": 1.0,
+      "change_pct": 0.0356,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=al",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "price_type": "close",
       "price_label": "3M現貨最高"
     }
@@ -246,6 +246,46 @@
   "news": [
     {
       "category": "資料中心",
+      "headline": "Sea to invest $930M in 40MW AI data center in Singapore - TNGlobal",
+      "summary": "Sea to invest $930M in 40MW AI data center in Singapore TNGlobal",
+      "source": "TNGlobal",
+      "published_at": "2026-12-11T18:36:45+08:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdkVmeUhFaXpSS0Uza25DOXYwZHBZRkNsN1JOSHNFRS1RaloyRW9BcHBTWkFoU3hxVjVtTGZEdHVzakNVc0JDd1FUckR3VlBDLVdjZmlkZ2UyWFF5bzZRU1RmYXFMbHdBY0pwa19lQXVpaWtmRHVZOHpjekJMX1RhZDVKNGozcFQ4bzlPc1ljalZmcFF3?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Barb Connector Adaptors Market To 2035: AI Data Center Liquid Cooling Supports 8-11% CAGR - News and Statistics - IndexBox",
+      "summary": "Barb Connector Adaptors Market To 2035: AI Data Center Liquid Cooling Supports 8-11% CAGR - News and Statistics IndexBox",
+      "source": "IndexBox",
+      "published_at": "2026-12-11T18:36:08+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWjdRbzNXZnQ2NXF3dV9DRnFpSnNKNTNzZjRGdGllNDh6c044TlZQRFpwd2VyVTZXcTQtSkVOU09KalBETzcwakN5SVh3UmdWWFRQU01yMldUTjRKUUZVTzBxb29WZDc0TDJGVklqclVnNGh2M29VUmhyTWxobG5oOVVKdVp5TDJGMmlKeDhEZFlpMW4yRkZ1NFU3TlFJa3RrTUdlNTd5RlBoc0FvNDgwdDczd0VfQTdKM0tZSm9JZVBEQmNraldQVFphLU82YmMwenc?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "South Korea's Big Three Shipbuilders Race to Commercialize Floating Data Centers as AI Investment Surges - iMarine",
+      "summary": "South Korea's Big Three Shipbuilders Race to Commercialize Floating Data Centers as AI Investment Surges iMarine",
+      "source": "iMarine",
+      "published_at": "2026-12-11T16:53:43+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MT3p2d0g3bnFkZ2lob1A2Ul9KMW00WTQ4SGdsbEl4YS1xLXR0ekROMTNQcWhDQ3EtRFBfWEF0UjdodkVsdFgwRmg5NHluT3c?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Sea Ltd. plans 40 MW AI data center in Singapore - ET Datacenters",
+      "summary": "Sea Ltd. plans 40 MW AI data center in Singapore ET Datacenters",
+      "source": "ET Datacenters",
+      "published_at": "2026-12-11T15:30:34+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa0w3dUNRczBKWUlSNDhOZmZUZy0tc0FZMEJFb2hUcmgwZHFvS3RJcjJGTWdfalVJN3lnUDdLVUk3YVRSSlRTb3R5ZFd2TXpxemNnb0lkMGRDRFcyNmxMUE40czdMbTFNUGlkbElIOTNzT3YwRTJ5YzJRVmRTcGc0UXk2Wl9LS09GbDhmc2JsNnFOTzdtd2JPY3Q2dXZlZjJmTzRwVlRxWWlYdEtRSlhUTFVzOVQ3SlFFdjJDSnpkSUJqUE5kNkJLTElfR3Z6bm0yUnlKZzFXZERVc1VVWGfSAd4BQVVfeXFMTmtMN3VDUXMwSllJUjQ4TmZmVGctLXNBWTBCRW9oVHJoMGRxb0t0SXIyRk1nX2pVSTd5Z1A3S1VJN2FUUkpUU290eWRXdk16cXpjZ29JZDBkQ0RXMjZsTFBONHM3TG0xTVBpZGxJSDkzc092MEUyeWMyUVZkU3BnNFF5NlpfS0tPRmw4ZnNibDZxTk83bXdiT2N0NnV2ZWYyZk80cFZUcVlpWHRLUUpYVExVczlUN0pRRXYyQ0p6ZElCalBOZDZCS0xJX0d2em5tMlJ5SmcxV2REVXNVVVhn?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders - TIKR.com",
       "summary": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders TIKR.com",
       "source": "TIKR.com",
@@ -266,11 +306,31 @@
     },
     {
       "category": "資料中心",
+      "headline": "ERCOT Data Center Audit: 67% Have No Customer Yet - explainx.ai",
+      "summary": "ERCOT Data Center Audit: 67% Have No Customer Yet explainx.ai",
+      "source": "explainx.ai",
+      "published_at": "2026-12-11T08:00:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUTl4Z1kyRkhYZDU4aEpJMTVZangwemxrR0xUUEtPOE10U2Q3UUdNOTlfQTBxaTdLLUs1OW8yVHZEYnU3RW02eGNoU2lGMF9WRXM2Z0NJMHhla21rajI0RHVIb3VLM0VFeTV3YW5XYnFHU2w2dW5KV2s5dl9pTjhRb2FjdVVxdTBmTkdhZ19YRQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "ZutaCore expands Series C to $125 million as AI data centers face cooling constraints - CTech",
       "summary": "ZutaCore expands Series C to $125 million as AI data centers face cooling constraints CTech",
       "source": "CTech",
       "published_at": "2026-12-10T20:14:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5djNqamZleXJDR3ZyNk1MWTVHUVpJTHZNMDZmZXdZbUFFZ09PU1JXRzJLOGFzdzJhRVhUZ0VlZGhNRGQ2UXZ1RzBvbVpmY1NQTDhpcHdyMV9zbHFVRTJvbm1Nb2xmMTg?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Samsung buys Modexus for $14.5 billion in a major bet on AI data center cooling - Capmad",
+      "summary": "Samsung buys Modexus for $14.5 billion in a major bet on AI data center cooling Capmad",
+      "source": "Capmad",
+      "published_at": "2026-12-10T18:19:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON3l2Zno1ZUc0NGk0S0daQkJnRGIxVTZRdGlBbkZLUnB6ZnFxNXpfRUdRZ2x3ZjBudWVLZWlxT0VBd25oNWEwMnU2ZGFJcEhHdkVueGUtYVFJV3A2b29FbTVCZEFxMVNlRTJxMktmeVJ5ZjVUUXlHb19fcVFlWlFxeURUWUxKQjAzRk1SN0FjcThnandNbHViUU5RVDM4dDI1VG1OcmgtYVY?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -301,66 +361,6 @@
       "source": "Sixteen:Nine",
       "published_at": "2026-12-10T12:53:47+08:00",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdHJKeGJGaUZaODRkVEJsVjZnMUl3QjhnLUxLYk1tcGJZMHpJa2RVUW1UREZaQU1HNnEwTFFrVEo0eW9WUXp5ekJ5bkRmRTEycENZS0pNN1dDUWtFX1hCamVGTDZOWFo4aDU2SjdVdV9fX2oyMFlHZGRQREdUS0gyR2VfQWtneFdfTUoxMlBIWQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Maymust Signs MOU with LG Electronics to Collaborate on Integrated Liquid-Cooling Solutions for AI Data Centers - 아시아경제",
-      "summary": "Maymust Signs MOU with LG Electronics to Collaborate on Integrated Liquid-Cooling Solutions for AI Data Centers 아시아경제",
-      "source": "아시아경제",
-      "published_at": "2026-12-10T07:16:15+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZnZXcGkxdnJvVEJqN3ZtZUtZcGhpdEhDNDUteU9YRzNaX0dfSkc1cHFTV0lvNHlVeUFCOXl0NlFneVZBaWh3RlRld3o2QUJOZ255OENnbFBsNWdtWDJqajBSSzQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Samsung and the Industrialization of AI Data Center Cooling - Data Center Frontier",
-      "summary": "Samsung and the Industrialization of AI Data Center Cooling Data Center Frontier",
-      "source": "Data Center Frontier",
-      "published_at": "2026-12-10T05:38:58+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWVYVTEzZDJMZzN6M0piOTJwWkFMbE05elJXSTAwOXlOMnpIOWtsSEp5cWJaVTlkX3hyYTNidkk2d2JqbVFjaEV5VlFwV3JUQVIzUFNvUklpeE9rLTFFVFBOZUlKNDZwbHl5QXZKTmExMWs2SkxJYzIwV0Z3dkdFcWxLYzBheGpBT0J6dUlwVm5zREE2Y2FENDhTV3JENXZudU9Ha0pBZ1J6NTNrdzlOdWJVN1RzcHdwZ1Q4?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Samsung bets $14.5 billion on AI data center cooling with Modexus acquisition - The American Bazaar",
-      "summary": "Samsung bets $14.5 billion on AI data center cooling with Modexus acquisition The American Bazaar",
-      "source": "The American Bazaar",
-      "published_at": "2026-12-10T01:34:33+08:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmZkXzJWY3lQYW01REFqSUhIbDg5RHdLcXJpSXRoS2lfOVhYUEIzRXBmVXhGQjJJQjVqem5Od3lVSFlSQlYwRVRMd0l5MzFHWDd3akdkTnkxYTZveHg3T1FLLWpEZndjUG1sQ2VJQ1lGOXppTkxrWWhvVTlOTHhDY3FwOFI3MXZ0R3FBTUQ4MllqT29ZVUhkMV9vUElwanZaSmIxZWd3?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Samsung buys Modexus for $14.5 billion in a bet on data center cooling - Pasquale Pillitteri",
-      "summary": "Samsung buys Modexus for $14.5 billion in a bet on data center cooling Pasquale Pillitteri",
-      "source": "Pasquale Pillitteri",
-      "published_at": "2026-12-09T21:36:46+08:00",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWFna1ZnSHpLOE5hdVhkbFZZSE9mVnVOeV9FS3pwdDB1b1BHaWR0bVJELWMyeDRaSUtuelo4UzBMTkc1WWFyaDgzZURBX2Y1dEpYeTItalJEYlZnM3JaZWJPdE53RGR4cE1CS1NqTlhMcF90anJCc1J3VFVibV9QVnBnSGRzSS05NkZ5aA?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Major South Korean Conglomerates Race to Build AI Data Center Value Chains - Businesskorea",
-      "summary": "Major South Korean Conglomerates Race to Build AI Data Center Value Chains Businesskorea",
-      "source": "Businesskorea",
-      "published_at": "2026-12-09T19:51:23+08:00",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3OFNxTERWaW1tdENlTDY3RlVsRUZ1anFNamRuNFpoaEQ1TGFZSWR2dS1SZlRteHBNT01rYVhXR0p4RVUzdU5Uejcydk93eHFVcGpSeW9kY3I0aE9KVHRBVDFQUmd0VF80UG9FRHJOUURPaUR5?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Samsung to buy Modexus Solutions for $14.5 billion in AI data center push - Tech Xplore",
-      "summary": "Samsung to buy Modexus Solutions for $14.5 billion in AI data center push Tech Xplore",
-      "source": "Tech Xplore",
-      "published_at": "2026-12-09T17:40:01+08:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRThtc2swZlVoWnkxbGVTUTNQQVJ4V1RabDY1Sm1FWURtajl1UGJhQllZalhLVXR0VnNscm1nMF82ZjBoNktiVHBlRHJPVE9oV0xGQjR2d1dabGhUek8yZmNQcnY5WkhpemNLMkVuMmM3anlXdXRVVHFQNW5vVVQwUXE5LU4?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
