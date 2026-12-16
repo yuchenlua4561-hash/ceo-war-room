@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T00:03:00+08:00",
+  "updated_at": "2026-12-16T15:32:00+08:00",
   "market_status": {
     "state": "ok",
     "updated_sources": 5,
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-16T00:03:48+08:00",
+  "intel_updated_at": "2026-12-16T15:40:33+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -15,7 +15,7 @@
   },
   "ceo_summary": {
     "stance": "公開資料監控",
-    "headline": "台銀匯率與黃金已更新至 2026/12/16 00:03；Brent 與 LME 3M 已接入公開日價來源。",
+    "headline": "台銀匯率與黃金已更新至 2026/12/16 15:32；Brent 與 LME 3M 已接入公開日價來源。",
     "action": "AI Cooling 情報與台銀牌告採分流更新；市場決策請以各卡片標示的來源時間為準。"
   },
   "risk": {
@@ -44,7 +44,7 @@
   "markets": {
     "usd_twd": {
       "name": "USD / TWD 即期賣出",
-      "value": 33.185,
+      "value": 33.155,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -53,13 +53,13 @@
       "unit": "每 1 USD",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-16 00:03 GMT+8",
+      "as_of": "2026-12-16 15:32 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "jpy_twd": {
       "name": "JPY / TWD 即期賣出",
-      "value": 0.2071,
+      "value": 0.2063,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -68,13 +68,13 @@
       "unit": "每 1 JPY",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-16 00:03 GMT+8",
+      "as_of": "2026-12-16 15:32 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "eur_twd": {
       "name": "EUR / TWD 即期賣出",
-      "value": 35.895,
+      "value": 35.76,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -83,13 +83,13 @@
       "unit": "每 1 EUR",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-16 00:03 GMT+8",
+      "as_of": "2026-12-16 15:32 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "gold_twd": {
       "name": "新臺幣黃金牌價",
-      "value": 3958.0,
+      "value": 3936.0,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -98,52 +98,52 @@
       "unit": "每公克賣出",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/gold?Lang=zh-TW",
-      "as_of": "2026-12-15 19:48 GMT+8",
+      "as_of": "2026-12-16 15:24 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "brent": {
       "name": "Brent 近月",
-      "value": 86.08,
-      "previous": 84.04,
-      "change": 2.04,
-      "change_pct": 2.4274,
+      "value": 83.47,
+      "previous": 86.08,
+      "change": -2.61,
+      "change_pct": -3.0321,
       "decimals": 2,
       "currency": "USD",
       "unit": "每桶",
       "source": "經濟部能源署油價資訊管理與分析系統",
       "source_url": "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "price_type": "close",
       "price_label": "最近日價"
     },
     "copper_3m": {
       "name": "LME Copper 3M",
-      "value": 11758.0,
-      "previous": 12055.5,
-      "change": -297.5,
-      "change_pct": -2.4678,
+      "value": 11580.0,
+      "previous": 11758.0,
+      "change": -178.0,
+      "change_pct": -1.5139,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=co",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "price_type": "close",
       "price_label": "3M現貨最高"
     },
     "aluminium_3m": {
       "name": "LME Aluminium 3M",
-      "value": 2714.5,
-      "previous": 2757.0,
-      "change": -42.5,
-      "change_pct": -1.5415,
+      "value": 2669.0,
+      "previous": 2714.5,
+      "change": -45.5,
+      "change_pct": -1.6762,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=al",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "price_type": "close",
       "price_label": "3M現貨最高"
     }
@@ -227,10 +227,10 @@
     },
     {
       "company": "nVent",
-      "product": "液冷散熱",
-      "move": "Vertiv, Schneider Electric, nVent, CoolIT Systems and Boyd Lead the Data Center Liquid Cooling Market as It Heads to USD 25.80 Billion by 2035 - Yahoo Finance",
-      "implication": "公開情報更新於 2026-12-03T00:00:00+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY2p2MFZVbmVOeU5vbzhVUmFoTE9pRG1sc09rTWM3eHp5VFBMekdjdkpXSTFhdy1hc0pzQXVqOE9XYURtOVVmemVUd2k5TUt2NUFHS2hwWm5qek5ESkF3cWNpLUxpZGNabk9PRHVNanJEb1QzNFdfUVVaWTh2S3FoYkw0UVI5aGljdXRnLUUzcjFzeUVqcWVIU2RxQndicTlx?oc=5"
+      "product": "資料中心",
+      "move": "DCD Studio: How AI is changing what works in data center cooling, with Matt Archibald, nVent - Data Center Dynamics",
+      "implication": "公開情報更新於 2026-12-16T06:06:31+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPNWZoSHlJSkM0YV9ual9XaF9PMThuTW5tWWtMX3F3Y0gyRkJ4NnFwenJvNnlMMjViWjk5VlM1dlFUenM5Nk02NmFCYzJfQll2dTQ2NlJJQTkzbTVEak84LVVTQWhPXzFMdTdybWtlWnJTMzFLZHZoazZMYkdKdnRZbHRJYUF5NjY4SzFldko0ZG55aFBnLUdrRjRFcW1XUktKUldYX3RiZ1M5MW1YMXdNR254U3hlSnc3bUVnMDNaUHJ4Rzd6T3ZMWFRGTFYxSi1mWFU4ZW1GMlFka3ZsZHUwb3NrczI0Q254OW5uNTd2bkUtQ2otaXRRTUZJNmg2aGZ2dVpmVmJQeWk5WVZfWW9sSkdRdW9wM1I1cUUweVhmWQ?oc=5"
     },
     {
       "company": "Johnson Controls",
@@ -241,6 +241,96 @@
     }
   ],
   "news": [
+    {
+      "category": "資料中心",
+      "headline": "Five Reputable Modular Data Center EPC Solution Providers in 2026: Advancing Prefabricated AI Infrastructure Delivery - EIN News",
+      "summary": "Five Reputable Modular Data Center EPC Solution Providers in 2026: Advancing Prefabricated AI Infrastructure Delivery EIN News",
+      "source": "EIN News",
+      "published_at": "2026-12-16T15:01:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOW12cXh5N1IzeWU1a09WSC0xTVY2NDY5ZElxbVNZcTdTTWEzSkdTZGxpNmRycHdHbE14bE1kVnBBZzZucTdfcXh4U0Y3QVdiTUFJeXdRakIwNjdVTFVWTms2eUhuYXBnS0lsckRZMktONkpZYmJpMWNRUFlVQlJqWjE1S2h0UWpEYW1Uc0gyMS1KeXBldjBRRmVDRGhteTZ4a3JRS2t1YUhJaHU5RFp2NlU1YVNCN2tVcjlma3lYZTBvLVlQSy1yVHpSUEhPNDVWX0VrT3VPR2pwSE1OcmJfTXZrS3ZEbVRBckFkdEE0Zw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Data Center Cooling Solutions Market to Reach USD 49.84 Billion - openPR.com",
+      "summary": "Data Center Cooling Solutions Market to Reach USD 49.84 Billion openPR.com",
+      "source": "openPR.com",
+      "published_at": "2026-12-16T14:32:40+08:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaEtaYTc5NDlQYlV5V19GeEtGS2lyT1RwQ0k0RmtMMkhqQTJLdUpBTVYxVkVndVBXa2dwM3NpVnNCYUNVRTE1dzQ1QkJaUkRxSnkzNWVWekZyMV9XVjZDUWc4b0c3N2pwN0JfRzJVVTVpQ1JNaVViR2hLbW5qMkh0X0N0dGdVbUZKZGtuNkVua3lXbXN2RldScmN4cmVsSTFr?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "ADB invests $27 million in Laguna plant for AI data center cooling components - Newsbytes.PH",
+      "summary": "ADB invests $27 million in Laguna plant for AI data center cooling components Newsbytes.PH",
+      "source": "Newsbytes.PH",
+      "published_at": "2026-12-16T09:49:38+08:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2VWRzJwY1luUjlvcGZPTzJXOEN4VHg0ajJuYUN4STlxWUxpSzM5T0pTTGJjdGxrLXJ2anBfRE03Mlg4aUh2SDJqbm5OQ3NSTlBmaUZ1R280N1BWZTNaNEJNQlJqc3B1aTV0dmJBSVVybGhSTW5ic1FsUF9tVVFQY1VWV01XNVgtekxMd3o5VjFQeFg0ZEpXT0R6aS1KMDZ5bnFycGxYUTFKemtkc1E?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "T-Global Group Advances Integrated Thermal Management to Strengthen Global Competitiveness - digitimes",
+      "summary": "T-Global Group Advances Integrated Thermal Management to Strengthen Global Competitiveness digitimes",
+      "source": "digitimes",
+      "published_at": "2026-12-16T08:00:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12QVV6eV90U0c5NEdjVjJlMm9RbUpYN0t2TXJpeTJocWEtZk8zaXlXYlJpa0p5TmRXRUFoQzc1SWU1a253X3hOR3FwNVBVTWRsV2NsWV9Sd2VNU0ZoRHdYOTJHbzFYa2p0?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "DCD Studio: How AI is changing what works in data center cooling, with Matt Archibald, nVent - Data Center Dynamics",
+      "summary": "DCD Studio: How AI is changing what works in data center cooling, with Matt Archibald, nVent Data Center Dynamics",
+      "source": "Data Center Dynamics",
+      "published_at": "2026-12-16T06:06:31+08:00",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPNWZoSHlJSkM0YV9ual9XaF9PMThuTW5tWWtMX3F3Y0gyRkJ4NnFwenJvNnlMMjViWjk5VlM1dlFUenM5Nk02NmFCYzJfQll2dTQ2NlJJQTkzbTVEak84LVVTQWhPXzFMdTdybWtlWnJTMzFLZHZoazZMYkdKdnRZbHRJYUF5NjY4SzFldko0ZG55aFBnLUdrRjRFcW1XUktKUldYX3RiZ1M5MW1YMXdNR254U3hlSnc3bUVnMDNaUHJ4Rzd6T3ZMWFRGTFYxSi1mWFU4ZW1GMlFka3ZsZHUwb3NrczI0Q254OW5uNTd2bkUtQ2otaXRRTUZJNmg2aGZ2dVpmVmJQeWk5WVZfWW9sSkdRdW9wM1I1cUUweVhmWQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "ICREA Launches 2027 Data Center Standard, Cybersecurity Rules - Mexico Business News",
+      "summary": "ICREA Launches 2027 Data Center Standard, Cybersecurity Rules Mexico Business News",
+      "source": "Mexico Business News",
+      "published_at": "2026-12-16T06:00:17+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRXljZzB0UXRaT3dBbzh2UjJPblk5Y3NBemdHb2hTbVBCUWprZW1VZkJOZzNNM1hlRHF3aFZPT2x1cnA1Q2VvSGk1YWhDX0I3TUw0a015cFhhODVyRHYzMlN1YzRNYml4b20zNlR3STdnQUt4UC1iVWhEcElrWlh2VWo1dnF2OXhOT2Z6d2xZbzJhdGdUSWpEZHp0M3RhQVN2Y0lFbXF2S29tUQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Data Center Insulation Market to Reach USD 1.50 Billion by 2032, Driven by Hyperscale Construction and Liquid Cooling Demand - StreetInsider",
+      "summary": "Data Center Insulation Market to Reach USD 1.50 Billion by 2032, Driven by Hyperscale Construction and Liquid Cooling Demand StreetInsider",
+      "source": "StreetInsider",
+      "published_at": "2026-12-16T05:53:38+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMEgzOEV4aWZhYUNsSVBCZ2dBMnFjdnhEWUNxY28wMmNzWktYQTJ0WVdVcUFvOGhqMjlvalFIbnVaMlhkUU9ad010RDFoTHd6R19YMGpDU2Nhdl9YdEZTdDllaFNMLUlkeGIxci1KY0ZhQUNoWnQ5RW5ZMzdPSlhaMEpJS3h6anBPazJJTUY3clNaREk5RHZ1TEVsZjQyMHVnVFhGczE4ZURxWnFNZE5wemp2WmpYY1NSUXB3eWswaXFiYWxzV3hkNUhnc3dsa1BnTlcwaFZTaU1GZHp3SHhtQmhDWnJGWnJwTU9iUnYwV08wRm5Yc0c2d2c5Slo3Q09IRGdDZy1fQUV3Zw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "DCD Studio: How liquid cooling reshapes the server chassis, with Alex Cushen, Iceotope - Data Center Dynamics",
+      "summary": "DCD Studio: How liquid cooling reshapes the server chassis, with Alex Cushen, Iceotope Data Center Dynamics",
+      "source": "Data Center Dynamics",
+      "published_at": "2026-12-16T03:57:26+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbTlaWXFHd0Y1cDNHT0JCOFpZVGIwbEk4YmJtai1zQV9qUklpVXJadnItdEhMRk9sQ3REd1dOdnY0QUxaNXBKZHRBVTl2aFEzYWJsXy1zVGozTzV4blQyYUNreXlyTklVazlUbm1wb1ZUS1NhWlozN0NUQnBGNDFncG1pOTFxUnFJVlg4VkZWN3RneVRlVmFZdm1rTmczM0pJVGdqdkRBZG5LM0VTV1RqZGlCYUthTmV4ZDdlazl1T2VRMVdubFVNSkhVLXloUnFJSmVjbHQzZmUwWmhNbUJr?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Specifying an Advanced Liquid Cooling Water Quality Sensor - openPR.com",
+      "summary": "Specifying an Advanced Liquid Cooling Water Quality Sensor openPR.com",
+      "source": "openPR.com",
+      "published_at": "2026-12-16T02:58:54+08:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUJpTzFGaUtnOWhOUmxiT1JDbTQtZ1d0SEFJOGl1aGZBOFZscXk0YXNyYnZ6X1Z4bEs2M2d3NEwtVldTb1hSX0Z1SDROYUR4bjNzQ09kZmVhVms4MHRlNUFEQjdvZXoxQUt2aVIyN1FhQUlzY2RCSGpSX2dtMXZaOElBbzc0Wl9CTTJ3VzJOUkFJeEtQUDcyMGV3?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
     {
       "category": "資料中心",
       "headline": "LG Electronics data center cooling — CEO Highlights AI Tech - The Korea Daily",
@@ -256,7 +346,7 @@
       "headline": "AWS Singapore Data Center Expansion Anchored by 100MW Allocation as Sea Secures 40MW AI Facility - Construction Review",
       "summary": "AWS Singapore Data Center Expansion Anchored by 100MW Allocation as Sea Secures 40MW AI Facility Construction Review",
       "source": "Construction Review",
-      "published_at": "2026-12-15T20:56:15+08:00",
+      "published_at": "2026-12-15T22:29:56+08:00",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNVNrTktPVTlQOFE0Y0RnNjVpUXplX0k2Y2dPQzk3Ri1saFIxeDl3NXhlNk10UzBlaTl5eE40VF9xRDV2aXdKQ0dEYlFPTXV5X2dlWE1OdUpIZHNfS19kbWpKNlZMM0ZlSzl3ZlFsUzBIR05zQUVDUVFUeFAzUXZMQ002Wmp3Y2FWLWw4aWdlbGdIYUxDU0VQSUlmc1YzZFVlWnBKZU9IR1d5eDlxMkpUT0puV2E1NVBXa01tenRaTHZoSk81RGdGT1ZXUEZCTG8?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
@@ -268,96 +358,6 @@
       "source": "EIN News",
       "published_at": "2026-12-15T16:05:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTThaTzR2RXBZSlQ2TWJicTVyMHJIakZpOEJ2Ty03M1JRcVFtbDlTQklnWE14d2RBOE9yMlpiZWM1eE4wVFVmOW1UQWNxM2tHU2ppM1BLblBSMXo5UHZaTGctY0EzZjl2d0lTb3pQVmR4bDhwaE14QmtkeUFDbDJobG0wNHRBVTlGWHh6akpXajN1b0F3TDBvczhyTFdEVnpJeW1xX1ptTXY4NjJzMTJxcWhuN1BPX1VBYkV3NEtGTV90ZWdkVHM5Sk9meDZXR2NkQXBtNUE0ajRtaHNuSWF4TlNXMmtKMTlmOWczUC1sOTZQdw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "LG ELECTRONICS SHARES IDC FINDINGS: AI DATA CENTERS MOVING BEYOND COOLING TO ENERGY OPTIMIZATION - TradingView",
-      "summary": "LG ELECTRONICS SHARES IDC FINDINGS: AI DATA CENTERS MOVING BEYOND COOLING TO ENERGY OPTIMIZATION TradingView",
-      "source": "TradingView",
-      "published_at": "2026-12-15T15:30:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaVZDWE83VjQxM0pPbl9UOUZtZ2ctRGlHM1hPR0tIdXViaDFVZEhvbVgweVREMk9tNWJRV1hKZElCVU1ZRVdjNW14UFVxcV9DXzFOSV93Q2drMWdIWF9Da2xNRktVaHFuZW9XbzFvNkh1ei11ZEZFWHByN25nY2FGX2l3eWVLelNHLXFPU3ppUEp6Vy1zT1dTeUkyZ0RvcmNVOE94RlVyMV9uNTNoYXJqNFJ4OWNwUkNPVzZUYVFXbGU5V0xJeWJMeF9VZjdOd29vTG5qZ0szNkdsT0JDbmNjMzN4ZDlBRy1ybU53TQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Building the liquid cooling business case for Australian data centre operators",
-      "summary": "Author: Mark Deguara, Technology Innovation Leader A colocation operator with room for another row of racks may still be unable to offer the density a tenant needs. A hyperscale campus may secure a grid connection and find that cooling and other facility loads",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-15T13:01:00+08:00",
-      "url": "https://blog.se.com/datacenter/2026/12/15/building-the-liquid-cooling-business-case-for-australian-data-centre-operators/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Thermal boundaries in AI infrastructure - Data Center Dynamics",
-      "summary": "Thermal boundaries in AI infrastructure Data Center Dynamics",
-      "source": "Data Center Dynamics",
-      "published_at": "2026-12-15T01:28:15+08:00",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWszRXIzRFpxSkRiZHVrWURtN0V3RmRSdVNaUXNRMVljYjdhdE5saU1iN2tRNmF0dFRydmd1YkV0RGhiRXNnT2JEekwzWGw0TFFSY1BVYjNMdWdzR0xaNWV5WmVzTDNZQ2FXNWRTc3BrdUM1TkFhQnVLT0xMSkN6cGQtWHJEZm4teGRtbjAzTXg?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Direct-to-Chip Cooling Nozzles Market Forecast to 2035: AI Data Center Demand Drives Growth - News and Statistics - IndexBox",
-      "summary": "Direct-to-Chip Cooling Nozzles Market Forecast to 2035: AI Data Center Demand Drives Growth - News and Statistics IndexBox",
-      "source": "IndexBox",
-      "published_at": "2026-12-15T00:01:07+08:00",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZENYZkpuM3A5U2JpUlVsVm55T1hveGE4V0o0cmpRc1Q4a1RyaFExMlVYN0wxcnRHVHhfbVA0UVRRemVJajdEZ1hGWGpQNTBmNFJBbGpqa1V4VjNWcVR4MDZJT0F3UXk5Qlc2dnFpQjVqakZvNHQxQ2hlenhoNkMtT2tsZkRkX2dNRkVUWlktdUFxaXJTVmo0TVZ1SlhaM3ltbFJiRFJzYks4WGk0X3ZvaU9KdmZGQ2ZpbDRDazRtUlFMUm84aFFZNVFZTTE?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Daesung Hitech Wins Additional 7.7 Billion Won AI Data Center Cooling Equipment Order - 파이낸셜뉴스",
-      "summary": "Daesung Hitech Wins Additional 7.7 Billion Won AI Data Center Cooling Equipment Order 파이낸셜뉴스",
-      "source": "파이낸셜뉴스",
-      "published_at": "2026-12-14T14:14:16+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PZEhMU2JqaVNpRnJ0NUcyeDlfS3U5MkxvaVZlZk1ONVlEd1QyN2JuV05qeEl6WGlEbXlqUHBXaE5qQ3BQSWxMUUVUN05YenB1eG9OcjE2NEQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "ADB backs Engtek's Philippine data center cooling plant - TNGlobal",
-      "summary": "ADB backs Engtek's Philippine data center cooling plant TNGlobal",
-      "source": "TNGlobal",
-      "published_at": "2026-12-14T13:27:47+08:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT3h6ZlJ0bTNFUGFBbjF4cE9vcy1TX21qRUN0LVpvSWwzbFNyTkZZcVR6UUNFclR3M3c4M1pDOVNmX3d2Vk1WQ0hycF8tZ1N3NTZnWWFXVWUycjVIRGlYWU4xdTdIbzBPUXBMMVVFUVBLaXVETTdlYVMxTktmQ05kazFrcTY?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Testing tomorrow before building it",
-      "summary": "How Electrifier Francisco José is helping shape the Data Centers of the Future What if you could test tomorrow before building it? Meet Francisco José R.F, Global Digital Solution Architect and Electrifier, working at the intersection of energy management, aut",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-14T12:07:09+08:00",
-      "url": "https://blog.se.com/life-at-schneider-electric/2026/12/13/future-of-data-centers-digital-twins-ai/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Liquid cooling secures capital - Climate Control News",
-      "summary": "Liquid cooling secures capital Climate Control News",
-      "source": "Climate Control News",
-      "published_at": "2026-12-14T04:40:31+08:00",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbE94Q0VQSlBydEs3QXZWUjBVamJQRUdrbE1xTy1yOHRaNUF6UVB1TmRoY1BvRWk4UjlQdTVvdG9OdGI1a3lkenhYcVpSaEJSRTlkQjk3X0k4SmdzUFpmQk9lRDRnUVI0amRaLURRNEpsZWRBYlJrU1F5WFBSLU84Zi1uZWEzR3F4bURxajlR?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Data Center Cooling Is Now AI’s Biggest Bottleneck | David Tearse｜MTS - finance.biggo.com",
-      "summary": "Data Center Cooling Is Now AI’s Biggest Bottleneck | David Tearse｜MTS finance.biggo.com",
-      "source": "finance.biggo.com",
-      "published_at": "2026-12-13T05:10:08+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zNkhQMTMwLVFNVmF2dFFTWFRrM3E2TjRGWk5aNmoyVEVHVFUzc0I2dko3Y3pqYVZBODRnRjFxUzBuUU9MZE5jU21XMHVhODZlNFVhdUJXdjNxdzQ5Q0Nj?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
