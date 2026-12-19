@@ -1,21 +1,23 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-19T06:11:00+08:00",
+  "updated_at": "2026-12-19T09:25:00+08:00",
   "market_status": {
     "state": "ok",
     "updated_sources": 5,
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-19T06:28:50+08:00",
+  "intel_updated_at": "2026-12-19T09:35:56+08:00",
   "intel_status": {
-    "state": "ok",
+    "state": "partial",
     "collected": 12,
-    "source_failures": []
+    "source_failures": [
+      "CoolIT Systems: HTTPError"
+    ]
   },
   "ceo_summary": {
     "stance": "公開資料監控",
-    "headline": "台銀匯率與黃金已更新至 2026/12/19 06:11；Brent 與 LME 3M 已接入公開日價來源。",
+    "headline": "台銀匯率與黃金已更新至 2026/12/19 09:25；Brent 與 LME 3M 已接入公開日價來源。",
     "action": "AI Cooling 情報與台銀牌告採分流更新；市場決策請以各卡片標示的來源時間為準。"
   },
   "risk": {
@@ -53,7 +55,7 @@
       "unit": "每 1 USD",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-19 06:11 GMT+8",
+      "as_of": "2026-12-19 09:25 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
@@ -68,7 +70,7 @@
       "unit": "每 1 JPY",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-19 06:11 GMT+8",
+      "as_of": "2026-12-19 09:25 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
@@ -83,7 +85,7 @@
       "unit": "每 1 EUR",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-19 06:11 GMT+8",
+      "as_of": "2026-12-19 09:25 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
@@ -104,16 +106,16 @@
     },
     "brent": {
       "name": "Brent 近月",
-      "value": 92.43,
-      "previous": 85.7,
-      "change": 6.73,
-      "change_pct": 7.853,
+      "value": 90.01,
+      "previous": 92.43,
+      "change": -2.42,
+      "change_pct": -2.6182,
       "decimals": 2,
       "currency": "USD",
       "unit": "每桶",
       "source": "經濟部能源署油價資訊管理與分析系統",
       "source_url": "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "price_type": "close",
       "price_label": "最近日價"
     },
@@ -229,8 +231,8 @@
       "company": "nVent",
       "product": "液冷散熱",
       "move": "DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent - Data Center Dynamics",
-      "implication": "公開情報更新於 2026-12-18T16:21:55+08:00；請由來源頁確認產品規格、客戶與量產時程。",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPTkZxRkNBUnl2b3BqRlpaYldMdFVTa1VHaEhPYk9lQ3R4TUFFYXpKbUVBd3VHcHNIWjNzNmJHOGxWNTdiM0E5QU9nNGRESEYwcG43bGx2UDBDWjNPNi1VallTRldPazR5TXh0VGNrZjZwaTNQeTd0UGxRYWJVcFdwY2xzT2hZenRtck5JT21XNmJrYmJTeGpITHRhUkxCSGVRVWRUc1dxZFdzSlg1SHAxaXZsVkdJTWFGS0tFUG4zc1A0OU1PM3ZmS3RzWXFPZFBWeHVsQXJqQkFLZjdlUlZFaXBCUTVoc0J0cU41NGpYVVFQRlZURnIyNE9kZGgtc0FJbjl2bEh5WFlPUlpRb01XUFJ1STdTaDY0cnVVaU0yQQ?oc=5"
+      "implication": "公開情報更新於 2026-12-18T16:15:20+08:00；請由來源頁確認產品規格、客戶與量產時程。",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV211cW1wNmNvcmFTMG9ZNGNLWkhsTHluaV83NTBCb25ENE41SThjTFlSYTdUb2hrZGl4NzRrd18tbnVGQ1ZmUFJua3BuZU85Q2U0TjJLVldPUFUycGJlZ0Y0ZnlEWGpSQ1dudEJHOTl4a1NrcFluN19LejhCcmRTR3R6b29jOHhBVklzY2hRWTNDSE53WXFyblhCWGVFLXRob0FSaC03Z0N0ZFVvc2lRenFqZExxc2xCUTRMR3JjWkp5b0tOWVpSR3M0Q1UzTGlYYnNub01kUEFUZlJ5YXZ1MXlGb1FFR0k?oc=5"
     },
     {
       "company": "Johnson Controls",
@@ -252,12 +254,32 @@
       "data_label": "公開情報"
     },
     {
+      "category": "資料中心",
+      "headline": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio - The Detroit News",
+      "summary": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio The Detroit News",
+      "source": "The Detroit News",
+      "published_at": "2026-12-18T21:17:03+08:00",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ3FqSkNwS0dteWo2TWcta2FnSVh3d01IdFg0eUpXcmJrYXVfQlF6Y1g1NklyaWpQdk1JU1M4ZkRJUmFkSGlRTHRVcGZEQXRQSUJjRjZZWEJ6T1dvUlN2aHJ1ZFAyUHljOER1SThiakRpVVlzeGJfbUFHWjUtbE0tdkJPUENRSkZCaHVBZkV6cjZDMnAtM3pNU3ZjdGtHT25zVFBKSEpBVzdGYnQxd2RoSFhZUVd1RjRJX2VNR0RyNm5pSy1EUW5OVnVvNThQdw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "LG Brazil Addresses Data Center Cooling Challenges as AI Expands - Refindustry",
+      "summary": "LG Brazil Addresses Data Center Cooling Challenges as AI Expands Refindustry",
+      "source": "Refindustry",
+      "published_at": "2026-12-18T20:14:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjd6d21NYk1mbWIzZV9CbTlIdUlIMmFfbDdacnJtRnNnUVVmT0RrNGNldUJFd1RpODNTcXl1TVJveHczLW5rZ1Y0bGh2VXFEOGdwTW96OWFwVERvUkZvLWNidllTNTNTblJtSDRPUFE1Uk1EblBPTWFyT3Y0SHBWZ3lnOFdQZElILTJxWm9UNWEzNHVUTTg4TVZB?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "液冷散熱",
       "headline": "DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent - Data Center Dynamics",
       "summary": "DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent Data Center Dynamics",
       "source": "Data Center Dynamics",
-      "published_at": "2026-12-18T16:21:55+08:00",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPTkZxRkNBUnl2b3BqRlpaYldMdFVTa1VHaEhPYk9lQ3R4TUFFYXpKbUVBd3VHcHNIWjNzNmJHOGxWNTdiM0E5QU9nNGRESEYwcG43bGx2UDBDWjNPNi1VallTRldPazR5TXh0VGNrZjZwaTNQeTd0UGxRYWJVcFdwY2xzT2hZenRtck5JT21XNmJrYmJTeGpITHRhUkxCSGVRVWRUc1dxZFdzSlg1SHAxaXZsVkdJTWFGS0tFUG4zc1A0OU1PM3ZmS3RzWXFPZFBWeHVsQXJqQkFLZjdlUlZFaXBCUTVoc0J0cU41NGpYVVFQRlZURnIyNE9kZGgtc0FJbjl2bEh5WFlPUlpRb01XUFJ1STdTaDY0cnVVaU0yQQ?oc=5",
+      "published_at": "2026-12-18T16:15:20+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV211cW1wNmNvcmFTMG9ZNGNLWkhsTHluaV83NTBCb25ENE41SThjTFlSYTdUb2hrZGl4NzRrd18tbnVGQ1ZmUFJua3BuZU85Q2U0TjJLVldPUFUycGJlZ0Y0ZnlEWGpSQ1dudEJHOTl4a1NrcFluN19LejhCcmRTR3R6b29jOHhBVklzY2hRWTNDSE53WXFyblhCWGVFLXRob0FSaC03Z0N0ZFVvc2lRenFqZExxc2xCUTRMR3JjWkp5b0tOWVpSR3M0Q1UzTGlYYnNub01kUEFUZlJ5YXZ1MXlGb1FFR0k?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -338,26 +360,6 @@
       "source": "매일경제",
       "published_at": "2026-12-17T16:23:32+08:00",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XeTU5NGZwTEIweG8tYUg1UjFrV201Rk1zUDRjdTl0SFNpWXRzdWdPa1J5VURaa0R0eUtReUhzRXNyaHJyUGpnUWpWc29LZWIwZDlR?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "AI Data Center Liquid Cooling Market to Reach US$ 23.23 Billion - openPR.com",
-      "summary": "AI Data Center Liquid Cooling Market to Reach US$ 23.23 Billion openPR.com",
-      "source": "openPR.com",
-      "published_at": "2026-12-17T15:45:11+08:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU3hZODVwaDdwSDBzZDBUcThUNTgzNllsTE56OEtaelpJZ3dPX3dieEEyYXJKMjYySHRrajZlTW16enFhNlYwc3lod2lQa0gydHk3S1JEeU1qUWNuM1NMTlc0czc3WHcyQ29LdmRrOHFlWXhNWVZCZjdjVTc5elZwSkZzV1lkc0gwRjl2c2VVX0VLbUpSQVlVZnBhVVFZdGc?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Autech Carrier Wins 264MW in Domestic Data Center Cooling Orders - 조선일보",
-      "summary": "Autech Carrier Wins 264MW in Domestic Data Center Cooling Orders 조선일보",
-      "source": "조선일보",
-      "published_at": "2026-12-17T12:59:30+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZy15azM1Z092U3JxRkNFRE0weGpZOHZDdGlGcUplaW9kMmtadVJheU5neVZKSW5YUVJxVXo0V2VXV09pUlpkcDFVS1Y2M1oxdzRaYmppWDJQRkU1RklaRFNLNmNjWlFJdkdnX09aMXpvd3VpR052TkxLNDNYRUpoVXlETVo3Y1Jq?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
