@@ -7,7 +7,7 @@
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-19T14:54:38+08:00",
+  "intel_updated_at": "2026-12-19T21:05:05+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -243,11 +243,41 @@
   "news": [
     {
       "category": "資料中心",
+      "headline": "UH Cooling Films: 3x Better Data Center Cooling - shattered.io",
+      "summary": "UH Cooling Films: 3x Better Data Center Cooling shattered.io",
+      "source": "shattered.io",
+      "published_at": "2026-12-19T09:48:12+08:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFFSMHNwQUZydFRUTk4wZi1weHdGdkpBaWhXRGYxNHlBdlEwZWg3aFlPVG9hTGVTV2ZBVXlBTnJiaTJMMXNsaVZTTkhacldnRDlVZ0dxNU8tUU9CdkN2ZVFfeUVIeWRoRnF4RFBXWUlpSURJa1Z3VjQ2Ry1ZMjgxcW1oU1ozRTZVRUFBdGFFRDVsRUtfS1ZNQ1g0bDZNaWJl?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Cisco adds Supermicro liquid cooling to Secure AI Factory - scanx.trade",
+      "summary": "Cisco adds Supermicro liquid cooling to Secure AI Factory scanx.trade",
+      "source": "scanx.trade",
+      "published_at": "2026-12-19T09:14:56+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0ZrZDhpTXNMZjVwY0J2dk9zanlud2kxa19rbkxqOW9IWVNXbGhxS3NrUzY5U2p6TTAtcTAySDJuZUJReW0tX0otY1Z2SHBtc2w4R2xXZXJ4RWRxRlpqbDZ3ek5OVmRCQ0QzR0xDbGo5QWYyUmNZcG8ydVVyZnFfT09xRVp2S1UzS2RBZ0lyYUhZVlVqRGpic0k3ZWxTUUV1SWZyTW1ET0h1MnRoNW5jUEYwVDA3bWhN?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs - ET Datacenters",
       "summary": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs ET Datacenters",
       "source": "ET Datacenters",
       "published_at": "2026-12-18T22:07:46+08:00",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYi1va183dGd5dkVWNU82Q2NIRkVLeV80R3lLWXQtR21YYzMxdkRfWVB2Uy1WN2pBMW9XcGRTZ3BuaEo1dkhVeGhkTXlMRVpDU19rUlQ2cHNXeWJlbkROOWxwSWVJbkhMUVFuX1RDXzZiS3R1RWlQYjNDeF9XbEVVck9MWlE4S1V6ajUtQ010WHVDd1Y1XzZRSWh1aHBzeDN5OXRzWHlQODEwaXFqenVZNnl6aVE4RjdUNnhuWVFjSzB3TXpsMFZDVFRYak5VeFg4bjhPQ2hpa2M1RHVINjFtODVMbnVnOHVLTnZldnBWOUFNMzR1ZVpaS3oyOGRXQXVoeUHSAYcCQVVfeXFMTkhBUmI5M25VSGoySEY0T0Y0ZnBQVWVwVlh6ZVh6OUI1UGRjNGNWYTlRTnJGa3NyWUI2MWFZM3JPT3JmaDN0ZTBfTTFhVm1FaktiZExqWHZ5UlBMWUpjY1cwX2p3VGtTQTl6MmpRWHg3akQwclRkVmliRjl0dUF0dVJOWEJybVNqQ1ctTEVPbU5zRlltT2t0QWJzdmhSbHJoUWxNazlzNS1VNHlyd0FXQlV4OEMzZjN3S091NHVTRlE1SjVEbjk4U3JsR05fZTFvb3BXQ3NXTXpqN2lhZmhXVERHTGJST0NJYjlTdXJ6X1B0UnNIblZkMy04TXFLbGxFNVVkdkFOLTg?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio - Detroit Free Press",
+      "summary": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio Detroit Free Press",
+      "source": "Detroit Free Press",
+      "published_at": "2026-12-18T21:23:03+08:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR1VuS1E4bGZydFNZY1FDS0dLVG1LektxU0l3UGc4azdfMm8zYkpjWXZVZXc2VUNEbDZBZFlVLW9DT2VWYnhqOXR4RTNmdkVCU3NxNG4zV2RYWTlILWpqbEdHZ3JEZjVEampHYmFySmlkb1dzX0ktX0NiQzdQWmlWVDQ5N0VQb1RZcWJud0FvRVRiVlNyRW1rNmZKUzJESU9fWTByY0t4cWxmT0I4UE4xUFhtMDNXQWpxNWFnTW9fQXNYdjN2aGc?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -272,12 +302,12 @@
       "data_label": "公開情報"
     },
     {
-      "category": "資料中心",
-      "headline": "Munters completes expansion of Virginia data center cooling campus - scanx.trade",
-      "summary": "Munters completes expansion of Virginia data center cooling campus scanx.trade",
-      "source": "scanx.trade",
-      "published_at": "2026-12-18T10:31:21+08:00",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHMwV1c3c1dSbEVmWUY3OHhKdGJyRVM4ekRvQkQyUUxUdHhOX2FNNlNvN3Nnei16cElqcTZwZ0kxN3ZzckIxSWxlN25tNmlpMERCc21QNDg5dWUyMDJOTWlRUl9FTjZtTkl0OHl3T1JIQWpXYXpzSzFPMWhrdEZ2UEhTZXdrTDlDbXR5Z1VXSlRNTm9LS1lTZUVSeDF6ZXJfUThYVFRlWlZkOWJwa05BbzU0aHA5SFlvNGR0Zg?oc=5",
+      "category": "液冷散熱",
+      "headline": "AI's next bottleneck is heat and power: why CICC likes liquid cooling for 2027 - investingLive",
+      "summary": "AI's next bottleneck is heat and power: why CICC likes liquid cooling for 2027 investingLive",
+      "source": "investingLive",
+      "published_at": "2026-12-18T09:38:04+08:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRkxOTHZabWpReVZpN3VXVDQxeGRnQmRMQ0tMQm00c0NUUjVneU0tNGhiV1EtcEc0OTlyNlpXMkxIdzUtTWphRGZtX25fTm43M1FOb093U1p3ei1aZWdSSDZQQUpsdEVERnpGTm1oMTNnVnQyaE1lUTMwNkhIYW9MZk15VktXZUlJc2ttemRVVmxrOFE1VTBGaC00Ui1zdDZxcWtQQjhGdm9pamp1bS1WNw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -322,42 +352,12 @@
       "data_label": "公開情報"
     },
     {
-      "category": "冷板／機櫃",
-      "headline": "Cold Plate Market to Reach USD 1.20 Billion by 2035 as ACT Plans - openPR.com",
-      "summary": "Cold Plate Market to Reach USD 1.20 Billion by 2035 as ACT Plans openPR.com",
-      "source": "openPR.com",
-      "published_at": "2026-12-17T20:49:52+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWhFRXpZOFZtcFRKWVgwTGlCOXpaRDF6QTc3R2MyOU44MWtDVjg4TnNIeDltaFdiN2tGUmF1TUdpYnR0Q0NSczgwZ2h2bWxrZFR5RjVPMjhfNzFhb0N4OTUybjJTOWNKMTFPTkxodG1kRzZBQ1VPYXBZcURicnhiNXVaUV9PWXNtLVBTZld2RnJJVFBWNW82Q2dGZVVwMWExU0E?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Waterless Direct-to-Chip Cooling Market to Reach USD 1,701.1 - openPR.com",
-      "summary": "Waterless Direct-to-Chip Cooling Market to Reach USD 1,701.1 openPR.com",
-      "source": "openPR.com",
-      "published_at": "2026-12-17T17:05:55+08:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPalJfSWpuYktOaFFQTktLLWdhUlk0VG9YcVBZa3NjTmRRRXZ1NDd5bjVjUDlEZFl3elVIWEZGWVpVbEQ5U1BvVUVMcUg4OG1GS2c1Vi1LZWhRNFBXQkl1MUd4ajhweFl3Sll1YTFQcDBPNDZNZUdNX0xUSEszZmc2UXRxZ2dQcWF3cHhfc3VKZW8zSDJZeGJFZVdDME8?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
       "category": "資料中心",
-      "headline": "AUTECH Carrier Wins 264 MW in Data Center Cooling Orders This Year - 매일경제",
-      "summary": "AUTECH Carrier Wins 264 MW in Data Center Cooling Orders This Year 매일경제",
-      "source": "매일경제",
-      "published_at": "2026-12-17T16:23:32+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XeTU5NGZwTEIweG8tYUg1UjFrV201Rk1zUDRjdTl0SFNpWXRzdWdPa1J5VURaa0R0eUtReUhzRXNyaHJyUGpnUWpWc29LZWIwZDlR?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "AI Data Center Liquid Cooling Market to Reach US$ 23.23 Billion - openPR.com",
-      "summary": "AI Data Center Liquid Cooling Market to Reach US$ 23.23 Billion openPR.com",
-      "source": "openPR.com",
-      "published_at": "2026-12-17T15:45:11+08:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU3hZODVwaDdwSDBzZDBUcThUNTgzNllsTE56OEtaelpJZ3dPX3dieEEyYXJKMjYySHRrajZlTW16enFhNlYwc3lod2lQa0gydHk3S1JEeU1qUWNuM1NMTlc0czc3WHcyQ29LdmRrOHFlWXhNWVZCZjdjVTc5elZwSkZzV1lkc0gwRjl2c2VVX0VLbUpSQVlVZnBhVVFZdGc?oc=5",
+      "headline": "TensorWave’s 457 MW OpenAI Deal: Building the AMD AI Factory - Data Center Frontier",
+      "summary": "TensorWave’s 457 MW OpenAI Deal: Building the AMD AI Factory Data Center Frontier",
+      "source": "Data Center Frontier",
+      "published_at": "2026-12-17T21:19:29+08:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY1kxVndJTXctckUyMVNiWXhJcWQ2SUdKQ21qY3hRcWQyQ3JYa3E5X1ptV2JhMDFWV0FJNWVpb2ZoYXpZMmRFN0RMeGo5d3ZGNFYyaVRwdnVMbm5Bdm8ydWF1VUl5bmpVdGlzX1pua1N6Y0dETFRrM2p4WkY2NzJmX2s5d1BYSTVMbXJFSC1iQmZWTEZfd0U0X3EzbjYzSzZpMDdSWk9ZeVpWZmdtLTNWanA0UU9DVVFRaThSdGhFY3ZTaENyZnc?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
