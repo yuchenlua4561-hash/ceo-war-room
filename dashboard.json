@@ -7,7 +7,7 @@
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-20T01:33:42+08:00",
+  "intel_updated_at": "2026-12-20T04:28:50+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -243,6 +243,16 @@
   "news": [
     {
       "category": "資料中心",
+      "headline": "LG Electronics Shares IDC IDC Findings: AI Data Centers Moving Beyond Cooling to Energy Optimization - Supply House Times",
+      "summary": "LG Electronics Shares IDC IDC Findings: AI Data Centers Moving Beyond Cooling to Energy Optimization Supply House Times",
+      "source": "Supply House Times",
+      "published_at": "2026-12-19T20:00:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbmtmMGYwck10d3ZjTVRMZml2UWVUYnRHQzlteDc4QXdTNWNKQ0h2TUFwR3N2TUt1WF8zc0dGQzlLUkNsSndTNmtQR2l4NE9wRjdUR0pRZjJsVmVwU2szcWZnNlZSYTlYbzBwN2pRdkdQTnhOeTRpd3R5UjBDZEFvd2V6aWFOSk5NVE9abWlydVppckJSUEswOFVSVG5qTnRsVGdkNnZCRE00eHJuOVlaWlpWN2VnTTVFMzVHaHNYOWNiLWVzR0hqZ2RBaXQzd2VPNWlhYW1Maw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "UH Cooling Films: 3x Better Data Center Cooling - shattered.io",
       "summary": "UH Cooling Films: 3x Better Data Center Cooling shattered.io",
       "source": "shattered.io",
@@ -258,16 +268,6 @@
       "source": "scanx.trade",
       "published_at": "2026-12-19T09:14:56+08:00",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0ZrZDhpTXNMZjVwY0J2dk9zanlud2kxa19rbkxqOW9IWVNXbGhxS3NrUzY5U2p6TTAtcTAySDJuZUJReW0tX0otY1Z2SHBtc2w4R2xXZXJ4RWRxRlpqbDZ3ek5OVmRCQ0QzR0xDbGo5QWYyUmNZcG8ydVVyZnFfT09xRVp2S1UzS2RBZ0lyYUhZVlVqRGpic0k3ZWxTUUV1SWZyTW1ET0h1MnRoNW5jUEYwVDA3bWhN?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs - ET Datacenters",
-      "summary": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs ET Datacenters",
-      "source": "ET Datacenters",
-      "published_at": "2026-12-18T22:07:46+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYi1va183dGd5dkVWNU82Q2NIRkVLeV80R3lLWXQtR21YYzMxdkRfWVB2Uy1WN2pBMW9XcGRTZ3BuaEo1dkhVeGhkTXlMRVpDU19rUlQ2cHNXeWJlbkROOWxwSWVJbkhMUVFuX1RDXzZiS3R1RWlQYjNDeF9XbEVVck9MWlE4S1V6ajUtQ010WHVDd1Y1XzZRSWh1aHBzeDN5OXRzWHlQODEwaXFqenVZNnl6aVE4RjdUNnhuWVFjSzB3TXpsMFZDVFRYak5VeFg4bjhPQ2hpa2M1RHVINjFtODVMbnVnOHVLTnZldnBWOUFNMzR1ZVpaS3oyOGRXQXVoeUHSAYcCQVVfeXFMTkhBUmI5M25VSGoySEY0T0Y0ZnBQVWVwVlh6ZVh6OUI1UGRjNGNWYTlRTnJGa3NyWUI2MWFZM3JPT3JmaDN0ZTBfTTFhVm1FaktiZExqWHZ5UlBMWUpjY1cwX2p3VGtTQTl6MmpRWHg3akQwclRkVmliRjl0dUF0dVJOWEJybVNqQ1ctTEVPbU5zRlltT2t0QWJzdmhSbHJoUWxNazlzNS1VNHlyd0FXQlV4OEMzZjN3S091NHVTRlE1SjVEbjk4U3JsR05fZTFvb3BXQ3NXTXpqN2lhZmhXVERHTGJST0NJYjlTdXJ6X1B0UnNIblZkMy04TXFLbGxFNVVkdkFOLTg?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -323,16 +323,6 @@
     },
     {
       "category": "資料中心",
-      "headline": "Vertiv (VRT) Stock Gets Fair Value Trim As Analysts Rework AI Data Center Outlook - Yahoo Finance",
-      "summary": "Vertiv (VRT) Stock Gets Fair Value Trim As Analysts Rework AI Data Center Outlook Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-18T03:18:04+08:00",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWG1hRmJjVm5adTgxUkVjM0VKQS1ZNExGR1VfU3lhazZQQUc1SV9SN2k3Wl84SVRJamF6NXFyN1dNTXhrUWRQQ3NZMjRKU2xhbjBERHFqVXowSWJBMXZFbktCbFBRRVBVZkRtaDlDTHZhWWNpZXVkT0J6VWlvVjk4YUt5ZEU4MFFVaVRZb09BVUp5WjFWeFE?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
       "headline": "Khazna Closes $1.33B Financing for Abu Dhabi and Ajman Data Centers - SaudiGulf Projects",
       "summary": "Khazna Closes $1.33B Financing for Abu Dhabi and Ajman Data Centers SaudiGulf Projects",
       "source": "SaudiGulf Projects",
@@ -352,12 +342,22 @@
       "data_label": "公開情報"
     },
     {
+      "category": "冷板／機櫃",
+      "headline": "Cold Plate Market to Reach USD 1.20 Billion by 2035 as ACT Plans - openPR.com",
+      "summary": "Cold Plate Market to Reach USD 1.20 Billion by 2035 as ACT Plans openPR.com",
+      "source": "openPR.com",
+      "published_at": "2026-12-17T20:49:52+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWhFRXpZOFZtcFRKWVgwTGlCOXpaRDF6QTc3R2MyOU44MWtDVjg4TnNIeDltaFdiN2tGUmF1TUdpYnR0Q0NSczgwZ2h2bWxrZFR5RjVPMjhfNzFhb0N4OTUybjJTOWNKMTFPTkxodG1kRzZBQ1VPYXBZcURicnhiNXVaUV9PWXNtLVBTZld2RnJJVFBWNW82Q2dGZVVwMWExU0E?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "資料中心",
-      "headline": "TensorWave’s 457 MW OpenAI Deal: Building the AMD AI Factory - Data Center Frontier",
-      "summary": "TensorWave’s 457 MW OpenAI Deal: Building the AMD AI Factory Data Center Frontier",
-      "source": "Data Center Frontier",
-      "published_at": "2026-12-17T21:19:29+08:00",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY1kxVndJTXctckUyMVNiWXhJcWQ2SUdKQ21qY3hRcWQyQ3JYa3E5X1ptV2JhMDFWV0FJNWVpb2ZoYXpZMmRFN0RMeGo5d3ZGNFYyaVRwdnVMbm5Bdm8ydWF1VUl5bmpVdGlzX1pua1N6Y0dETFRrM2p4WkY2NzJmX2s5d1BYSTVMbXJFSC1iQmZWTEZfd0U0X3EzbjYzSzZpMDdSWk9ZeVpWZmdtLTNWanA0UU9DVVFRaThSdGhFY3ZTaENyZnc?oc=5",
+      "headline": "AUTECH Carrier Wins 264 MW in Data Center Cooling Orders This Year - 매일경제",
+      "summary": "AUTECH Carrier Wins 264 MW in Data Center Cooling Orders This Year 매일경제",
+      "source": "매일경제",
+      "published_at": "2026-12-17T16:23:32+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XeTU5NGZwTEIweG8tYUg1UjFrV201Rk1zUDRjdTl0SFNpWXRzdWdPa1J5VURaa0R0eUtReUhzRXNyaHJyUGpnUWpWc29LZWIwZDlR?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
