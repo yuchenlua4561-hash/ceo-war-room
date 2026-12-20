@@ -7,7 +7,7 @@
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-20T10:16:25+08:00",
+  "intel_updated_at": "2026-12-20T16:21:09+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -273,11 +273,11 @@
     },
     {
       "category": "資料中心",
-      "headline": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio - Detroit Free Press",
-      "summary": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio Detroit Free Press",
-      "source": "Detroit Free Press",
-      "published_at": "2026-12-18T21:23:03+08:00",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR1VuS1E4bGZydFNZY1FDS0dLVG1LektxU0l3UGc4azdfMm8zYkpjWXZVZXc2VUNEbDZBZFlVLW9DT2VWYnhqOXR4RTNmdkVCU3NxNG4zV2RYWTlILWpqbEdHZ3JEZjVEampHYmFySmlkb1dzX0ktX0NiQzdQWmlWVDQ5N0VQb1RZcWJud0FvRVRiVlNyRW1rNmZKUzJESU9fWTByY0t4cWxmT0I4UE4xUFhtMDNXQWpxNWFnTW9fQXNYdjN2aGc?oc=5",
+      "headline": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio - The Courier-Journal",
+      "summary": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio The Courier-Journal",
+      "source": "The Courier-Journal",
+      "published_at": "2026-12-18T21:32:03+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMnE0RzRLUktfQzNyMl92SDlwV0ZHYS1FeGpsbWtyNUtSZ0c2Z1BJQk5ESS1UTFFQdzBiWS1CQUFyRUJKWE1ocGluODZER2pkVERPOVRYN2VEaUJtY0oxSjNpZUtJMXB0YWNQX292NGZJY0drRE9pbUhzRE9mbTVVQnFNRlBFTklkSE82NFZSVWg2ejZPSmZTT2h0ZVFNcE4zaUpqckd2UkQ4VjlIcDBncUp6ZUZyMmJCQ05LMFFiTklGX2d5ckxkdGZFVzJlRW5KanEw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
