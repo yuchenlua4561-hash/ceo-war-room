@@ -1,23 +1,21 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T09:25:00+08:00",
+  "updated_at": "2026-12-21T02:05:00+08:00",
   "market_status": {
     "state": "ok",
     "updated_sources": 5,
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-20T22:40:47+08:00",
+  "intel_updated_at": "2026-12-21T02:54:35+08:00",
   "intel_status": {
-    "state": "partial",
+    "state": "ok",
     "collected": 12,
-    "source_failures": [
-      "CoolIT Systems: HTTPError"
-    ]
+    "source_failures": []
   },
   "ceo_summary": {
     "stance": "公開資料監控",
-    "headline": "台銀匯率與黃金已更新至 2026/12/20 09:25；Brent 與 LME 3M 已接入公開日價來源。",
+    "headline": "台銀匯率與黃金已更新至 2026/12/21 02:05；Brent 與 LME 3M 已接入公開日價來源。",
     "action": "AI Cooling 情報與台銀牌告採分流更新；市場決策請以各卡片標示的來源時間為準。"
   },
   "risk": {
@@ -55,7 +53,7 @@
       "unit": "每 1 USD",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-20 09:25 GMT+8",
+      "as_of": "2026-12-21 02:05 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
@@ -70,7 +68,7 @@
       "unit": "每 1 JPY",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-20 09:25 GMT+8",
+      "as_of": "2026-12-21 02:05 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
@@ -85,7 +83,7 @@
       "unit": "每 1 EUR",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-20 09:25 GMT+8",
+      "as_of": "2026-12-21 02:05 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
@@ -244,6 +242,16 @@
   ],
   "news": [
     {
+      "category": "資料中心",
+      "headline": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. - The Globe and Mail",
+      "summary": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. The Globe and Mail",
+      "source": "The Globe and Mail",
+      "published_at": "2026-12-21T00:13:38+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOV1ZBWHROQWstM2xzbjFldDc5Sk94MkI2QXQxQ2Z2Z1B1MEc4dXNQalhFTDRNN1gzSUNMZFJxa1RkNHF5eDZWcUhualZINnpRQlptOWRmeWJ6LVVXbGhjSVhsVnlRekgySjVPTU9GY3MtRzdoeXhJSWRWZklnLUxFejJSYXdiWVhLMTZuRDBYZk5hTmY0QmlqUlZfMmY4cWUxeGtTUGJaa0RmR0VEWWhVRnlNWURkUl9rOU5TSHRNRm13aUY1UlFSVy03b09udEk3Y203cXFWR0huLVM4aE5uSHZZa0NPcTE4azdZUmxkWDRueDdLVC1RU3BjaU1WdTV6WXBHQ1VmSk5UZTJsN2EyeWRzX0pSdGxTMTd0SkFzRmo0Zw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "液冷散熱",
       "headline": "Thermal Management Market to Reach US$26.08 Billion by 2033 as AI - openPR.com",
       "summary": "Thermal Management Market to Reach US$26.08 Billion by 2033 as AI openPR.com",
@@ -304,6 +312,16 @@
       "data_label": "公開情報"
     },
     {
+      "category": "資料中心",
+      "headline": "AI Needs More Compute. Data Centers Need More Power. Now What? - Nasscom",
+      "summary": "AI Needs More Compute. Data Centers Need More Power. Now What? Nasscom",
+      "source": "Nasscom",
+      "published_at": "2026-12-18T16:38:30+08:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElPRDBZZnJJTTZyVFN6X2pyY2dhQUpWQ1ZWMDM0MkZ1WlVGR3FxcGVYLUZqOUM5X1Z1REtoMGlCVWNPdmpWVHF2NjVEMzIwUTFuc2YyX00xNVNxaks5ZFcybkdEY0V1M0gtd1ZZMTk3a2pGcVNpSV9QUUZMQWxDTXlXdWRZa1hRVnJiNHRGRWh3Mzc5eFNoc2Vac1JkZ29TeVNOcjl3?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "液冷散熱",
       "headline": "DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent - Data Center Dynamics",
       "summary": "DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent Data Center Dynamics",
@@ -340,26 +358,6 @@
       "source": "digitimes",
       "published_at": "2026-12-18T08:28:31+08:00",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN09kbkNzSjNGZVM1TUUyRlFTeEszTFcxQ0VyeDZRMEMxQldOOEtjOFpTTkg2TEM5a1EtY1N4TkNJc25WYXAyN3F4c3l3QXNqUnRfT0F5UEc2ckI5SE4zQll0X01HeENqMU5qVHRRTGVSUzlRVG42SjVWS3FzMVhxRl9aTQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Sanhua releases component manual for data center liquid cooling - Refindustry",
-      "summary": "Sanhua releases component manual for data center liquid cooling Refindustry",
-      "source": "Refindustry",
-      "published_at": "2026-12-18T07:30:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVU5sNEhIVVdRYm9RUzdtb21uVU52ajdNZjEyM3YyWTU1RWY1T1pSamg4eTB3ekI3X1YzM1l4SmFJY3llZEo2OS1PcWJIeWxVODhvek1oclc0SUZzNUFJTnFaYzJyQWhuZ2p3WmFjUzhod1huazRSSVFDaS1mcHVobkd6NlhZUVhhMUstT05aT1AxRklORHNvVw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Vertiv (VRT) Stock Gets Fair Value Trim As Analysts Rework AI Data Center Outlook - Yahoo Finance",
-      "summary": "Vertiv (VRT) Stock Gets Fair Value Trim As Analysts Rework AI Data Center Outlook Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-18T03:18:04+08:00",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWG1hRmJjVm5adTgxUkVjM0VKQS1ZNExGR1VfU3lhazZQQUc1SV9SN2k3Wl84SVRJamF6NXFyN1dNTXhrUWRQQ3NZMjRKU2xhbjBERHFqVXowSWJBMXZFbktCbFBRRVBVZkRtaDlDTHZhWWNpZXVkT0J6VWlvVjk4YUt5ZEU4MFFVaVRZb09BVUp5WjFWeFE?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
