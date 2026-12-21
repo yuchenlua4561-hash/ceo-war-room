@@ -1,27 +1,21 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T09:19:00+08:00",
+  "updated_at": "2026-12-21T15:21:00+08:00",
   "market_status": {
     "state": "ok",
     "updated_sources": 5,
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-21T09:21:15+08:00",
+  "intel_updated_at": "2026-12-21T15:23:46+08:00",
   "intel_status": {
-    "state": "partial",
-    "collected": 11,
-    "source_failures": [
-      "CoolIT Systems: HTTPError",
-      "Google News: HTTPError",
-      "Google News: HTTPError",
-      "Google News: HTTPError",
-      "Google News: HTTPError"
-    ]
+    "state": "ok",
+    "collected": 12,
+    "source_failures": []
   },
   "ceo_summary": {
     "stance": "公開資料監控",
-    "headline": "台銀匯率與黃金已更新至 2026/12/21 09:19；Brent 與 LME 3M 已接入公開日價來源。",
+    "headline": "台銀匯率與黃金已更新至 2026/12/21 15:21；Brent 與 LME 3M 已接入公開日價來源。",
     "action": "AI Cooling 情報與台銀牌告採分流更新；市場決策請以各卡片標示的來源時間為準。"
   },
   "risk": {
@@ -50,7 +44,7 @@
   "markets": {
     "usd_twd": {
       "name": "USD / TWD 即期賣出",
-      "value": 33.145,
+      "value": 33.105,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -59,13 +53,13 @@
       "unit": "每 1 USD",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-21 09:19 GMT+8",
+      "as_of": "2026-12-21 15:21 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "jpy_twd": {
       "name": "JPY / TWD 即期賣出",
-      "value": 0.2067,
+      "value": 0.2063,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -74,13 +68,13 @@
       "unit": "每 1 JPY",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-21 09:19 GMT+8",
+      "as_of": "2026-12-21 15:21 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "eur_twd": {
       "name": "EUR / TWD 即期賣出",
-      "value": 35.57,
+      "value": 35.5,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -89,13 +83,13 @@
       "unit": "每 1 EUR",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-21 09:19 GMT+8",
+      "as_of": "2026-12-21 15:21 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "gold_twd": {
       "name": "新臺幣黃金牌價",
-      "value": 3939.0,
+      "value": 3906.0,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -104,7 +98,7 @@
       "unit": "每公克賣出",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/gold?Lang=zh-TW",
-      "as_of": "2026-12-21 09:14 GMT+8",
+      "as_of": "2026-12-21 14:59 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
@@ -249,111 +243,121 @@
   "news": [
     {
       "category": "資料中心",
-      "headline": "800 VDC standards, components, and safety: a specifier’s guide",
-      "summary": "For consulting engineers and specifiers, 800 VDC standards are the first hurdle on an AI data center project. Rack power is the reason. AI training racks now routinely exceed 100 kW, and the NVIDIA-led 800 VDC architecture is planned to support 1 MW IT racks..",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-15T22:00:00+08:00",
-      "url": "https://blog.se.com/datacenter/2026/12/15/800-vdc-standards-specifiers-guide/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "CDU／幫浦",
-      "headline": "Managed Services: A Smarter Way to Scale Pipeline Operations",
-      "summary": "When a pipeline pump stops, the solution may require expertise in the controller, the communications network, and the process itself. Yet, even the best automation engineer can’t be seven specialists at once. For lean operators, sourcing the right expertise ca",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-15T21:00:00+08:00",
-      "url": "https://blog.se.com/industry/2026/12/15/managed-services-a-smarter-way-to-scale-pipeline-operations/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+      "headline": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. - The Globe and Mail",
+      "summary": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. The Globe and Mail",
+      "source": "The Globe and Mail",
+      "published_at": "2026-12-21T00:03:40+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOaHJzYTVJMGF1RnljbVF0UmhETWtFdUxZblItTEpBLV9zZlE4Y1dOQXBhMG1ZdFU2bE5keUxIREJEdjB0dnZxc2tnZE5wVmZTOHF3c1gwS3h1M2c1YVBaX3hXcF9CVVZ3UDZ4SW9fSDdBWFFVOUVVdFc3cC1EeHlua1duTkJNZDVHc3hmUXJvMkVmOGFMdzE4b2p3RG5BNU92QTNVVGhlX3Vta3RhTXEwdE1YVjAwMFJiOENkbV9DOUo0azREeXpIcFNQTE9tZXVzSy15cGYwTnVoanZGWThtOVJyNXA1OF9lWGxwMzJMb09HckhPNTNxREFKYnZfYUtuMFZrc2FXSEstdVFIWkxJcGxPd0VvN0o5dGFjakhNYm5tZw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
     {
       "category": "液冷散熱",
-      "headline": "Building the liquid cooling business case for Australian data centre operators",
-      "summary": "Author: Mark Deguara, Technology Innovation Leader A colocation operator with room for another row of racks may still be unable to offer the density a tenant needs. A hyperscale campus may secure a grid connection and find that cooling and other facility loads",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-15T13:01:00+08:00",
-      "url": "https://blog.se.com/datacenter/2026/12/15/building-the-liquid-cooling-business-case-for-australian-data-centre-operators/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Testing tomorrow before building it",
-      "summary": "How Electrifier Francisco José is helping shape the Data Centers of the Future What if you could test tomorrow before building it? Meet Francisco José R.F, Global Digital Solution Architect and Electrifier, working at the intersection of energy management, aut",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-14T12:07:09+08:00",
-      "url": "https://blog.se.com/life-at-schneider-electric/2026/12/13/future-of-data-centers-digital-twins-ai/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Planning the move to 800 VDC: when to start, retrofit or new build, and the fastest path to deployment",
-      "summary": "For data center operators and design teams, 800 VDC deployment is now a planning decision with a deadline. Goldman Sachs Research forecast that data center power demand could be 165% higher in 2030 than in 2023. At the rack, the change is sharper. Rack densiti",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-11T22:59:08+08:00",
-      "url": "https://blog.se.com/datacenter/2026/12/11/planning-the-move-to-800-vdc-when-to-start-retrofit-or-new-build-and-the-fastest-path-to-deployment/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Transforming supply chains for growth, resilience and speed",
-      "summary": "Growth only becomes an advantage if you can keep pace with it. Across North America, demand driven by electrification, data centers and infrastructure investment is creating tremendous opportunity. It’s also testing how quickly supply chains can respond. We’re",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-11T22:03:37+08:00",
-      "url": "https://blog.se.com/supply-chain/2026/12/11/transforming-supply-chains-for-growth-resilience-and-speed/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+      "headline": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push - scanx.trade",
+      "summary": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push scanx.trade",
+      "source": "scanx.trade",
+      "published_at": "2026-12-20T18:24:42+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2hqR3N0OVMzMDU0N25vZ01GTVRSakNiMlA2TXZPMG5oTm5JNWFwYVBSWEFWc1dseU96QmRQNEVCM2FBR216SmlzNDBhSFMzazNFeWFGTE5GRzN0TlNHOTJrQ0hsMWFHcDZfYzk3VzZRcVY0ckM2QThMM3I2M0pkRHE1TGw2RWwwLXBybmtSd2NOSEVGeE1NQ2dCWnhhNkFDT3hmRkhHMDdPaEoxX055M01xdmlXUVM2ckJjOFRPbEk2UQ?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
     {
       "category": "液冷散熱",
-      "headline": "Liquid cooling reliability starts with contamination prevention",
-      "summary": "Author: Ciarán Reilly, Research Analyst, Data Center Research & Strategy As AI drives rack power densities higher, direct-to-chip (D2C) liquid cooling is becoming an increasingly integral part of data center design. However, it introduces an important challeng",
-      "source": "Schneider Electric Blog",
-      "published_at": "2026-12-11T21:00:00+08:00",
-      "url": "https://blog.se.com/datacenter/2026/12/11/liquid-cooling-reliability-starts-with-contamination-prevention/?utm_source=rss&utm_medium=feed&utm_campaign=rss_campaign",
+      "headline": "Thermal Management Market to Reach US$26.08 Billion by 2033 as AI - openPR.com",
+      "summary": "Thermal Management Market to Reach US$26.08 Billion by 2033 as AI openPR.com",
+      "source": "openPR.com",
+      "published_at": "2026-12-20T14:48:20+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk9HLW5jZ0xhcmRrWE9BUzI3UVJTYjV1NjAyY0RncjBpR3BIR2luaWItaTQ3X2FPZnNZSmllV0FuNklTR1c4QzgzRFF5WmhuVk1wLWlkdkRiWUI2ZkVURTEyeG5wdHMxV3VjYVdzUHV2alVjUHR5RGV6MkNiRHZsdFlGNmRuck02Unh2YzA0UllFZFVwOE1VSGIzeGJucGIxZmFB?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
     {
       "category": "資料中心",
-      "headline": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is u",
-      "source": "NVIDIA Blog",
-      "published_at": "2026-12-04T07:41:53+08:00",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "headline": "AI Data Center Stocks in 2027: Why Access to Electricity Could Determine the Winners - Coinpaper",
+      "summary": "AI Data Center Stocks in 2027: Why Access to Electricity Could Determine the Winners Coinpaper",
+      "source": "Coinpaper",
+      "published_at": "2026-12-20T05:44:52+08:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3R2aDJoR1FjSm1NcnVoQjE2eExXeXdMV2l5eUY2VEYwWnlOWWducV9INW5ZNWpQVHY3SkRlQUZIejRPbVMtYkxyLVo1TTk1N0ZzQWFsUV9YT19YQ3R4SGtRZVd6dGNqVmxJaEVVa3N4a3ZlMWZVTXRSanJOUlFObkRfQTQ3bVk5MEZta1BQbVBiZ2I2U2hYb3kzUEN2YXJIOWpuRlR1RFFZNVRtUVFRRQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Cisco adds Supermicro liquid cooling to Secure AI Factory - scanx.trade",
+      "summary": "Cisco adds Supermicro liquid cooling to Secure AI Factory scanx.trade",
+      "source": "scanx.trade",
+      "published_at": "2026-12-19T09:14:56+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0ZrZDhpTXNMZjVwY0J2dk9zanlud2kxa19rbkxqOW9IWVNXbGhxS3NrUzY5U2p6TTAtcTAySDJuZUJReW0tX0otY1Z2SHBtc2w4R2xXZXJ4RWRxRlpqbDZ3ek5OVmRCQ0QzR0xDbGo5QWYyUmNZcG8ydVVyZnFfT09xRVp2S1UzS2RBZ0lyYUhZVlVqRGpic0k3ZWxTUUV1SWZyTW1ET0h1MnRoNW5jUEYwVDA3bWhN?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
     {
       "category": "資料中心",
-      "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president",
-      "source": "NVIDIA Blog",
-      "published_at": "2026-12-03T05:58:18+08:00",
-      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "headline": "TDK Puts $635M Into TMR Sensors for Robots, Data Centers - shattered.io",
+      "summary": "TDK Puts $635M Into TMR Sensors for Robots, Data Centers shattered.io",
+      "source": "shattered.io",
+      "published_at": "2026-12-19T06:26:16+08:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGg2LUlkUWh1UHRhVjE0TU8waG9DZ0R2dXRSdjBIdkJpVkd1V3JMNkR4ejFja1VkWUtuMEFVOFRHZFlSQ2M1bjY5eWxzNTVoZmZnRWptdnRtcWJvbXNEVjNVd2RSeWt1bXEzcXBnQkRaQ2p4dWZjU214SjVwdlNZUUpURHFGTU1RcXRPVE5R?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
     {
       "category": "資料中心",
-      "headline": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, ",
-      "source": "NVIDIA Blog",
-      "published_at": "2026-12-02T06:12:59+08:00",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "headline": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs - ET Datacenters",
+      "summary": "AMD, HPE and Schneider Electric introduce joint AI infrastructure reference designs ET Datacenters",
+      "source": "ET Datacenters",
+      "published_at": "2026-12-18T22:07:46+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYi1va183dGd5dkVWNU82Q2NIRkVLeV80R3lLWXQtR21YYzMxdkRfWVB2Uy1WN2pBMW9XcGRTZ3BuaEo1dkhVeGhkTXlMRVpDU19rUlQ2cHNXeWJlbkROOWxwSWVJbkhMUVFuX1RDXzZiS3R1RWlQYjNDeF9XbEVVck9MWlE4S1V6ajUtQ010WHVDd1Y1XzZRSWh1aHBzeDN5OXRzWHlQODEwaXFqenVZNnl6aVE4RjdUNnhuWVFjSzB3TXpsMFZDVFRYak5VeFg4bjhPQ2hpa2M1RHVINjFtODVMbnVnOHVLTnZldnBWOUFNMzR1ZVpaS3oyOGRXQXVoeUHSAYcCQVVfeXFMTkhBUmI5M25VSGoySEY0T0Y0ZnBQVWVwVlh6ZVh6OUI1UGRjNGNWYTlRTnJGa3NyWUI2MWFZM3JPT3JmaDN0ZTBfTTFhVm1FaktiZExqWHZ5UlBMWUpjY1cwX2p3VGtTQTl6MmpRWHg3akQwclRkVmliRjl0dUF0dVJOWEJybVNqQ1ctTEVPbU5zRlltT2t0QWJzdmhSbHJoUWxNazlzNS1VNHlyd0FXQlV4OEMzZjN3S091NHVTRlE1SjVEbjk4U3JsR05fZTFvb3BXQ3NXTXpqN2lhZmhXVERHTGJST0NJYjlTdXJ6X1B0UnNIblZkMy04TXFLbGxFNVVkdkFOLTg?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
     {
       "category": "資料中心",
-      "headline": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
-      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, ",
-      "source": "NVIDIA Newsroom",
-      "published_at": "2026-12-02T06:12:59+08:00",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "headline": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio - The Courier-Journal",
+      "summary": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio The Courier-Journal",
+      "source": "The Courier-Journal",
+      "published_at": "2026-12-18T21:32:03+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMnE0RzRLUktfQzNyMl92SDlwV0ZHYS1FeGpsbWtyNUtSZ0c2Z1BJQk5ESS1UTFFQdzBiWS1CQUFyRUJKWE1ocGluODZER2pkVERPOVRYN2VEaUJtY0oxSjNpZUtJMXB0YWNQX292NGZJY0drRE9pbUhzRE9mbTVVQnFNRlBFTklkSE82NFZSVWg2ejZPSmZTT2h0ZVFNcE4zaUpqckd2UkQ4VjlIcDBncUp6ZUZyMmJCQ05LMFFiTklGX2d5ckxkdGZFVzJlRW5KanEw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "LG Brazil Addresses Data Center Cooling Challenges as AI Expands - Refindustry",
+      "summary": "LG Brazil Addresses Data Center Cooling Challenges as AI Expands Refindustry",
+      "source": "Refindustry",
+      "published_at": "2026-12-18T20:14:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjd6d21NYk1mbWIzZV9CbTlIdUlIMmFfbDdacnJtRnNnUVVmT0RrNGNldUJFd1RpODNTcXl1TVJveHczLW5rZ1Y0bGh2VXFEOGdwTW96OWFwVERvUkZvLWNidllTNTNTblJtSDRPUFE1Uk1EblBPTWFyT3Y0SHBWZ3lnOFdQZElILTJxWm9UNWEzNHVUTTg4TVZB?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "AI Needs More Compute. Data Centers Need More Power. Now What? - Nasscom",
+      "summary": "AI Needs More Compute. Data Centers Need More Power. Now What? Nasscom",
+      "source": "Nasscom",
+      "published_at": "2026-12-18T16:38:30+08:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElPRDBZZnJJTTZyVFN6X2pyY2dhQUpWQ1ZWMDM0MkZ1WlVGR3FxcGVYLUZqOUM5X1Z1REtoMGlCVWNPdmpWVHF2NjVEMzIwUTFuc2YyX00xNVNxaks5ZFcybkdEY0V1M0gtd1ZZMTk3a2pGcVNpSV9QUUZMQWxDTXlXdWRZa1hRVnJiNHRGRWh3Mzc5eFNoc2Vac1JkZ29TeVNOcjl3?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent - Data Center Dynamics",
+      "summary": "DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent Data Center Dynamics",
+      "source": "Data Center Dynamics",
+      "published_at": "2026-12-18T16:15:20+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV211cW1wNmNvcmFTMG9ZNGNLWkhsTHluaV83NTBCb25ENE41SThjTFlSYTdUb2hrZGl4NzRrd18tbnVGQ1ZmUFJua3BuZU85Q2U0TjJLVldPUFUycGJlZ0Y0ZnlEWGpSQ1dudEJHOTl4a1NrcFluN19LejhCcmRTR3R6b29jOHhBVklzY2hRWTNDSE53WXFyblhCWGVFLXRob0FSaC03Z0N0ZFVvc2lRenFqZExxc2xCUTRMR3JjWkp5b0tOWVpSR3M0Q1UzTGlYYnNub01kUEFUZlJ5YXZ1MXlGb1FFR0k?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Data Center Heat Exchangers Market Report 2026-2032 [300 Pages & 250 Tables] - MarketsandMarkets",
+      "summary": "Data Center Heat Exchangers Market Report 2026-2032 [300 Pages & 250 Tables] MarketsandMarkets",
+      "source": "MarketsandMarkets",
+      "published_at": "2026-12-18T16:00:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXVGVnZVOVNPMXZpai1YM25fWUFCTUpBSk1DV0ZSd1g5TjNkUlR5Q0Mtb2FJSjN3OVl4ODN0RHZkMHB0N2REMWlHTmNKeHFFcHdON2VlcmNtTzd4WmQxaDU0TnVSMXBrQWN3ZWVSTkJhQVBmd0VnTmRVSnBRM0xyYmx4SUd1M2JXaTJhNklyUGw5Mms3RDhTTDNVeldpX28?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
