@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T15:21:00+08:00",
+  "updated_at": "2026-12-22T01:04:00+08:00",
   "market_status": {
     "state": "ok",
     "updated_sources": 5,
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-21T15:23:46+08:00",
+  "intel_updated_at": "2026-12-22T01:07:49+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -15,7 +15,7 @@
   },
   "ceo_summary": {
     "stance": "公開資料監控",
-    "headline": "台銀匯率與黃金已更新至 2026/12/21 15:21；Brent 與 LME 3M 已接入公開日價來源。",
+    "headline": "台銀匯率與黃金已更新至 2026/12/22 01:04；Brent 與 LME 3M 已接入公開日價來源。",
     "action": "AI Cooling 情報與台銀牌告採分流更新；市場決策請以各卡片標示的來源時間為準。"
   },
   "risk": {
@@ -44,7 +44,7 @@
   "markets": {
     "usd_twd": {
       "name": "USD / TWD 即期賣出",
-      "value": 33.105,
+      "value": 33.11,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -53,13 +53,13 @@
       "unit": "每 1 USD",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-21 15:21 GMT+8",
+      "as_of": "2026-12-22 01:04 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "jpy_twd": {
       "name": "JPY / TWD 即期賣出",
-      "value": 0.2063,
+      "value": 0.207,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -68,13 +68,13 @@
       "unit": "每 1 JPY",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-21 15:21 GMT+8",
+      "as_of": "2026-12-22 01:04 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "eur_twd": {
       "name": "EUR / TWD 即期賣出",
-      "value": 35.5,
+      "value": 35.645,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -83,13 +83,13 @@
       "unit": "每 1 EUR",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-21 15:21 GMT+8",
+      "as_of": "2026-12-22 01:04 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "gold_twd": {
       "name": "新臺幣黃金牌價",
-      "value": 3906.0,
+      "value": 3891.0,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -98,7 +98,7 @@
       "unit": "每公克賣出",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/gold?Lang=zh-TW",
-      "as_of": "2026-12-21 14:59 GMT+8",
+      "as_of": "2026-12-21 19:57 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
@@ -243,21 +243,51 @@
   "news": [
     {
       "category": "資料中心",
-      "headline": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. - The Globe and Mail",
-      "summary": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. The Globe and Mail",
-      "source": "The Globe and Mail",
-      "published_at": "2026-12-21T00:03:40+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOaHJzYTVJMGF1RnljbVF0UmhETWtFdUxZblItTEpBLV9zZlE4Y1dOQXBhMG1ZdFU2bE5keUxIREJEdjB0dnZxc2tnZE5wVmZTOHF3c1gwS3h1M2c1YVBaX3hXcF9CVVZ3UDZ4SW9fSDdBWFFVOUVVdFc3cC1EeHlua1duTkJNZDVHc3hmUXJvMkVmOGFMdzE4b2p3RG5BNU92QTNVVGhlX3Vta3RhTXEwdE1YVjAwMFJiOENkbV9DOUo0azREeXpIcFNQTE9tZXVzSy15cGYwTnVoanZGWThtOVJyNXA1OF9lWGxwMzJMb09HckhPNTNxREFKYnZfYUtuMFZrc2FXSEstdVFIWkxJcGxPd0VvN0o5dGFjakhNYm5tZw?oc=5",
+      "headline": "OpenAI reports per-query drop in data center power and water use - ET Datacenters",
+      "summary": "OpenAI reports per-query drop in data center power and water use ET Datacenters",
+      "source": "ET Datacenters",
+      "published_at": "2026-12-22T00:05:25+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRGM0aDE5MTh3emVCUXRMNXN5VmUzV3B6MktCMVBLOTY5Rk9DdnE2aWQyWUVIY2lIOUJvQ2pGUTNiNThOTzVwVTAwalFpUjAzZnNpWXEtWWJxelRSNDF3OWJNUS02MGprZVNabFRkMjJrN0JyMTZlVmIzZGtSbk90S1dFSkd5R1FCYjI4Y2dic2k0bmYxV3pJR2ZBZGlQZVMyM0ZQaUlRUVhKc1VwQjFMeWxrbFZjRnZ3X3FwdE1oMkptYmQ0Rm1xZmxCdU9GUmNGenhMMVA0eXRlNHltZnpVcEwtdEprNUc0ZmFqNzQxOU5yeHV0cW9NVWlHMkF6TjNQQ0RVeUJySllmX2JDTnc0bE8yeldYQ19JNmphbHdnOEFXVC1FNV9fYmRnd9IB9AFBVV95cUxPYlpIWEtHTTFlOTAyV0xQbWxBcmVMZENSZV9mTWxpcEpubWNULW1EODJzTExZREE3Q0xjQ2N5WWhEWm1wTmw1ZUNENTk5eDhfZk4zSEtYMVVyOVZWemtkTTYta0dSWVJJLVRHcmtZZW5kOHhXcGl5ZjN0eHFFLTVKSC1Ic0pvYzR0STdIWjNVYWxfMDhTOU9TdlhXVW1idl9nelcxQTRtRDNkc1Nzb3VSNjRPS1FNeWNKRllCYXdvTjEyTEdBOGFfYjZwVkVELVhRbmNNamdzVHJDMng2LUNjM2V2N3ptWmZkSHhDY3lpcmxKZ0ty?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Dell Up 181%, Bloom 143%: Data Center Power Gap - shattered.io",
+      "summary": "Dell Up 181%, Bloom 143%: Data Center Power Gap shattered.io",
+      "source": "shattered.io",
+      "published_at": "2026-12-22T00:03:24+08:00",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm0wbWhEZkRPUzJUNWxLSldBY0FwSkRIQWFReUw4ZUhfVFFSUlBRNmhrMlZsT3A3MDFhMFBoYWU2aTJSMzc3V21CRlNMQzBJV1dNY1A1TU1raWs1R0s0bGtLeng0c296amw5ZHpqeEpPX1RLOVN0Y1ItRjJzLXl0UzJTTHVBVThHbFkxS0xSbw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
     {
       "category": "液冷散熱",
-      "headline": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push - scanx.trade",
-      "summary": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push scanx.trade",
-      "source": "scanx.trade",
-      "published_at": "2026-12-20T18:24:42+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2hqR3N0OVMzMDU0N25vZ01GTVRSakNiMlA2TXZPMG5oTm5JNWFwYVBSWEFWc1dseU96QmRQNEVCM2FBR216SmlzNDBhSFMzazNFeWFGTE5GRzN0TlNHOTJrQ0hsMWFHcDZfYzk3VzZRcVY0ckM2QThMM3I2M0pkRHE1TGw2RWwwLXBybmtSd2NOSEVGeE1NQ2dCWnhhNkFDT3hmRkhHMDdPaEoxX055M01xdmlXUVM2ckJjOFRPbEk2UQ?oc=5",
+      "headline": "Delta launches 3MW liquid cooling CDU and Modulon UPS system in Mumbai - ET Datacenters",
+      "summary": "Delta launches 3MW liquid cooling CDU and Modulon UPS system in Mumbai ET Datacenters",
+      "source": "ET Datacenters",
+      "published_at": "2026-12-21T20:52:51+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRERVbXBiMTgzQ2NmYlAwcy1Ya2dKWGQ5TXZTc0VGX0FqZWNkUWZsaHpPdWU4TVl3R1p3YllZVUFabFFMNUFzX1B5MXF2amN2WGFfUm9ad3FyQkQwbEU0c2RhX2JLTXR1NHd4cmpQVTFYY2txV3dHWFdialJzeEhUbUlvLURBdy1PVXVkSXZxYmdweE4wbWtrNzZ2OWN4WkhhNG9rWkx5Q0dyOU9EM3ZFN19nbHMzd21jSGF6RWpTZGRfQnRIYjlyeDhnU2lXOHJxVmNoUHRHQzd1bm1sSTBWeV9FeGh0aEdBQzU4UGtHQlFFRlhibHRF0gH8AUFVX3lxTFBBRXpIeEtNWUlOTEVVRTVrOHdqTGlfQ1hQRGpvWjNzU2s5OWhMQ0xvNUZwN3YzZDFkMGtNZ1ZSYm84M3NFZnl6cXBUWVVhNXFtcHZQOFU3OTJGUjBfbkRYZFNfSHBXRWcwTFQ5R0R0ckljN1FkMlNpQlllcWFPU3J1UzFwN09IVE1CbThleFBmT3dnS1UtOFJXTGJ6T1J6X1N2eWtmZlZWYXBqcm9NSnE0WnF5OXRPZDFjdnVvY3hzZUZOVW9sVTI1SF92QnpTN1k4Z3g1azY2QldHTU5ZbU9peTMwbFE0OGF0dUhQbDhJN19ILTg0QVNoVmRwOA?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "NDBI Announces Seven Provisional Patent Filings Targeting AI Data Center Chip Cooling - FinancialContent",
+      "summary": "NDBI Announces Seven Provisional Patent Filings Targeting AI Data Center Chip Cooling FinancialContent",
+      "source": "FinancialContent",
+      "published_at": "2026-12-21T19:18:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeHM2bmJrTnllRUVYQVN5WUpHbkg2N1BKRWdIalZmV0ZxQ0YwcDkzaVBhYVgtTTY2bEN5UDhXMlpFeGFhb3RjU2FDZVdRaDdYajdQMEFLWmVmTEZIbU5SUFNNbUlfUGh6ODlfcGt2dDAzVXJPRXdQUXMxZjBZZlpaejJkTEdPQUM3alBJYlhXeEl0LXQ4U0xCbUZRUXUwdkhjQWh1WnBVRXpUeUZDY0FiNHNsUHNkLVBFRlJHdUZaMy1NamZVekp4cUJNcGQtYkJlWi00ckJCdm1SQlRlek04T2w4S0k5NU5mdEE?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. - The Globe and Mail",
+      "summary": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. The Globe and Mail",
+      "source": "The Globe and Mail",
+      "published_at": "2026-12-21T00:13:38+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOV1ZBWHROQWstM2xzbjFldDc5Sk94MkI2QXQxQ2Z2Z1B1MEc4dXNQalhFTDRNN1gzSUNMZFJxa1RkNHF5eDZWcUhualZINnpRQlptOWRmeWJ6LVVXbGhjSVhsVnlRekgySjVPTU9GY3MtRzdoeXhJSWRWZklnLUxFejJSYXdiWVhLMTZuRDBYZk5hTmY0QmlqUlZfMmY4cWUxeGtTUGJaa0RmR0VEWWhVRnlNWURkUl9rOU5TSHRNRm13aUY1UlFSVy03b09udEk3Y203cXFWR0huLVM4aE5uSHZZa0NPcTE4azdZUmxkWDRueDdLVC1RU3BjaU1WdTV6WXBHQ1VmSk5UZTJsN2EyeWRzX0pSdGxTMTd0SkFzRmo0Zw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -283,21 +313,21 @@
     },
     {
       "category": "液冷散熱",
+      "headline": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push - scanx.trade",
+      "summary": "Aeroflex Industries targets ₹1,500 crore FY30 revenue on liquid cooling push scanx.trade",
+      "source": "scanx.trade",
+      "published_at": "2026-12-19T16:05:15+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM2hqR3N0OVMzMDU0N25vZ01GTVRSakNiMlA2TXZPMG5oTm5JNWFwYVBSWEFWc1dseU96QmRQNEVCM2FBR216SmlzNDBhSFMzazNFeWFGTE5GRzN0TlNHOTJrQ0hsMWFHcDZfYzk3VzZRcVY0ckM2QThMM3I2M0pkRHE1TGw2RWwwLXBybmtSd2NOSEVGeE1NQ2dCWnhhNkFDT3hmRkhHMDdPaEoxX055M01xdmlXUVM2ckJjOFRPbEk2UQ?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
       "headline": "Cisco adds Supermicro liquid cooling to Secure AI Factory - scanx.trade",
       "summary": "Cisco adds Supermicro liquid cooling to Secure AI Factory scanx.trade",
       "source": "scanx.trade",
       "published_at": "2026-12-19T09:14:56+08:00",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0ZrZDhpTXNMZjVwY0J2dk9zanlud2kxa19rbkxqOW9IWVNXbGhxS3NrUzY5U2p6TTAtcTAySDJuZUJReW0tX0otY1Z2SHBtc2w4R2xXZXJ4RWRxRlpqbDZ3ek5OVmRCQ0QzR0xDbGo5QWYyUmNZcG8ydVVyZnFfT09xRVp2S1UzS2RBZ0lyYUhZVlVqRGpic0k3ZWxTUUV1SWZyTW1ET0h1MnRoNW5jUEYwVDA3bWhN?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "TDK Puts $635M Into TMR Sensors for Robots, Data Centers - shattered.io",
-      "summary": "TDK Puts $635M Into TMR Sensors for Robots, Data Centers shattered.io",
-      "source": "shattered.io",
-      "published_at": "2026-12-19T06:26:16+08:00",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGg2LUlkUWh1UHRhVjE0TU8waG9DZ0R2dXRSdjBIdkJpVkd1V3JMNkR4ejFja1VkWUtuMEFVOFRHZFlSQ2M1bjY5eWxzNTVoZmZnRWptdnRtcWJvbXNEVjNVd2RSeWt1bXEzcXBnQkRaQ2p4dWZjU214SjVwdlNZUUpURHFGTU1RcXRPVE5R?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -313,11 +343,11 @@
     },
     {
       "category": "資料中心",
-      "headline": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio - The Courier-Journal",
-      "summary": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio The Courier-Journal",
-      "source": "The Courier-Journal",
-      "published_at": "2026-12-18T21:32:03+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMnE0RzRLUktfQzNyMl92SDlwV0ZHYS1FeGpsbWtyNUtSZ0c2Z1BJQk5ESS1UTFFQdzBiWS1CQUFyRUJKWE1ocGluODZER2pkVERPOVRYN2VEaUJtY0oxSjNpZUtJMXB0YWNQX292NGZJY0drRE9pbUhzRE9mbTVVQnFNRlBFTklkSE82NFZSVWg2ejZPSmZTT2h0ZVFNcE4zaUpqckd2UkQ4VjlIcDBncUp6ZUZyMmJCQ05LMFFiTklGX2d5ckxkdGZFVzJlRW5KanEw?oc=5",
+      "headline": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio - Detroit Free Press",
+      "summary": "Apex Water and Process Selected to Support New Hyperscale Data Center in Ohio Detroit Free Press",
+      "source": "Detroit Free Press",
+      "published_at": "2026-12-18T21:23:03+08:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR1VuS1E4bGZydFNZY1FDS0dLVG1LektxU0l3UGc4azdfMm8zYkpjWXZVZXc2VUNEbDZBZFlVLW9DT2VWYnhqOXR4RTNmdkVCU3NxNG4zV2RYWTlILWpqbEdHZ3JEZjVEampHYmFySmlkb1dzX0ktX0NiQzdQWmlWVDQ5N0VQb1RZcWJud0FvRVRiVlNyRW1rNmZKUzJESU9fWTByY0t4cWxmT0I4UE4xUFhtMDNXQWpxNWFnTW9fQXNYdjN2aGc?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -328,36 +358,6 @@
       "source": "Refindustry",
       "published_at": "2026-12-18T20:14:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjd6d21NYk1mbWIzZV9CbTlIdUlIMmFfbDdacnJtRnNnUVVmT0RrNGNldUJFd1RpODNTcXl1TVJveHczLW5rZ1Y0bGh2VXFEOGdwTW96OWFwVERvUkZvLWNidllTNTNTblJtSDRPUFE1Uk1EblBPTWFyT3Y0SHBWZ3lnOFdQZElILTJxWm9UNWEzNHVUTTg4TVZB?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "AI Needs More Compute. Data Centers Need More Power. Now What? - Nasscom",
-      "summary": "AI Needs More Compute. Data Centers Need More Power. Now What? Nasscom",
-      "source": "Nasscom",
-      "published_at": "2026-12-18T16:38:30+08:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElPRDBZZnJJTTZyVFN6X2pyY2dhQUpWQ1ZWMDM0MkZ1WlVGR3FxcGVYLUZqOUM5X1Z1REtoMGlCVWNPdmpWVHF2NjVEMzIwUTFuc2YyX00xNVNxaks5ZFcybkdEY0V1M0gtd1ZZMTk3a2pGcVNpSV9QUUZMQWxDTXlXdWRZa1hRVnJiNHRGRWh3Mzc5eFNoc2Vac1JkZ29TeVNOcjl3?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent - Data Center Dynamics",
-      "summary": "DCD Studio: Scaling AI liquid cooling with the modular CX121 CDU, with Jason Matteson, nVent Data Center Dynamics",
-      "source": "Data Center Dynamics",
-      "published_at": "2026-12-18T16:15:20+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV211cW1wNmNvcmFTMG9ZNGNLWkhsTHluaV83NTBCb25ENE41SThjTFlSYTdUb2hrZGl4NzRrd18tbnVGQ1ZmUFJua3BuZU85Q2U0TjJLVldPUFUycGJlZ0Y0ZnlEWGpSQ1dudEJHOTl4a1NrcFluN19LejhCcmRTR3R6b29jOHhBVklzY2hRWTNDSE53WXFyblhCWGVFLXRob0FSaC03Z0N0ZFVvc2lRenFqZExxc2xCUTRMR3JjWkp5b0tOWVpSR3M0Q1UzTGlYYnNub01kUEFUZlJ5YXZ1MXlGb1FFR0k?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Data Center Heat Exchangers Market Report 2026-2032 [300 Pages & 250 Tables] - MarketsandMarkets",
-      "summary": "Data Center Heat Exchangers Market Report 2026-2032 [300 Pages & 250 Tables] MarketsandMarkets",
-      "source": "MarketsandMarkets",
-      "published_at": "2026-12-18T16:00:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXVGVnZVOVNPMXZpai1YM25fWUFCTUpBSk1DV0ZSd1g5TjNkUlR5Q0Mtb2FJSjN3OVl4ODN0RHZkMHB0N2REMWlHTmNKeHFFcHdON2VlcmNtTzd4WmQxaDU0TnVSMXBrQWN3ZWVSTkJhQVBmd0VnTmRVSnBRM0xyYmx4SUd1M2JXaTJhNklyUGw5Mms3RDhTTDNVeldpX28?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
