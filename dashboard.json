@@ -1,23 +1,21 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24T06:11:00+08:00",
+  "updated_at": "2026-12-24T10:39:00+08:00",
   "market_status": {
     "state": "ok",
     "updated_sources": 5,
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-24T06:16:31+08:00",
+  "intel_updated_at": "2026-12-24T10:44:02+08:00",
   "intel_status": {
-    "state": "partial",
+    "state": "ok",
     "collected": 12,
-    "source_failures": [
-      "CoolIT Systems: HTTPError"
-    ]
+    "source_failures": []
   },
   "ceo_summary": {
     "stance": "公開資料監控",
-    "headline": "台銀匯率與黃金已更新至 2026/12/24 06:11；Brent 與 LME 3M 已接入公開日價來源。",
+    "headline": "台銀匯率與黃金已更新至 2026/12/24 10:39；Brent 與 LME 3M 已接入公開日價來源。",
     "action": "AI Cooling 情報與台銀牌告採分流更新；市場決策請以各卡片標示的來源時間為準。"
   },
   "risk": {
@@ -46,7 +44,7 @@
   "markets": {
     "usd_twd": {
       "name": "USD / TWD 即期賣出",
-      "value": 33.17,
+      "value": 33.16,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -55,13 +53,13 @@
       "unit": "每 1 USD",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-24 06:11 GMT+8",
+      "as_of": "2026-12-24 10:39 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "jpy_twd": {
       "name": "JPY / TWD 即期賣出",
-      "value": 0.2072,
+      "value": 0.2067,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -70,13 +68,13 @@
       "unit": "每 1 JPY",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-24 06:11 GMT+8",
+      "as_of": "2026-12-24 10:39 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "eur_twd": {
       "name": "EUR / TWD 即期賣出",
-      "value": 35.645,
+      "value": 35.6,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -85,13 +83,13 @@
       "unit": "每 1 EUR",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-24 06:11 GMT+8",
+      "as_of": "2026-12-24 10:39 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "gold_twd": {
       "name": "新臺幣黃金牌價",
-      "value": 3856.0,
+      "value": 3877.0,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -100,22 +98,22 @@
       "unit": "每公克賣出",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/gold?Lang=zh-TW",
-      "as_of": "2026-12-23 19:53 GMT+8",
+      "as_of": "2026-12-24 10:30 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "brent": {
       "name": "Brent 近月",
-      "value": 92.99,
-      "previous": 92.21,
-      "change": 0.78,
-      "change_pct": 0.8459,
+      "value": 89.89,
+      "previous": 92.99,
+      "change": -3.1,
+      "change_pct": -3.3337,
       "decimals": 2,
       "currency": "USD",
       "unit": "每桶",
       "source": "經濟部能源署油價資訊管理與分析系統",
       "source_url": "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "price_type": "close",
       "price_label": "最近日價"
     },
@@ -244,6 +242,16 @@
   ],
   "news": [
     {
+      "category": "資料中心",
+      "headline": "Samsung, LG race for AI data center cooling orders - digitimes",
+      "summary": "Samsung, LG race for AI data center cooling orders digitimes",
+      "source": "digitimes",
+      "published_at": "2026-12-24T09:18:47+08:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3RIUnpJZl9DTlVoZEhBeGF6X2FhUTdCUUQ4WDV4MHg0QzBTTmhOZDUxLWZ3bVBRVEQ4dElfWGpQQkhlLTR5bUY2b1l2Z3RMU2JpYlZndzU3UkkzOWJNVUZHQ3ExTFg3SzhuM3Bybm8wVU1FdnUyellXbnZieGxPeFQzS1o0WllxUEFDYkxxNENBTThSY19FVjRiYTU?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "液冷散熱",
       "headline": "Vertiv Holdings Co (VRT) Completed A 30MW AI Liquid Cooling Deployment In Mumbai - Yahoo Finance",
       "summary": "Vertiv Holdings Co (VRT) Completed A 30MW AI Liquid Cooling Deployment In Mumbai Yahoo Finance",
@@ -304,32 +312,12 @@
       "data_label": "公開情報"
     },
     {
-      "category": "資料中心",
-      "headline": "DIGITIMES Insight: AI data center power suppliers are splitting up to sell grid-to-chip as one - digitimes",
-      "summary": "DIGITIMES Insight: AI data center power suppliers are splitting up to sell grid-to-chip as one digitimes",
-      "source": "digitimes",
-      "published_at": "2026-12-23T14:46:28+08:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdEhFUUNhMmxEY2lzWXE4b3dodm1hckdoS0IzcWxIZ0ZRNTdLeXdBUmFKYlRzcUFicE1ZRkg2LUUyQW95b2ZhU3NST29FeVlUWUlDYUNWdU5JS2c1U1ZVeWVEQ2R0a1hUaUVJaWdqcjI3QTY1dzZvRmtMVUFvNWVwdERfUWNoNDZHa1NmUVV2VFktSFFHT093LWtpam1vQ0VjRDVQclk5NkhFd25IYXlvdk5zUEtDQUtHdjQtVmRR?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
       "category": "液冷散熱",
       "headline": "Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet - digitimes",
       "summary": "Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet digitimes",
       "source": "digitimes",
       "published_at": "2026-12-23T14:45:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSENXcHozQjZlLUt4Wl9MWVhZc3gtYUdHdFRIc2FxcGxCbllLUTl1Z2pSVXNIOUs4X1JIRTlPcFlodUtIU2VnRXh5SnNqQWI3TlNyQkRGUTNMR2FpMEdSb1g5MkhTRndFMmV5czdTVVNUaEhLYWQ4Wk5YSlpySWRqYmV4ZU9ubVB2S0w3RGpzODBrLUk?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "LS Sauter to Apply AI to Naver Data Center Cooling Systems - THE ELEC, Korea Electronics Industry Media",
-      "summary": "LS Sauter to Apply AI to Naver Data Center Cooling Systems THE ELEC, Korea Electronics Industry Media",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "published_at": "2026-12-23T06:42:48+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtcjVUNkFGS3hmT0FmZjF4czJWYWV4a1pKZXQ0VFg5dER5UUJtYm5vdzlpdVBOcF9nV1h2MW05Vk9Rc1prWEI3ZG5MdTlDNXBIWmh5a1FnMmlZWUNQVjhaTjY2cjlLWU0?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -345,21 +333,31 @@
     },
     {
       "category": "資料中心",
-      "headline": "AI Needs More Compute. Data Centers Need More Power. Now What? - Nasscom",
-      "summary": "AI Needs More Compute. Data Centers Need More Power. Now What? Nasscom",
-      "source": "Nasscom",
-      "published_at": "2026-12-23T00:42:14+08:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElPRDBZZnJJTTZyVFN6X2pyY2dhQUpWQ1ZWMDM0MkZ1WlVGR3FxcGVYLUZqOUM5X1Z1REtoMGlCVWNPdmpWVHF2NjVEMzIwUTFuc2YyX00xNVNxaks5ZFcybkdEY0V1M0gtd1ZZMTk3a2pGcVNpSV9QUUZMQWxDTXlXdWRZa1hRVnJiNHRGRWh3Mzc5eFNoc2Vac1JkZ29TeVNOcjl3?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
       "headline": "Ecolab Targets $4 Billion in Data Center Revenue by 2030 - THE ELEC, Korea Electronics Industry Media",
       "summary": "Ecolab Targets $4 Billion in Data Center Revenue by 2030 THE ELEC, Korea Electronics Industry Media",
       "source": "THE ELEC, Korea Electronics Industry Media",
       "published_at": "2026-12-22T20:40:52+08:00",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ybVpxZ1BuMG1xd0FyMzRJNVNhcGhjX05pV3Zwb25iN19sSGxzTjd6c2d3Y1dXZVNIWUlFaEtoNTVHX3gtc2ZGRGd6cFJPSTg1Znk0NUE3SEU1Z2xoSjVtMVVDRkR6emc?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Ecolab Targets $4 Billion in Global Data Center Business Revenue by 2030 - 매일경제",
+      "summary": "Ecolab Targets $4 Billion in Global Data Center Business Revenue by 2030 매일경제",
+      "source": "매일경제",
+      "published_at": "2026-12-22T16:46:34+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85X0dBYWg1QUtBYWwzdXdLaDFvdG5hdlB0bFN3WXFKc0l5NkYwODE2WWRKYnRqZE5QOTZqUkdwUEVrQV9Ta29Bcm9yUk5ZM2dUUThV?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "冷板／機櫃",
+      "headline": "Global AI Server Liquid Cold Plate Market to Hit $806mn by 2032 at 7.5% CAGR - Longbridge",
+      "summary": "Global AI Server Liquid Cold Plate Market to Hit $806mn by 2032 at 7.5% CAGR Longbridge",
+      "source": "Longbridge",
+      "published_at": "2026-12-22T14:39:36+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpNU9KcDNJYXNPNlltTUtMVUY1UHpBaTkxMlNIQjU4Yk1rYmNkcTBBWnJHR09PWTc1ZDkwd1VhbkR1LWZDSHVhdGtOTVlpYjIzRG9r?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
