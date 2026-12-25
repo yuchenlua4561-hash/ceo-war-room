@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T09:45:00+08:00",
+  "updated_at": "2026-12-25T16:45:00+08:00",
   "market_status": {
     "state": "ok",
     "updated_sources": 5,
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-25T09:55:03+08:00",
+  "intel_updated_at": "2026-12-25T16:52:48+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -15,7 +15,7 @@
   },
   "ceo_summary": {
     "stance": "公開資料監控",
-    "headline": "台銀匯率與黃金已更新至 2026/12/25 09:45；Brent 與 LME 3M 已接入公開日價來源。",
+    "headline": "台銀匯率與黃金已更新至 2026/12/25 16:45；Brent 與 LME 3M 已接入公開日價來源。",
     "action": "AI Cooling 情報與台銀牌告採分流更新；市場決策請以各卡片標示的來源時間為準。"
   },
   "risk": {
@@ -53,13 +53,13 @@
       "unit": "每 1 USD",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-25 09:45 GMT+8",
+      "as_of": "2026-12-25 16:45 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "jpy_twd": {
       "name": "JPY / TWD 即期賣出",
-      "value": 0.2067,
+      "value": 0.2068,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -68,13 +68,13 @@
       "unit": "每 1 JPY",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-25 09:45 GMT+8",
+      "as_of": "2026-12-25 16:45 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
     "eur_twd": {
       "name": "EUR / TWD 即期賣出",
-      "value": 35.685,
+      "value": 35.675,
       "previous": null,
       "change": null,
       "change_pct": null,
@@ -83,7 +83,7 @@
       "unit": "每 1 EUR",
       "source": "臺灣銀行",
       "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-      "as_of": "2026-12-25 09:45 GMT+8",
+      "as_of": "2026-12-25 16:45 GMT+8",
       "price_type": "live",
       "price_label": "台銀牌告"
     },
@@ -243,6 +243,16 @@
   "news": [
     {
       "category": "資料中心",
+      "headline": "Carrier launches USX EDGE modular chiller for data centers across Asia - Refindustry",
+      "summary": "Carrier launches USX EDGE modular chiller for data centers across Asia Refindustry",
+      "source": "Refindustry",
+      "published_at": "2026-12-25T07:30:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaXFiQlhLN1Y3ZmRjeUtGTWFkdk5KZXBjSkh1WldvZ2s3QXk4NWxOUGhONUtBcGhWNW90bE5YbF84aHNWbmlEVU8wM251NFZGN3JDX090YnBvekhYbXpGTm9CdFY4Mk9YX2tmX2E1eDlYY2laVVM0bnhFZjBKUHRHRFA2M1AyeW9nUWJOYmk5eU15NnVPUUQ2NHNUS1J2WnhVcHc?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "New US Rule Leaves Chinese AI Data Centers in Southeast Asia with Few Options - TrendForce",
       "summary": "New US Rule Leaves Chinese AI Data Centers in Southeast Asia with Few Options TrendForce",
       "source": "TrendForce",
@@ -348,16 +358,6 @@
       "source": "digitimes",
       "published_at": "2026-12-23T14:45:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSENXcHozQjZlLUt4Wl9MWVhZc3gtYUdHdFRIc2FxcGxCbllLUTl1Z2pSVXNIOUs4X1JIRTlPcFlodUtIU2VnRXh5SnNqQWI3TlNyQkRGUTNMR2FpMEdSb1g5MkhTRndFMmV5czdTVVNUaEhLYWQ4Wk5YSlpySWRqYmV4ZU9ubVB2S0w3RGpzODBrLUk?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "AI Needs More Compute. Data Centers Need More Power. Now What? - Nasscom",
-      "summary": "AI Needs More Compute. Data Centers Need More Power. Now What? Nasscom",
-      "source": "Nasscom",
-      "published_at": "2026-12-23T00:42:14+08:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElPRDBZZnJJTTZyVFN6X2pyY2dhQUpWQ1ZWMDM0MkZ1WlVGR3FxcGVYLUZqOUM5X1Z1REtoMGlCVWNPdmpWVHF2NjVEMzIwUTFuc2YyX00xNVNxaks5ZFcybkdEY0V1M0gtd1ZZMTk3a2pGcVNpSV9QUUZMQWxDTXlXdWRZa1hRVnJiNHRGRWh3Mzc5eFNoc2Vac1JkZ29TeVNOcjl3?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
