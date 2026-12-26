@@ -7,13 +7,11 @@
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-26T22:28:34+08:00",
+  "intel_updated_at": "2026-12-27T03:02:42+08:00",
   "intel_status": {
-    "state": "partial",
+    "state": "ok",
     "collected": 12,
-    "source_failures": [
-      "CoolIT Systems: HTTPError"
-    ]
+    "source_failures": []
   },
   "ceo_summary": {
     "stance": "公開資料監控",
@@ -245,6 +243,16 @@
   "news": [
     {
       "category": "資料中心",
+      "headline": "Google Uruguay Data Center: $850M, Cooling Not Proven - shattered.io",
+      "summary": "Google Uruguay Data Center: $850M, Cooling Not Proven shattered.io",
+      "source": "shattered.io",
+      "published_at": "2026-12-26T16:45:57+08:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmwyZUR4OUZJcmF3aVBFel9xTjVWUjgyU3lLMVNrNUlOUUVMV1VjdWwySXNSU19GcEdEUGZVeGc4V2NrVGRVVWJtNFUwWHBYcDhXSDRDMGhfaHE5dVJSUUVORGVWNlJ4b0gyZ3AzTy1PblVWWmYwNlp1LXVQeTJneHIyeHBtNG1CYWJsNmdR?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "Carrier launches USX EDGE modular chiller for data centers across Asia - Refindustry",
       "summary": "Carrier launches USX EDGE modular chiller for data centers across Asia Refindustry",
       "source": "Refindustry",
@@ -274,16 +282,6 @@
       "data_label": "公開情報"
     },
     {
-      "category": "資料中心",
-      "headline": "Samsung, LG race for AI data center cooling orders - digitimes",
-      "summary": "Samsung, LG race for AI data center cooling orders digitimes",
-      "source": "digitimes",
-      "published_at": "2026-12-24T09:18:47+08:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDVUMGN5dVY0bHd5a0ZUZFV0LTgyN3JPRWE3SGtacFltSTJtWGNjOEZoOWRvenJvZ3Z0ZXR3SGRKRVVuUzV0QWg1T0M0NGpWX1llVXNSYWVfQlFKbjdSSUtEclpON09pMkxzcXNtNWJMQ2N5S1lxY1BPUW1jblh3MktVVnM0M1Y0R1VUbV9RZFdQRjJUV3ZPbThEbXk0NURxV0FEQ1dfdw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
       "category": "液冷散熱",
       "headline": "Vertiv Holdings Co (VRT) Completed A 30MW AI Liquid Cooling Deployment In Mumbai - Yahoo Finance",
       "summary": "Vertiv Holdings Co (VRT) Completed A 30MW AI Liquid Cooling Deployment In Mumbai Yahoo Finance",
@@ -300,6 +298,16 @@
       "source": "Simply Wall St",
       "published_at": "2026-12-23T22:12:10+08:00",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVWdNU0E1OG8zZkVqZlFTNmdDaUphb0dNYXBya0hUMGd2Mkpla2RQdXdGQThFWjFQcGRGU3ZjLU5rcDAxTmhCQVU0aEV3UHFNZngxOG5hbW51OWNSTVhlR3RUUm9yYjZvWXU3Sk1TZW5Mc0kwaF9ZU0RHX3VxYk1MaVZXZ2dtaDlVLTkxS18wZkVYZVlGSjNfYzdmUWFkcmx3REZ2VTJ3MGN3NzNUQWo1TVZzeWhvcXE3c3RrM0FMRE56N3p3OVl6UUVpOEV1b001bDFkSGRn0gHbAUFVX3lxTE9WZ1gwWURqVmpMM012anZfVEJKQXJDSXFLQ09YRzQ4Ull6Rkt5MzU1VnBudGhVNDRENVE1VzctRFp3OVVGOUdua25HdWp5blVHVGxPSmhKWm9GRDBtMjRYS0pGaVVNdE9DMGgxRmRBd01mci1haWQxOFl0Q21XbGhfRmdoV3hGaDJrcl9sYWtfbzFBa0t1alhVcnplR3JvaGlyYUNwN1RFbFY2bDJqazQzX2VuZ2VGemFGU0dzRlZaTUpaYm8wRGZqZW5malZ4YVp2NjlnQnAtak16NA?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Data Center Liquid Cooling Manifold Market to Reach USD 2,331 - openPR.com",
+      "summary": "Data Center Liquid Cooling Manifold Market to Reach USD 2,331 openPR.com",
+      "source": "openPR.com",
+      "published_at": "2026-12-23T21:22:58+08:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXE1N1cyMWIyUU5NeUV5cHZJN0daOXZZZDBEOUE5c0lzUDBFTHA2c3k1ZnlIamNOVUxJNWZyOF9VTTdxNmVCQVZYbnZtRlc0cHhodnRKTmpWQkFLR19FeUZTYmFGczQ4T2UxUHh6MDRxTVlNeFVoRnlKS08zZkFtZnpKRTR4RXJBdTN6Qm5sSVU3RFpUMHVfTC1rS3B2dw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -335,31 +343,21 @@
     },
     {
       "category": "資料中心",
-      "headline": "Three-way squeeze could shift AI data center expansion from large to small, sources say - digitimes",
-      "summary": "Three-way squeeze could shift AI data center expansion from large to small, sources say digitimes",
-      "source": "digitimes",
-      "published_at": "2026-12-23T15:20:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWRUME9IZlg5ZUFyZUZZOTFxSWpXS1pIblp0UjFSMUc5YWpTTGFucmRHa0daS21adl9KX0sxSGVCZmg2NkFkSzgyd1lQNFFkZzRLVnRNdWZoeTNpRFZZWXN5VFlPSG9Qc2lfelB6c1lzTVkyZXJuVG5rcDVDenp2WkNqTUpaVHdHUmF3bg?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet - digitimes",
-      "summary": "Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet digitimes",
-      "source": "digitimes",
-      "published_at": "2026-12-23T14:45:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSENXcHozQjZlLUt4Wl9MWVhZc3gtYUdHdFRIc2FxcGxCbllLUTl1Z2pSVXNIOUs4X1JIRTlPcFlodUtIU2VnRXh5SnNqQWI3TlNyQkRGUTNMR2FpMEdSb1g5MkhTRndFMmV5czdTVVNUaEhLYWQ4Wk5YSlpySWRqYmV4ZU9ubVB2S0w3RGpzODBrLUk?oc=5",
+      "headline": "DHL Spotlights Supply Chains As Deciding Factor In Asia's Data Center Race - KSL",
+      "summary": "DHL Spotlights Supply Chains As Deciding Factor In Asia's Data Center Race KSL",
+      "source": "KSL",
+      "published_at": "2026-12-23T18:30:34+08:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkdpdXI0OTBGYkphUVUxMHRTamkzbXZaR0ZuTU5Hcy1IUUUycFpmU00yb1FuZTZENFdoVXVaeE5SZ2FYeWQ3STY3cWxHNTBHbVZLcWUwMGd2dkc2c1ZCWld5VGZFUlg3M3Y5NUNRd0ZOd3FMQ0FzcXJPVEhzb0hTWERDTDNYLXkxVkVJdVNycFlWVGZXQm1rM0Yzc0VadWgwQjNoNGxJcXhTX3FPSW00?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
     {
       "category": "資料中心",
-      "headline": "AI Needs More Compute. Data Centers Need More Power. Now What? - Nasscom",
-      "summary": "AI Needs More Compute. Data Centers Need More Power. Now What? Nasscom",
-      "source": "Nasscom",
-      "published_at": "2026-12-23T00:42:14+08:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElPRDBZZnJJTTZyVFN6X2pyY2dhQUpWQ1ZWMDM0MkZ1WlVGR3FxcGVYLUZqOUM5X1Z1REtoMGlCVWNPdmpWVHF2NjVEMzIwUTFuc2YyX00xNVNxaks5ZFcybkdEY0V1M0gtd1ZZMTk3a2pGcVNpSV9QUUZMQWxDTXlXdWRZa1hRVnJiNHRGRWh3Mzc5eFNoc2Vac1JkZ29TeVNOcjl3?oc=5",
+      "headline": "Three-way squeeze could shift AI data center expansion from large to small, sources say - digitimes",
+      "summary": "Three-way squeeze could shift AI data center expansion from large to small, sources say digitimes",
+      "source": "digitimes",
+      "published_at": "2026-12-23T15:20:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWRUME9IZlg5ZUFyZUZZOTFxSWpXS1pIblp0UjFSMUc5YWpTTGFucmRHa0daS21adl9KX0sxSGVCZmg2NkFkSzgyd1lQNFFkZzRLVnRNdWZoeTNpRFZZWXN5VFlPSG9Qc2lfelB6c1lzTVkyZXJuVG5rcDVDenp2WkNqTUpaVHdHUmF3bg?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
