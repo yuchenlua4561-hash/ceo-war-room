@@ -7,7 +7,7 @@
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-26T09:37:35+08:00",
+  "intel_updated_at": "2026-12-26T15:48:00+08:00",
   "intel_status": {
     "state": "partial",
     "collected": 12,
@@ -335,16 +335,6 @@
     },
     {
       "category": "資料中心",
-      "headline": "Prefab Modular Data Center Market: Landscape & Rapid Deployment Trends - Longbridge",
-      "summary": "Prefab Modular Data Center Market: Landscape & Rapid Deployment Trends Longbridge",
-      "source": "Longbridge",
-      "published_at": "2026-12-23T16:57:54+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sN3pBNEU5V2RVeFJONXJMclFNYU1jdnNIVTZhSG9McjdkWGlMWHVIdVFrZFRMNmlLZVhGZU80b2lldTZMcG9OLTBwdW9hOVlYY2Mw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
       "headline": "Three-way squeeze could shift AI data center expansion from large to small, sources say - digitimes",
       "summary": "Three-way squeeze could shift AI data center expansion from large to small, sources say digitimes",
       "source": "digitimes",
@@ -360,6 +350,16 @@
       "source": "digitimes",
       "published_at": "2026-12-23T14:45:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSENXcHozQjZlLUt4Wl9MWVhZc3gtYUdHdFRIc2FxcGxCbllLUTl1Z2pSVXNIOUs4X1JIRTlPcFlodUtIU2VnRXh5SnNqQWI3TlNyQkRGUTNMR2FpMEdSb1g5MkhTRndFMmV5czdTVVNUaEhLYWQ4Wk5YSlpySWRqYmV4ZU9ubVB2S0w3RGpzODBrLUk?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "AI Needs More Compute. Data Centers Need More Power. Now What? - Nasscom",
+      "summary": "AI Needs More Compute. Data Centers Need More Power. Now What? Nasscom",
+      "source": "Nasscom",
+      "published_at": "2026-12-23T00:42:14+08:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWElPRDBZZnJJTTZyVFN6X2pyY2dhQUpWQ1ZWMDM0MkZ1WlVGR3FxcGVYLUZqOUM5X1Z1REtoMGlCVWNPdmpWVHF2NjVEMzIwUTFuc2YyX00xNVNxaks5ZFcybkdEY0V1M0gtd1ZZMTk3a2pGcVNpSV9QUUZMQWxDTXlXdWRZa1hRVnJiNHRGRWh3Mzc5eFNoc2Vac1JkZ29TeVNOcjl3?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
