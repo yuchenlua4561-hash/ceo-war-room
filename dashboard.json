@@ -7,7 +7,7 @@
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-27T09:57:58+08:00",
+  "intel_updated_at": "2026-12-27T16:38:34+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -243,6 +243,16 @@
   "news": [
     {
       "category": "資料中心",
+      "headline": "SK hynix to Build AI Data Center Test Bed in Silicon Valley - Seoul Economic Daily",
+      "summary": "SK hynix to Build AI Data Center Test Bed in Silicon Valley Seoul Economic Daily",
+      "source": "Seoul Economic Daily",
+      "published_at": "2026-12-27T09:00:13+08:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmhqMk4yNE93VWJ1dUxGdllZbHlQNnlvTGlyUGNKMEV5dmRQZEd0aXhwUkNwWlFIMVRfdDQwVy1waTNyVFdyb21rZFlTdE41MHowSVNxejEtTlNHbi1pTFMzb0hyTTJNaEVtYkpYRVE3WUU3c3FvUnRsc1Rud2ZPVVlnSDFIVHA1MWx6VjUxbnFhNVpSSm5nOU5TMXZMa0tfU0RHSw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "Google Uruguay Data Center: $850M, Cooling Not Proven - shattered.io",
       "summary": "Google Uruguay Data Center: $850M, Cooling Not Proven shattered.io",
       "source": "shattered.io",
@@ -278,16 +288,6 @@
       "source": "Data Center Dynamics",
       "published_at": "2026-12-24T16:07:45+08:00",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelBSV25XQnV2REtzQTdpMmo3Yjk4UUhSNkE4X1RxSnBZd2JHQUp3cDNzM1BTQ21qb3hsUXpJbER3MllrSFFwby1PdkxkdEU4bFZFRGNJZTJLdkpYYVZISXE2cHpSR0VYUTVlU1BBVnJRNXUyZFYtZ3U0bHJ6TGV1bkhDdHhxNklVV0JGNFhfSXhFanhlVEotWQ?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Samsung, LG race for AI data center cooling orders - digitimes",
-      "summary": "Samsung, LG race for AI data center cooling orders digitimes",
-      "source": "digitimes",
-      "published_at": "2026-12-24T09:18:47+08:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDVUMGN5dVY0bHd5a0ZUZFV0LTgyN3JPRWE3SGtacFltSTJtWGNjOEZoOWRvenJvZ3Z0ZXR3SGRKRVVuUzV0QWg1T0M0NGpWX1llVXNSYWVfQlFKbjdSSUtEclpON09pMkxzcXNtNWJMQ2N5S1lxY1BPUW1jblh3MktVVnM0M1Y0R1VUbV9RZFdQRjJUV3ZPbThEbXk0NURxV0FEQ1dfdw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
