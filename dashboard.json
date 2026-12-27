@@ -7,7 +7,7 @@
     "source_failures": [],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-27T16:38:34+08:00",
+  "intel_updated_at": "2026-12-27T23:43:04+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -263,6 +263,16 @@
     },
     {
       "category": "資料中心",
+      "headline": "From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry - semivision",
+      "summary": "From GPUs to Gigawatts: The Year AI Reshaped the Semiconductor Industry semivision",
+      "source": "semivision",
+      "published_at": "2026-12-25T10:30:15+08:00",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdVYzeFdNT1JFXzY0aUlYTTd4ZnBnSVNZOENwT1JnczNMbVZoc1JuS2ZucWJkNlQ2TmlQNHdub1gzaG5TWno1OFZGQmMzeHo1SlQ5c0s2Tno1UlFHTk9JYjY2UEdTdFFmcEdZYTFNMFhORkZmMWpRTENCOUMzTm5sMw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "Carrier launches USX EDGE modular chiller for data centers across Asia - Refindustry",
       "summary": "Carrier launches USX EDGE modular chiller for data centers across Asia Refindustry",
       "source": "Refindustry",
@@ -343,21 +353,11 @@
     },
     {
       "category": "資料中心",
-      "headline": "Delta Unveils AI Data Center Power and Cooling Solutions at DC SPACE 2026 Summit - digital terminal",
-      "summary": "Delta Unveils AI Data Center Power and Cooling Solutions at DC SPACE 2026 Summit digital terminal",
-      "source": "digital terminal",
-      "published_at": "2026-12-23T18:58:36+08:00",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFR1VjduZGR4bE9FX3F1bHVqSy1nMk5HRHZMMFRyRzRDY25IdHdCWmNON0YtSHBfNFp2WkNhRTktckQzMEtkRXZvNHZJNVFadkpxWDRKZHM5bW1SckJqc0dqcFA3Uy1UdERiYW5vc0Q0YmVFdnhjVWdicWk5eFNyQ05IY2VSeEd5a1gxel9DTkJuMk4zQ0RzeElnRktiYVBrR184NGlDRVpiTnVHcDhBVzJoRjZNZ3lWZkZNc3l5d9IBzAFBVV95cUxNWVZiaURTMDFaS3lINlMwMW15MU5yYmZRR2E4cXJMQWM2ZHNVc2RLQks3ZE1xVXgtcmRUeFdjQ2swZ0pDd0o0UmxpUmxac09YVGpTWDl4SmN5NzdENHVJUDQycEh6NTk5c0FhTjlYd2w4MDkwSmZhd2lOM2w5bm55bkRHNW96N0dRZDZYa2V6VnZpTWtudGhtY0wyRnVIQU9PTEZ3aUVoOFFmTFRwV1pJVVNfVXR4aUFpMmdkQ25yWXlvaWxlZHp0bTNsRko?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "DHL Spotlights Supply Chains As Deciding Factor In Asia's Data Center Race - KSL",
-      "summary": "DHL Spotlights Supply Chains As Deciding Factor In Asia's Data Center Race KSL",
-      "source": "KSL",
-      "published_at": "2026-12-23T18:30:34+08:00",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkdpdXI0OTBGYkphUVUxMHRTamkzbXZaR0ZuTU5Hcy1IUUUycFpmU00yb1FuZTZENFdoVXVaeE5SZ2FYeWQ3STY3cWxHNTBHbVZLcWUwMGd2dkc2c1ZCWld5VGZFUlg3M3Y5NUNRd0ZOd3FMQ0FzcXJPVEhzb0hTWERDTDNYLXkxVkVJdVNycFlWVGZXQm1rM0Yzc0VadWgwQjNoNGxJcXhTX3FPSW00?oc=5",
+      "headline": "Trane Technologies at 30 Times Earnings: The HVAC Moat Is Real, the Price Is a Bet on the Data Center Boom - BigGo Finance",
+      "summary": "Trane Technologies at 30 Times Earnings: The HVAC Moat Is Real, the Price Is a Bet on the Data Center Boom BigGo Finance",
+      "source": "BigGo Finance",
+      "published_at": "2026-12-23T19:08:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HaWRpU0pabzR1RVR0c3g4WWZ3MnRNamRGeENoV3F1bjNFSHRZbDVLTHdRWDFkOXVZV0ctbEY5WG92UlFCcm5kenFBeUdiUDVDNVdsSWFJQkRJeE0?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
