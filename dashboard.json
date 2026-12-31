@@ -2,19 +2,19 @@
   "schema_version": "1.0",
   "updated_at": "2026-12-31T19:30:00+08:00",
   "market_status": {
-    "state": "ok",
-    "updated_sources": 5,
-    "source_failures": [],
+    "state": "partial",
+    "updated_sources": 3,
+    "source_failures": [
+      "BOT FX: HTTPError: HTTP Error 403: Forbidden",
+      "BOT gold: HTTPError: HTTP Error 403: Forbidden"
+    ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2026-12-31T19:31:02+08:00",
+  "intel_updated_at": "2027-01-01T02:57:55+08:00",
   "intel_status": {
-    "state": "partial",
+    "state": "ok",
     "collected": 12,
-    "source_failures": [
-      "Google News: HTTPError",
-      "Google News: HTTPError"
-    ]
+    "source_failures": []
   },
   "ceo_summary": {
     "stance": "公開資料監控",
@@ -296,21 +296,21 @@
     },
     {
       "category": "資料中心",
-      "headline": "South Korea's FADU bags US$35.3 million eSSD controller deal amid AI data center boom, eyes deeper presence in US hyperscaler supply chains - digitimes",
-      "summary": "South Korea's FADU bags US$35.3 million eSSD controller deal amid AI data center boom, eyes deeper presence in US hyperscaler supply chains digitimes",
-      "source": "digitimes",
-      "published_at": "2026-12-30T09:50:15+08:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2NYMWI1WktRVUs3b3BGTDZ3LVl3SS03dk4tQmNtekEyRERVVlZOVzQ4c2ZLNGxGNEQtSGtzMnJlQTdDS3pwSHF5ZmJQRS1PZmJ4VmFOMVZXeE4xXzVxZURaY1JjZTZoZFl1X1lvb3pZZHFWVS1DSUF4eElDaXRwdVdIdm93Q2FtQ0lrbjhKQjBOaWNvMldacg?oc=5",
+      "headline": "Vertiv: Bet On Data Center Power And Cooling In 2027 (NYSE:VRT) - Seeking Alpha",
+      "summary": "Vertiv: Bet On Data Center Power And Cooling In 2027 (NYSE:VRT) Seeking Alpha",
+      "source": "Seeking Alpha",
+      "published_at": "2026-12-30T17:16:19+08:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV3UwTnRENDV0b09jR0lNNllXNHcxdVhoOUxuYmlXRUJabkczcUVESUVnRktfUzlfQml2SGZqWGUwNFpkOEt5YnZVaU5UdzZuQ2ZCQkhKaFpDTElxMXl5dUl3V3l0cEowRGNPVWpWOFVTbEp5VzNRSjJMQmxPVkFoOGNlQTJ3cEFQS3hPNzIzQXhMaW1BdlRB?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
     {
       "category": "資料中心",
-      "headline": "Haier opens data center cooling research institute in Shenzhen - Refindustry",
-      "summary": "Haier opens data center cooling research institute in Shenzhen Refindustry",
-      "source": "Refindustry",
-      "published_at": "2026-12-30T07:48:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTljS1dWZk9IYnRSdDBxQmhZY1JHNkZOZkZ0OVdGWlFlT0JFT1ZWYjFDZ0cxcHFXMkVJZkk3Y0YwTG1LVlA1Sy1SVlkzWnhQbXdRR1daRXpHTHlFVEFIbkIzV3R2bUFMTmZ1cXFFY21pRU9jVm9SVlF1VmVQY3NhYkhuOVhNS0ZoNklid2NTdklLcks1Nmcw?oc=5",
+      "headline": "South Korea's FADU bags US$35.3 million eSSD controller deal amid AI data center boom, eyes deeper presence in US hyperscaler supply chains - digitimes",
+      "summary": "South Korea's FADU bags US$35.3 million eSSD controller deal amid AI data center boom, eyes deeper presence in US hyperscaler supply chains digitimes",
+      "source": "digitimes",
+      "published_at": "2026-12-30T09:50:15+08:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2NYMWI1WktRVUs3b3BGTDZ3LVl3SS03dk4tQmNtekEyRERVVlZOVzQ4c2ZLNGxGNEQtSGtzMnJlQTdDS3pwSHF5ZmJQRS1PZmJ4VmFOMVZXeE4xXzVxZURaY1JjZTZoZFl1X1lvb3pZZHFWVS1DSUF4eElDaXRwdVdIdm93Q2FtQ0lrbjhKQjBOaWNvMldacg?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -335,6 +335,16 @@
       "data_label": "公開情報"
     },
     {
+      "category": "資料中心",
+      "headline": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case - Data Center Knowledge",
+      "summary": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case Data Center Knowledge",
+      "source": "Data Center Knowledge",
+      "published_at": "2026-12-29T21:43:06+08:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3ZoUXBwV0EtTmh1QTdKRUJwWHppelJwLW5JdFcxZ2R1ajBaLUoxMHl5ZHhWRE5lMG8xNTRIRGhQMUhLQzg3am1RU3VBeGt4S0NqN2NKVnc2OU02V1FtT1lFbmdZLTJpRlQwNW9BWFlVTC13cUZxTG9QSDdpLTA0VDlVa01pbnI2LVEwaDJCTmFfaVNZNmFwbHVWdnBzZHlmbi1HZTl0YjM1dWVIb3JMS2V2Tmg?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "冷板／機櫃",
       "headline": "Naintech to Unveil AI Server Rack Cooling System at CES 2027 - THE ELEC, Korea Electronics Industry Media",
       "summary": "Naintech to Unveil AI Server Rack Cooling System at CES 2027 THE ELEC, Korea Electronics Industry Media",
@@ -351,16 +361,6 @@
       "source": "Chillicothe Gazette",
       "published_at": "2026-12-29T18:06:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWVEtRENfWml1R1F0U3RYUEpLWFRDNjVCSUM5Yk15ZFNqaHRCUjBxX3IwdDhHSHcxMnliSmFMX3dkSEtBMTkwc3hKM0hxejk1ZDVjSDZsNDUxYzZhMEF5YzVHcHZjODREZGJURDRnakw1dXZPREprRHNtaW42d3RXdm0wOEpQM2cyQ2pxZC1SRzF1dDltaUpYWFZROXFHWXg0bXFvMkJtWkpmSk4zR1ozYUFJWlRtLXpaMjV5bFlOek9qY0tPekhPLTNSRGZKT04wREl2eGhkbFF2eXM?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "【Avertronics FY2026 Q3 Earnings Call】AI Data Center Shipments Begin; First Three Quarters EPS of NT$0.9 Already 2.6x Full-Year 2025 Profit - finance.biggo.com",
-      "summary": "【Avertronics FY2026 Q3 Earnings Call】AI Data Center Shipments Begin; First Three Quarters EPS of NT$0.9 Already 2.6x Full-Year 2025 Profit finance.biggo.com",
-      "source": "finance.biggo.com",
-      "published_at": "2026-12-29T17:24:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mWFNISDBiWE5WM3IyRGZOVGlzb0ZSZ2xsU0FRTW9WbFZPNFlrNlNRdHRiTGp0dldpcE1JdXJaaGh3YUJQckIyVG4xaFc2MzF3X1hTdDVtcHBEM1dYWm1tZmd3?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
