@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2027-01-01T08:15:50+08:00",
+  "intel_updated_at": "2027-01-01T15:12:00+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -107,46 +107,46 @@
     },
     "brent": {
       "name": "Brent 近月",
-      "value": 88.07,
-      "previous": 87.65,
-      "change": 0.42,
-      "change_pct": 0.4792,
+      "value": 89.81,
+      "previous": 88.07,
+      "change": 1.74,
+      "change_pct": 1.9757,
       "decimals": 2,
       "currency": "USD",
       "unit": "每桶",
       "source": "經濟部能源署油價資訊管理與分析系統",
       "source_url": "https://www2.moeaea.gov.tw/oil111/CrudeOil/Price",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "price_type": "close",
       "price_label": "最近日價"
     },
     "copper_3m": {
       "name": "LME Copper 3M",
-      "value": 12016.5,
-      "previous": 11995.0,
-      "change": 21.5,
-      "change_pct": 0.1792,
+      "value": 12100.0,
+      "previous": 12016.5,
+      "change": 83.5,
+      "change_pct": 0.6949,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=co",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "price_type": "close",
       "price_label": "3M現貨最高"
     },
     "aluminium_3m": {
       "name": "LME Aluminium 3M",
-      "value": 2532.0,
-      "previous": 2560.0,
-      "change": -28.0,
-      "change_pct": -1.0938,
+      "value": 2465.5,
+      "previous": 2532.0,
+      "change": -66.5,
+      "change_pct": -2.6264,
       "decimals": 0,
       "currency": "USD",
       "unit": "每公噸",
       "source": "台灣區金屬品冶製工業同業公會",
       "source_url": "https://www.trmsa.org.tw/front/metal?qryMetal=al",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "price_type": "close",
       "price_label": "3M現貨最高"
     }
@@ -245,6 +245,16 @@
   ],
   "news": [
     {
+      "category": "CDU／幫浦",
+      "headline": "METUS launches ComfortFLEX for mini-split heat pumps in Massachusetts - Refindustry",
+      "summary": "METUS launches ComfortFLEX for mini-split heat pumps in Massachusetts Refindustry",
+      "source": "Refindustry",
+      "published_at": "2026-12-31T20:10:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUk1fTVdLYkV6UzRjNVdrRjBESnJUdUtKRkI0MHd4UllHNk80SzV2U2dCbWFxZzlFaFBMZnRKd0VuS2x0YVF5TnVzcEhMYmhJXzAzNE8yVjcwa3EzSlRNcTBwQXhieEtmYmZHVW5sUEZrUlkzajBfV0djMnU1V2J5Z0tJSjhwM3N0eGJybDktTDNQOG1xX1ZFZHVSQ2NrRmRk?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "資料中心",
       "headline": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers - TradingView",
       "summary": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers TradingView",
@@ -306,11 +316,11 @@
     },
     {
       "category": "資料中心",
-      "headline": "South Korea's FADU bags US$35.3 million eSSD controller deal amid AI data center boom, eyes deeper presence in US hyperscaler supply chains - digitimes",
-      "summary": "South Korea's FADU bags US$35.3 million eSSD controller deal amid AI data center boom, eyes deeper presence in US hyperscaler supply chains digitimes",
-      "source": "digitimes",
-      "published_at": "2026-12-30T09:50:15+08:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2NYMWI1WktRVUs3b3BGTDZ3LVl3SS03dk4tQmNtekEyRERVVlZOVzQ4c2ZLNGxGNEQtSGtzMnJlQTdDS3pwSHF5ZmJQRS1PZmJ4VmFOMVZXeE4xXzVxZURaY1JjZTZoZFl1X1lvb3pZZHFWVS1DSUF4eElDaXRwdVdIdm93Q2FtQ0lrbjhKQjBOaWNvMldacg?oc=5",
+      "headline": "AlphaGen questions regulated generation as PJM seeks new capacity - ET Datacenters",
+      "summary": "AlphaGen questions regulated generation as PJM seeks new capacity ET Datacenters",
+      "source": "ET Datacenters",
+      "published_at": "2026-12-30T12:50:41+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbjdFQXZlV1hrQy1kWW5IVTZLemNfWlN4alpHTGxkTG5Zd2owdUVTbnhqTmRlYndiMXFKTFRqTDVaV3lmY0MweDJRcGY3UXhrQVlueFk0bmptRkRXbDFqVVdHUEVEWTc0UzZvM09DekN3UXpaZ1RyS2hZUWQ3bGJtMFRLZFRtTjBTQnZLZXRabTFFbGl4dV9US2VRLTgzYUFQWGtUOWFKcC1lLUpoV192UkxXQ3JvUW8tRFdZSWUybFNrdUJXVVBiSU0xOGpKZ0JnTkRwVWNqbnFHZnRuVTQwOURpX1B0YWV0QVBrdm1JeTHSAfYBQVVfeXFMT1JuZnNGUDJQRzZwdDdOaDR2MlBiR19tcHI3bGJvR1lGNXhLbmZwOHo3cS0yejloNTBQNkJvS3J0ck5tX0pLUFoyRXREcEJCODB5RUxmZ2hSLXExSFBmRHRkeVVyaHJWdVE2X1o5N0c1NzhsT0FZcERVRkdPODlhZEhkUk9BdEpvV3RVc3ZXaWhKdWxlU2xmOHlxM2VnbkstbDFjano2QU5vbUEyMURpSGp1ZjlkUzRqaHUxdG8wNUpwWm1ncTJ5dF9xeWFVYS1SMzBDbHk0cld6MlJhLTg1LTBiWEFpSzFxRWJxaEdaVkVGVUhUbkh3?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -335,32 +345,22 @@
       "data_label": "公開情報"
     },
     {
+      "category": "資料中心",
+      "headline": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case - Data Center Knowledge",
+      "summary": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case Data Center Knowledge",
+      "source": "Data Center Knowledge",
+      "published_at": "2026-12-29T21:43:06+08:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3ZoUXBwV0EtTmh1QTdKRUJwWHppelJwLW5JdFcxZ2R1ajBaLUoxMHl5ZHhWRE5lMG8xNTRIRGhQMUhLQzg3am1RU3VBeGt4S0NqN2NKVnc2OU02V1FtT1lFbmdZLTJpRlQwNW9BWFlVTC13cUZxTG9QSDdpLTA0VDlVa01pbnI2LVEwaDJCTmFfaVNZNmFwbHVWdnBzZHlmbi1HZTl0YjM1dWVIb3JMS2V2Tmg?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
       "category": "冷板／機櫃",
       "headline": "Naintech to Unveil AI Server Rack Cooling System at CES 2027 - THE ELEC, Korea Electronics Industry Media",
       "summary": "Naintech to Unveil AI Server Rack Cooling System at CES 2027 THE ELEC, Korea Electronics Industry Media",
       "source": "THE ELEC, Korea Electronics Industry Media",
       "published_at": "2026-12-29T21:16:25+08:00",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1VkROcU5VV3RqSzhYY2x4enVIUlpzNkd2ck5CNkRYcHhvUFVuWmpRRjE4R2NVNFcyVmk3dG5JbmRUbHF6VWRvN3FTazFMUy1vbVRybWhjXzVnQmxNSml2blZSOFJBbmc?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Three things we learned while on the site of Ohio's newest data center - Chillicothe Gazette",
-      "summary": "Three things we learned while on the site of Ohio's newest data center Chillicothe Gazette",
-      "source": "Chillicothe Gazette",
-      "published_at": "2026-12-29T18:06:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWVEtRENfWml1R1F0U3RYUEpLWFRDNjVCSUM5Yk15ZFNqaHRCUjBxX3IwdDhHSHcxMnliSmFMX3dkSEtBMTkwc3hKM0hxejk1ZDVjSDZsNDUxYzZhMEF5YzVHcHZjODREZGJURDRnakw1dXZPREprRHNtaW42d3RXdm0wOEpQM2cyQ2pxZC1SRzF1dDltaUpYWFZROXFHWXg0bXFvMkJtWkpmSk4zR1ozYUFJWlRtLXpaMjV5bFlOek9qY0tPekhPLTNSRGZKT04wREl2eGhkbFF2eXM?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "液冷散熱",
-      "headline": "Munters to Supply Air and Liquid Cooling Systems for US Data Centers - Unite.AI",
-      "summary": "Munters to Supply Air and Liquid Cooling Systems for US Data Centers Unite.AI",
-      "source": "Unite.AI",
-      "published_at": "2026-12-29T01:25:02+08:00",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzFlYVI5ZVNja2hfbk9TM1hxeVV6dXdaUWdBXzNYQVgwOEplY1BCU2l3cDhPUENiYzVselozNGRYcVU1NEt4cDItOW44Y0JWYXAyZU00LTd1TWFYcDBqRExUaVpOcGNzcUoyQTkwZnlvZEEwWGxOc3hkTjF4NHUwMGdDUWRXSU05QzI3YkxpbDljcy1v?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
