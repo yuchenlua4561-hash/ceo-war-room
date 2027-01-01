@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2027-01-01T02:57:55+08:00",
+  "intel_updated_at": "2027-01-01T08:15:50+08:00",
   "intel_status": {
     "state": "ok",
     "collected": 12,
@@ -335,16 +335,6 @@
       "data_label": "公開情報"
     },
     {
-      "category": "資料中心",
-      "headline": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case - Data Center Knowledge",
-      "summary": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case Data Center Knowledge",
-      "source": "Data Center Knowledge",
-      "published_at": "2026-12-29T21:43:06+08:00",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3ZoUXBwV0EtTmh1QTdKRUJwWHppelJwLW5JdFcxZ2R1ajBaLUoxMHl5ZHhWRE5lMG8xNTRIRGhQMUhLQzg3am1RU3VBeGt4S0NqN2NKVnc2OU02V1FtT1lFbmdZLTJpRlQwNW9BWFlVTC13cUZxTG9QSDdpLTA0VDlVa01pbnI2LVEwaDJCTmFfaVNZNmFwbHVWdnBzZHlmbi1HZTl0YjM1dWVIb3JMS2V2Tmg?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
       "category": "冷板／機櫃",
       "headline": "Naintech to Unveil AI Server Rack Cooling System at CES 2027 - THE ELEC, Korea Electronics Industry Media",
       "summary": "Naintech to Unveil AI Server Rack Cooling System at CES 2027 THE ELEC, Korea Electronics Industry Media",
@@ -361,6 +351,16 @@
       "source": "Chillicothe Gazette",
       "published_at": "2026-12-29T18:06:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWVEtRENfWml1R1F0U3RYUEpLWFRDNjVCSUM5Yk15ZFNqaHRCUjBxX3IwdDhHSHcxMnliSmFMX3dkSEtBMTkwc3hKM0hxejk1ZDVjSDZsNDUxYzZhMEF5YzVHcHZjODREZGJURDRnakw1dXZPREprRHNtaW42d3RXdm0wOEpQM2cyQ2pxZC1SRzF1dDltaUpYWFZROXFHWXg0bXFvMkJtWkpmSk4zR1ozYUFJWlRtLXpaMjV5bFlOek9qY0tPekhPLTNSRGZKT04wREl2eGhkbFF2eXM?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
+      "headline": "Munters to Supply Air and Liquid Cooling Systems for US Data Centers - Unite.AI",
+      "summary": "Munters to Supply Air and Liquid Cooling Systems for US Data Centers Unite.AI",
+      "source": "Unite.AI",
+      "published_at": "2026-12-29T01:25:02+08:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzFlYVI5ZVNja2hfbk9TM1hxeVV6dXdaUWdBXzNYQVgwOEplY1BCU2l3cDhPUENiYzVselozNGRYcVU1NEt4cDItOW44Y0JWYXAyZU00LTd1TWFYcDBqRExUaVpOcGNzcUoyQTkwZnlvZEEwWGxOc3hkTjF4NHUwMGdDUWRXSU05QzI3YkxpbDljcy1v?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
