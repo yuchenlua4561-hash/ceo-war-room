@@ -10,12 +10,12 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2027-01-02T10:39:13+08:00",
+  "intel_updated_at": "2027-01-02T17:38:29+08:00",
   "intel_status": {
     "state": "partial",
     "collected": 12,
     "source_failures": [
-      "CoolIT Systems: HTTPError"
+      "Google News: HTTPError"
     ]
   },
   "ceo_summary": {
@@ -257,16 +257,6 @@
       "data_label": "公開情報"
     },
     {
-      "category": "CDU／幫浦",
-      "headline": "METUS launches ComfortFLEX for mini-split heat pumps in Massachusetts - Refindustry",
-      "summary": "METUS launches ComfortFLEX for mini-split heat pumps in Massachusetts Refindustry",
-      "source": "Refindustry",
-      "published_at": "2026-12-31T20:10:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUk1fTVdLYkV6UzRjNVdrRjBESnJUdUtKRkI0MHd4UllHNk80SzV2U2dCbWFxZzlFaFBMZnRKd0VuS2x0YVF5TnVzcEhMYmhJXzAzNE8yVjcwa3EzSlRNcTBwQXhieEtmYmZHVW5sUEZrUlkzajBfV0djMnU1V2J5Z0tJSjhwM3N0eGJybDktTDNQOG1xX1ZFZHVSQ2NrRmRk?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
       "category": "資料中心",
       "headline": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers - TradingView",
       "summary": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers TradingView",
@@ -298,31 +288,21 @@
     },
     {
       "category": "液冷散熱",
+      "headline": "AI Chip Liquid Cooling: Frore Teams With Broadcom, Claims Up to 25% Efficiency Gain, No Baseline - Tech Times",
+      "summary": "AI Chip Liquid Cooling: Frore Teams With Broadcom, Claims Up to 25% Efficiency Gain, No Baseline Tech Times",
+      "source": "Tech Times",
+      "published_at": "2026-12-30T20:43:09+08:00",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMEpsd29mbWttVXgtZEZNazB1Mld4blVpaTBkRWNybWZQS1hTRFkwb2lncDBKQnZfWm81RWUzYnZYQ05pQklwRFBuYkUxVXgyV19qNkRSa1J3bWFod2VJd3dwQVcyaDRYTkpQNmx6aG5Hb0hTU0NvWXhKRnVZOVczWmRxZVZZc2VuSFN2TElZWC1feWVYWFNkYnFURE1EenlQOVhiUmExM1VRSmhNdTctNTZNNk5CaEVBVGVaNUg0UXE5RGFIQVhURmVrSjR3SDhoaUE?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "液冷散熱",
       "headline": "FCT Develops Flex Circuit Assembly for Detecting Liquid Cooling Leaks - Assembly Magazine",
       "summary": "FCT Develops Flex Circuit Assembly for Detecting Liquid Cooling Leaks Assembly Magazine",
       "source": "Assembly Magazine",
       "published_at": "2026-12-30T19:00:00+08:00",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVZxUzBZWnZmamZzQ0YtTDA4Vlc2Q2w0Y1ZCNU1acFExRlhfdF9Dc0NWQl8zeTkxTUtaLWJBSlpEY0h6US1MZDFnVC1zdUQ0Ul9tNl9ZSWtTMmI3NlJQeUlXbVZ5LVRsd3BRNUg1R2R4SjQzUThERkttRThOTUJLU0Zsa2tQb1pBV2gwZjFQWk1iOFNQTjV5dHNhbzA4YW5vcUFIMUlHTWhZdDFiVnpfSDUybw?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Vertiv: Bet On Data Center Power And Cooling In 2027 (NYSE:VRT) - Seeking Alpha",
-      "summary": "Vertiv: Bet On Data Center Power And Cooling In 2027 (NYSE:VRT) Seeking Alpha",
-      "source": "Seeking Alpha",
-      "published_at": "2026-12-30T17:16:19+08:00",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV3UwTnRENDV0b09jR0lNNllXNHcxdVhoOUxuYmlXRUJabkczcUVESUVnRktfUzlfQml2SGZqWGUwNFpkOEt5YnZVaU5UdzZuQ2ZCQkhKaFpDTElxMXl5dUl3V3l0cEowRGNPVWpWOFVTbEp5VzNRSjJMQmxPVkFoOGNlQTJ3cEFQS3hPNzIzQXhMaW1BdlRB?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Solenis partners with Vertiv on data center cooling - Delaware Business Now",
-      "summary": "Solenis partners with Vertiv on data center cooling Delaware Business Now",
-      "source": "Delaware Business Now",
-      "published_at": "2026-12-30T16:00:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObEo4dXpwODRXR0pUdEVITnB4c3FRa1ZaN1FOLXBDd2h4MjEtQzBSWFBZZ1ZNRk9YVmJmeEw3M0RSOEZrY21KbEJrbXMtU1JYZW5jZktONmU3QjJoTVNPSmdVQkVrSWxiRy04NHgyT1dENjc5OUphcnZZRU1FSkNEZWh6VlNpVk1GRmRkWktyMF9RTjl5ak9iZ2xLQWNXZWNkS2R5N2plaDd1OGtQX1Ytd2NaSUREMl9IUUN0T01oMVVCNWptczR5bTJSWkdidi1wSU5RUFdORlFqS1JlR3FMbkxaYWV0VTZtMDUtZlFabnllZw?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     },
@@ -363,6 +343,26 @@
       "source": "eeNews Europe",
       "published_at": "2026-12-29T21:53:57+08:00",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2s2cktTRXNoNWdlclJTMWU0ald5TTc1UXh4Zm1obkpsM1ljTEJCOFlDcGszUkdKVXJvRFdPMDB4bHdaSFJONFVqc1BncTlEa0M1dWRTOXA2cVdnYTRDaktTckVXOTdUYUZqajgyZzJtczBpckpEclJSMm94aU9HTGY2QkwyV0x1Q21WTFBQVTNSOEJ0?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
+      "headline": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case - Data Center Knowledge",
+      "summary": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case Data Center Knowledge",
+      "source": "Data Center Knowledge",
+      "published_at": "2026-12-29T21:43:06+08:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3ZoUXBwV0EtTmh1QTdKRUJwWHppelJwLW5JdFcxZ2R1ajBaLUoxMHl5ZHhWRE5lMG8xNTRIRGhQMUhLQzg3am1RU3VBeGt4S0NqN2NKVnc2OU02V1FtT1lFbmdZLTJpRlQwNW9BWFlVTC13cUZxTG9QSDdpLTA0VDlVa01pbnI2LVEwaDJCTmFfaVNZNmFwbHVWdnBzZHlmbi1HZTl0YjM1dWVIb3JMS2V2Tmg?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "冷板／機櫃",
+      "headline": "Naintech to Unveil AI Server Rack Cooling System at CES 2027 - THE ELEC, Korea Electronics Industry Media",
+      "summary": "Naintech to Unveil AI Server Rack Cooling System at CES 2027 THE ELEC, Korea Electronics Industry Media",
+      "source": "THE ELEC, Korea Electronics Industry Media",
+      "published_at": "2026-12-29T21:16:25+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1VkROcU5VV3RqSzhYY2x4enVIUlpzNkd2ck5CNkRYcHhvUFVuWmpRRjE4R2NVNFcyVmk3dG5JbmRUbHF6VWRvN3FTazFMUy1vbVRybWhjXzVnQmxNSml2blZSOFJBbmc?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
