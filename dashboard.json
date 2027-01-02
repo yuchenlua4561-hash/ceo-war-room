@@ -10,7 +10,7 @@
     ],
     "message": "台銀牌告、LME 3M 現貨最高價與 Brent 最近日價均依各來源最新公布日更新。"
   },
-  "intel_updated_at": "2027-01-02T06:06:12+08:00",
+  "intel_updated_at": "2027-01-02T10:39:13+08:00",
   "intel_status": {
     "state": "partial",
     "collected": 12,
@@ -338,6 +338,16 @@
     },
     {
       "category": "資料中心",
+      "headline": "Haier opens data center cooling research institute in Shenzhen - Refindustry",
+      "summary": "Haier opens data center cooling research institute in Shenzhen Refindustry",
+      "source": "Refindustry",
+      "published_at": "2026-12-30T07:48:00+08:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTljS1dWZk9IYnRSdDBxQmhZY1JHNkZOZkZ0OVdGWlFlT0JFT1ZWYjFDZ0cxcHFXMkVJZkk3Y0YwTG1LVlA1Sy1SVlkzWnhQbXdRR1daRXpHTHlFVEFIbkIzV3R2bUFMTmZ1cXFFY21pRU9jVm9SVlF1VmVQY3NhYkhuOVhNS0ZoNklid2NTdklLcks1Nmcw?oc=5",
+      "data_type": "live",
+      "data_label": "公開情報"
+    },
+    {
+      "category": "資料中心",
       "headline": "Data Center Boom Drives New Growth and Investment Across Wholesale Distribution - Distribution Strategy Group",
       "summary": "Data Center Boom Drives New Growth and Investment Across Wholesale Distribution Distribution Strategy Group",
       "source": "Distribution Strategy Group",
@@ -353,16 +363,6 @@
       "source": "eeNews Europe",
       "published_at": "2026-12-29T21:53:57+08:00",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2s2cktTRXNoNWdlclJTMWU0ald5TTc1UXh4Zm1obkpsM1ljTEJCOFlDcGszUkdKVXJvRFdPMDB4bHdaSFJONFVqc1BncTlEa0M1dWRTOXA2cVdnYTRDaktTckVXOTdUYUZqajgyZzJtczBpckpEclJSMm94aU9HTGY2QkwyV0x1Q21WTFBQVTNSOEJ0?oc=5",
-      "data_type": "live",
-      "data_label": "公開情報"
-    },
-    {
-      "category": "資料中心",
-      "headline": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case - Data Center Knowledge",
-      "summary": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case Data Center Knowledge",
-      "source": "Data Center Knowledge",
-      "published_at": "2026-12-29T21:43:06+08:00",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3ZoUXBwV0EtTmh1QTdKRUJwWHppelJwLW5JdFcxZ2R1ajBaLUoxMHl5ZHhWRE5lMG8xNTRIRGhQMUhLQzg3am1RU3VBeGt4S0NqN2NKVnc2OU02V1FtT1lFbmdZLTJpRlQwNW9BWFlVTC13cUZxTG9QSDdpLTA0VDlVa01pbnI2LVEwaDJCTmFfaVNZNmFwbHVWdnBzZHlmbi1HZTl0YjM1dWVIb3JMS2V2Tmg?oc=5",
       "data_type": "live",
       "data_label": "公開情報"
     }
